@@ -2,7 +2,21 @@
 
 Transtar, Long Ridge, Jefferson, Repauno
 
-15 items, 2026-04-30 to 2026-11-17.
+16 items, 2026-04-30 to 2026-11-30.
+
+---
+
+### FTAI Infrastructure closes ~$1.52bn Long Ridge sale to MARA on Nov 27; $1.13bn of asset debt goes with it
+
+`2026-11-30` · Tracked situations · [FTAI Infrastructure press release (via InvestingNews)](https://investingnews.com/ftai-infrastructure-inc-completes-sale-of-long-ridge-energy-and-power-to-mara-holdings-inc/), [MARA Holdings 8-K Exhibit 99.1 (SEC)](https://www.sec.gov/Archives/edgar/data/1507605/000095014226003169/eh260859260_ex9901.htm), [Kalkine (summary of FTAI 8-K)](https://kalkine.com/news/announcements/ftai-infrastructure-closes-1512-billion-sale-of-long-ridge-energy)
+
+**Deal / players.** FTAI Infrastructure completed the sale of Long Ridge Energy & Power LLC to a MARA Holdings subsidiary on Nov 27, announced Nov 30. FTAI values the deal at about $1.52bn before closing adjustments; the 8-K shows about $1.512bn of cash, with $20m held in escrow for price adjustments. The package is a 505 MW combined-cycle gas plant, gas-well interests and about 1,600 acres on the Ohio River. FTAI says $1.13bn of Long Ridge debt leaves its balance sheet and it will repay about $285m of parent debt; a roughly $5m rail-asset sale closed the same day.
+
+**Why it matters.** A data-centre-minded buyer paid about $3,000/kW on nameplate (my arithmetic; the price also covers gas wells and land). That is well above the $1,400/kW on one NRG Texas plant in the LS Power deal, so land and gas supply carry real value. MARA says the plant is cleared to sell 485 MW and should reach 505 MW in H1 2027, with room for a 600 MW AI site at Hannibal, Ohio. Watch FTAI's final adjusted price.
+
+**Why you care.** This is your FTAI deal done. About $3,000/kW is a high-end gas-with-land comp to mark against, and FTAI is now a rail-and-terminals story (Transtar, Jefferson, Repauno).
+
+<sub>Situations: ftai_infrastructure · Sectors: Power & Renewables, Midstream & Gas, Digital Infrastructure · Geo: US · id: `2026-11-30-ftai-infrastructure-closes-1-52bn-long-ridge-sal-164256`</sub>
 
 ---
 

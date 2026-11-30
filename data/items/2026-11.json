@@ -1,5 +1,83 @@
 [
  {
+  "date": "2026-11-30",
+  "headline": "Cambridge Associates to buy majority of Frankfurt infrastructure manager Palladio Partners (€11bn AUM); close expected H1 2027",
+  "section": "market_regulatory",
+  "sources": [
+   {
+    "name": "AI-CIO",
+    "url": "https://www.ai-cio.com/news/cambridge-associates-to-acquire-majority-stake-in-european-infrastructure-manager/"
+   }
+  ],
+  "players": "Cambridge Associates announced on Nov 30 that it will buy a majority stake in Palladio Partners, a Frankfurt-based manager with €11bn (about $11.97bn) of assets. Palladio runs private equity, infrastructure and private debt mainly for German institutions, and has about 100 staff in Frankfurt and Luxembourg. Closing is expected in H1 2027, pending regulatory approval. The source does not give a price; terms undisclosed.",
+  "why_it_matters": "A large investment adviser is buying an infrastructure manager outright, its second European deal after SIGLO Capital Advisors in 2024. Cambridge's CEO ties the move to rising client demand for private infrastructure, driven by AI and the energy transition. It points to allocators wanting direct access to mid-sized European managers. Watch for more adviser-led manager deals and what they do to fundraising.",
+  "why_you_care": "Background on the LP side, not an MSIP deal: allocator appetite for infrastructure is strong enough that advisers are buying managers, which is a mild tailwind for fundraising conditions.",
+  "firms": [
+   "Cambridge Associates"
+  ],
+  "companies": [
+   "Palladio Partners",
+   "Cambridge Associates"
+  ],
+  "sectors": [
+   "Funds & Fundraising"
+  ],
+  "geo": [
+   "Germany",
+   "Luxembourg"
+  ],
+  "priority": "normal",
+  "situations": [],
+  "flags": [],
+  "id": "2026-11-30-cambridge-associates-to-buy-majority-of-frankfur-501f8a",
+  "story_id": "story-cambridge-associates-to-buy-majority-of",
+  "story_size": 1
+ },
+ {
+  "date": "2026-11-30",
+  "headline": "FTAI Infrastructure closes ~$1.52bn Long Ridge sale to MARA on Nov 27; $1.13bn of asset debt goes with it",
+  "section": "tracked_situations",
+  "sources": [
+   {
+    "name": "FTAI Infrastructure press release (via InvestingNews)",
+    "url": "https://investingnews.com/ftai-infrastructure-inc-completes-sale-of-long-ridge-energy-and-power-to-mara-holdings-inc/"
+   },
+   {
+    "name": "MARA Holdings 8-K Exhibit 99.1 (SEC)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1507605/000095014226003169/eh260859260_ex9901.htm"
+   },
+   {
+    "name": "Kalkine (summary of FTAI 8-K)",
+    "url": "https://kalkine.com/news/announcements/ftai-infrastructure-closes-1512-billion-sale-of-long-ridge-energy"
+   }
+  ],
+  "players": "FTAI Infrastructure completed the sale of Long Ridge Energy & Power LLC to a MARA Holdings subsidiary on Nov 27, announced Nov 30. FTAI values the deal at about $1.52bn before closing adjustments; the 8-K shows about $1.512bn of cash, with $20m held in escrow for price adjustments. The package is a 505 MW combined-cycle gas plant, gas-well interests and about 1,600 acres on the Ohio River. FTAI says $1.13bn of Long Ridge debt leaves its balance sheet and it will repay about $285m of parent debt; a roughly $5m rail-asset sale closed the same day.",
+  "why_it_matters": "A data-centre-minded buyer paid about $3,000/kW on nameplate (my arithmetic; the price also covers gas wells and land). That is well above the $1,400/kW on one NRG Texas plant in the LS Power deal, so land and gas supply carry real value. MARA says the plant is cleared to sell 485 MW and should reach 505 MW in H1 2027, with room for a 600 MW AI site at Hannibal, Ohio. Watch FTAI's final adjusted price.",
+  "why_you_care": "This is your FTAI deal done. About $3,000/kW is a high-end gas-with-land comp to mark against, and FTAI is now a rail-and-terminals story (Transtar, Jefferson, Repauno).",
+  "firms": [],
+  "companies": [
+   "FTAI Infrastructure",
+   "Long Ridge Energy & Power",
+   "MARA Holdings"
+  ],
+  "sectors": [
+   "Power & Renewables",
+   "Midstream & Gas",
+   "Digital Infrastructure"
+  ],
+  "geo": [
+   "US"
+  ],
+  "priority": "high",
+  "situations": [
+   "ftai_infrastructure"
+  ],
+  "flags": [],
+  "id": "2026-11-30-ftai-infrastructure-closes-1-52bn-long-ridge-sal-164256",
+  "story_id": "story-ftai-infrastructure-closes-1-52bn-long-r",
+  "story_size": 1
+ },
+ {
   "date": "2026-11-26",
   "headline": "Enbridge reported in talks to sell 6% of Line 3 to an Indigenous consortium for about C$1.5bn",
   "section": "sector_themes",

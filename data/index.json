@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-27T19:34:00+00:00",
+ "generated_at": "2026-11-30T23:30:24+00:00",
  "site_title": "Infra Radar",
  "site_tagline": "Infrastructure PE deal flow, sector themes and tracked situations",
  "sections": [
@@ -20,7 +20,7 @@
    "label": "Tracked situations"
   }
  ],
- "total_items": 453,
+ "total_items": 455,
  "months": [
   "2026-11",
   "2026-10",
@@ -36,7 +36,7 @@
  ],
  "date_range": [
   "2026-01-13",
-  "2026-11-26"
+  "2026-11-30"
  ],
  "firms": [
   {
@@ -678,6 +678,14 @@
    "count": 1,
    "first_seen": "2026-02-12",
    "last_seen": "2026-02-12"
+  },
+  {
+   "name": "Cambridge Associates",
+   "watchlist": false,
+   "priority": false,
+   "count": 1,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30"
   },
   {
    "name": "Chapman & Cutler",
@@ -1325,9 +1333,9 @@
    "key": "ftai_infrastructure",
    "label": "FTAI Infrastructure",
    "note": "Transtar, Long Ridge, Jefferson, Repauno",
-   "count": 15,
+   "count": 16,
    "first_seen": "2026-04-30",
-   "last_seen": "2026-11-17"
+   "last_seen": "2026-11-30"
   },
   {
    "key": "hydrostor",
@@ -1389,15 +1397,15 @@
  "sectors": [
   {
    "name": "Power & Renewables",
-   "count": 167,
+   "count": 168,
    "first_seen": "2026-01-13",
-   "last_seen": "2026-11-26"
+   "last_seen": "2026-11-30"
   },
   {
    "name": "Digital Infrastructure",
-   "count": 140,
+   "count": 141,
    "first_seen": "2026-01-15",
-   "last_seen": "2026-11-26"
+   "last_seen": "2026-11-30"
   },
   {
    "name": "Regulatory & Policy",
@@ -1407,9 +1415,9 @@
   },
   {
    "name": "Midstream & Gas",
-   "count": 73,
+   "count": 74,
    "first_seen": "2026-04-30",
-   "last_seen": "2026-11-26"
+   "last_seen": "2026-11-30"
   },
   {
    "name": "Transport & Logistics",
@@ -1419,9 +1427,9 @@
   },
   {
    "name": "Funds & Fundraising",
-   "count": 61,
+   "count": 62,
    "first_seen": "2026-05-04",
-   "last_seen": "2026-11-26"
+   "last_seen": "2026-11-30"
   },
   {
    "name": "Energy Transition & Storage",
@@ -1467,6 +1475,42 @@
   }
  ],
  "items": [
+  {
+   "id": "2026-11-30-cambridge-associates-to-buy-majority-of-frankfur-501f8a",
+   "d": "2026-11-30",
+   "h": "Cambridge Associates to buy majority of Frankfurt infrastructure manager Palladio Partners (€11bn AUM); close expected H1 2027",
+   "s": "market_regulatory",
+   "f": [
+    "Cambridge Associates"
+   ],
+   "u": [],
+   "c": [
+    "Funds & Fundraising"
+   ],
+   "p": "normal",
+   "m": "2026-11",
+   "t": "story-cambridge-associates-to-buy-majority-of",
+   "x": 0
+  },
+  {
+   "id": "2026-11-30-ftai-infrastructure-closes-1-52bn-long-ridge-sal-164256",
+   "d": "2026-11-30",
+   "h": "FTAI Infrastructure closes ~$1.52bn Long Ridge sale to MARA on Nov 27; $1.13bn of asset debt goes with it",
+   "s": "tracked_situations",
+   "f": [],
+   "u": [
+    "ftai_infrastructure"
+   ],
+   "c": [
+    "Power & Renewables",
+    "Midstream & Gas",
+    "Digital Infrastructure"
+   ],
+   "p": "high",
+   "m": "2026-11",
+   "t": "story-ftai-infrastructure-closes-1-52bn-long-r",
+   "x": 0
+  },
   {
    "id": "2026-11-26-enbridge-reported-in-talks-to-sell-6-of-line-3-t-2cd178",
    "d": "2026-11-26",
