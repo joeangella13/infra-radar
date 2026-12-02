@@ -1,6 +1,6 @@
 # ADIA
 
-3 items, 2026-10-21 to 2026-11-02.
+4 items, 2026-10-21 to 2026-11-02.
 
 ---
 
@@ -29,6 +29,20 @@
 **Why you care.** Background only: this is EQT Private Equity, not EQT Infrastructure, but ADIA and CPP co-invest is the same capital MSIP competes with on large deals.
 
 <sub>Firms: EQT Infrastructure, ADIA, CPP Investments, KKR · Geo: Germany, Netherlands · id: `2026-10-21-eqt-s-private-equity-fund-agrees-10-8bn-qiagen-t-f8a4b6`</sub>
+
+---
+
+### **[watchlist]** MSIP-led consortium sold Chicago Parking Meters to Stonepeak; deal closed Oct 21 at $2.53bn winning bid
+
+`2026-10-21` · Sponsor moves · [HedgeCo.Net](https://hedgeco.net/news/10/2026/stonepeak-completed-its-2-53-billion-acquisition-of-chicago-parking-meters-from-a-morgan-stanley-led-consortium.html)
+
+**Deal / players.** Stonepeak completed its purchase of Chicago Parking Meters LLC from a consortium of Morgan Stanley Infrastructure Partners, Allianz and an Abu Dhabi Investment Authority subsidiary, announcing the close on Oct 21. The City Council approved the transfer 46-3 on Sept 29, and its finance office put Stonepeak's winning bid at $2.53bn. This is older than the window and not in the archive; sourced to one secondary outlet.
+
+**Why it matters.** A full exit of a long-lease public-private concession, with the operator having recovered its initial investment by 2018 and collected about $2.16bn of meter revenue, per council analysts. Stonepeak is paying more than twice the original upfront price for nearly six decades of lease, while accepting revenue-sharing terms the original owners never had. It is a pricing comp for long-lease concessions.
+
+**Why you care.** This is your own firm's exit, alongside the StraitNZ sale, and Stonepeak, a direct rival, was the buyer; expect it to be used as a reference mark for MSIP's realisations.
+
+<sub>Firms: MSIP, Stonepeak, ADIA · Sectors: Transport & Logistics · Geo: US, Illinois · id: `2026-10-21-msip-led-consortium-sold-chicago-parking-meters-da1fca`</sub>
 
 ---
 

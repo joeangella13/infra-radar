@@ -872,6 +872,44 @@
  },
  {
   "date": "2026-10-21",
+  "headline": "MSIP-led consortium sold Chicago Parking Meters to Stonepeak; deal closed Oct 21 at $2.53bn winning bid",
+  "section": "sponsor_moves",
+  "sources": [
+   {
+    "name": "HedgeCo.Net",
+    "url": "https://hedgeco.net/news/10/2026/stonepeak-completed-its-2-53-billion-acquisition-of-chicago-parking-meters-from-a-morgan-stanley-led-consortium.html"
+   }
+  ],
+  "players": "Stonepeak completed its purchase of Chicago Parking Meters LLC from a consortium of Morgan Stanley Infrastructure Partners, Allianz and an Abu Dhabi Investment Authority subsidiary, announcing the close on Oct 21. The City Council approved the transfer 46-3 on Sept 29, and its finance office put Stonepeak's winning bid at $2.53bn. This is older than the window and not in the archive; sourced to one secondary outlet.",
+  "why_it_matters": "A full exit of a long-lease public-private concession, with the operator having recovered its initial investment by 2018 and collected about $2.16bn of meter revenue, per council analysts. Stonepeak is paying more than twice the original upfront price for nearly six decades of lease, while accepting revenue-sharing terms the original owners never had. It is a pricing comp for long-lease concessions.",
+  "why_you_care": "This is your own firm's exit, alongside the StraitNZ sale, and Stonepeak, a direct rival, was the buyer; expect it to be used as a reference mark for MSIP's realisations.",
+  "firms": [
+   "MSIP",
+   "Stonepeak",
+   "ADIA"
+  ],
+  "companies": [
+   "Chicago Parking Meters LLC"
+  ],
+  "sectors": [
+   "Transport & Logistics"
+  ],
+  "geo": [
+   "US",
+   "Illinois"
+  ],
+  "priority": "high",
+  "situations": [],
+  "flags": [
+   "priority_firm",
+   "secondary_firm"
+  ],
+  "id": "2026-10-21-msip-led-consortium-sold-chicago-parking-meters-da1fca",
+  "story_id": "story-msip-led-consortium-sold-chicago-parking",
+  "story_size": 1
+ },
+ {
+  "date": "2026-10-21",
   "headline": "Stonepeak completes purchase of Chicago Parking Meters from MSIP, Allianz and an ADIA subsidiary",
   "section": "sponsor_moves",
   "sources": [

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T23:30:24+00:00",
+ "generated_at": "2026-12-02T08:08:41+00:00",
  "site_title": "Infra Radar",
  "site_tagline": "Infrastructure PE deal flow, sector themes and tracked situations",
  "sections": [
@@ -20,8 +20,9 @@
    "label": "Tracked situations"
   }
  ],
- "total_items": 455,
+ "total_items": 459,
  "months": [
+  "2026-12",
   "2026-11",
   "2026-10",
   "2026-09",
@@ -36,14 +37,14 @@
  ],
  "date_range": [
   "2026-01-13",
-  "2026-11-30"
+  "2026-12-01"
  ],
  "firms": [
   {
    "name": "MSIP",
    "watchlist": true,
    "priority": true,
-   "count": 26,
+   "count": 27,
    "first_seen": "2026-01-15",
    "last_seen": "2026-11-24"
   },
@@ -67,7 +68,7 @@
    "name": "Stonepeak",
    "watchlist": true,
    "priority": false,
-   "count": 19,
+   "count": 20,
    "first_seen": "2026-05-11",
    "last_seen": "2026-11-17"
   },
@@ -88,6 +89,14 @@
    "last_seen": "2026-11-16"
   },
   {
+   "name": "EQT Infrastructure",
+   "watchlist": true,
+   "priority": false,
+   "count": 14,
+   "first_seen": "2026-05-07",
+   "last_seen": "2026-12-01"
+  },
+  {
    "name": "KKR",
    "watchlist": true,
    "priority": false,
@@ -96,20 +105,12 @@
    "last_seen": "2026-11-20"
   },
   {
-   "name": "EQT Infrastructure",
-   "watchlist": true,
-   "priority": false,
-   "count": 13,
-   "first_seen": "2026-05-07",
-   "last_seen": "2026-11-17"
-  },
-  {
    "name": "Global Infrastructure Partners",
    "watchlist": true,
    "priority": false,
-   "count": 9,
+   "count": 10,
    "first_seen": "2026-05-15",
-   "last_seen": "2026-11-17"
+   "last_seen": "2026-12-01"
   },
   {
    "name": "IFM Investors",
@@ -160,6 +161,14 @@
    "last_seen": "2026-11-24"
   },
   {
+   "name": "ADIA",
+   "watchlist": true,
+   "priority": false,
+   "count": 4,
+   "first_seen": "2026-10-21",
+   "last_seen": "2026-11-02"
+  },
+  {
    "name": "Blue Wolf Capital Partners",
    "watchlist": false,
    "priority": false,
@@ -184,14 +193,6 @@
    "last_seen": "2026-06-16"
   },
   {
-   "name": "ADIA",
-   "watchlist": true,
-   "priority": false,
-   "count": 3,
-   "first_seen": "2026-10-21",
-   "last_seen": "2026-11-02"
-  },
-  {
    "name": "Apollo",
    "watchlist": true,
    "priority": false,
@@ -214,6 +215,14 @@
    "count": 3,
    "first_seen": "2026-07-14",
    "last_seen": "2026-07-27"
+  },
+  {
+   "name": "CalPERS",
+   "watchlist": false,
+   "priority": false,
+   "count": 3,
+   "first_seen": "2026-06-01",
+   "last_seen": "2026-12-01"
   },
   {
    "name": "Copenhagen Infrastructure Partners",
@@ -310,14 +319,6 @@
    "count": 2,
    "first_seen": "2026-05-19",
    "last_seen": "2026-11-13"
-  },
-  {
-   "name": "CalPERS",
-   "watchlist": false,
-   "priority": false,
-   "count": 2,
-   "first_seen": "2026-06-01",
-   "last_seen": "2026-11-17"
   },
   {
    "name": "Canada Growth Fund",
@@ -462,6 +463,14 @@
    "count": 2,
    "first_seen": "2026-05-06",
    "last_seen": "2026-05-07"
+  },
+  {
+   "name": "Qatar Investment Authority",
+   "watchlist": false,
+   "priority": false,
+   "count": 2,
+   "first_seen": "2026-11-17",
+   "last_seen": "2026-12-01"
   },
   {
    "name": "Rothschild & Co",
@@ -1192,14 +1201,6 @@
    "last_seen": "2026-06-26"
   },
   {
-   "name": "Qatar Investment Authority",
-   "watchlist": false,
-   "priority": false,
-   "count": 1,
-   "first_seen": "2026-11-17",
-   "last_seen": "2026-11-17"
-  },
-  {
    "name": "Quinbrook",
    "watchlist": true,
    "priority": false,
@@ -1397,31 +1398,31 @@
  "sectors": [
   {
    "name": "Power & Renewables",
-   "count": 168,
+   "count": 171,
    "first_seen": "2026-01-13",
-   "last_seen": "2026-11-30"
+   "last_seen": "2026-12-01"
   },
   {
    "name": "Digital Infrastructure",
-   "count": 141,
+   "count": 142,
    "first_seen": "2026-01-15",
-   "last_seen": "2026-11-30"
+   "last_seen": "2026-12-01"
   },
   {
    "name": "Regulatory & Policy",
-   "count": 81,
+   "count": 82,
    "first_seen": "2026-05-04",
-   "last_seen": "2026-11-19"
+   "last_seen": "2026-12-01"
   },
   {
    "name": "Midstream & Gas",
-   "count": 74,
+   "count": 76,
    "first_seen": "2026-04-30",
-   "last_seen": "2026-11-30"
+   "last_seen": "2026-12-01"
   },
   {
    "name": "Transport & Logistics",
-   "count": 65,
+   "count": 66,
    "first_seen": "2026-02-17",
    "last_seen": "2026-11-24"
   },
@@ -1475,6 +1476,60 @@
   }
  ],
  "items": [
+  {
+   "id": "2026-12-01-house-puts-senate-amended-permitting-bill-on-dec-017ea4",
+   "d": "2026-12-01",
+   "h": "House puts Senate-amended permitting bill on Dec 1 agenda; text would make new large data centres bear grid costs",
+   "s": "market_regulatory",
+   "f": [],
+   "u": [],
+   "c": [
+    "Regulatory & Policy",
+    "Power & Renewables",
+    "Midstream & Gas"
+   ],
+   "p": "normal",
+   "m": "2026-12",
+   "t": "story-house-puts-senate-amended-permitting-bil",
+   "x": 0
+  },
+  {
+   "id": "2026-12-01-spacex-air-permit-filing-proposes-up-to-4-3-gw-o-719892",
+   "d": "2026-12-01",
+   "h": "SpaceX air permit filing proposes up to 4.3 GW of Bloom fuel cells for Texas AI data centre",
+   "s": "sector_themes",
+   "f": [],
+   "u": [],
+   "c": [
+    "Digital Infrastructure",
+    "Power & Renewables",
+    "Midstream & Gas"
+   ],
+   "p": "high",
+   "m": "2026-12",
+   "t": "story-spacex-air-permit-filing-proposes-up-to",
+   "x": 0
+  },
+  {
+   "id": "2026-12-01-aes-s-last-nyse-trading-day-was-due-dec-1-33-4bn-5d1eec",
+   "d": "2026-12-01",
+   "h": "AES's last NYSE trading day was due Dec 1; $33.4bn GIP/EQT take-private still expected to close Dec 2",
+   "s": "sponsor_moves",
+   "f": [
+    "EQT Infrastructure",
+    "Global Infrastructure Partners",
+    "CalPERS",
+    "Qatar Investment Authority"
+   ],
+   "u": [],
+   "c": [
+    "Power & Renewables"
+   ],
+   "p": "normal",
+   "m": "2026-12",
+   "t": "story-aes-gets-final-ferc-approval-for-gip-eqt",
+   "x": 1
+  },
   {
    "id": "2026-11-30-cambridge-associates-to-buy-majority-of-frankfur-501f8a",
    "d": "2026-11-30",
@@ -2992,6 +3047,25 @@
    "m": "2026-10",
    "t": "story-interior-asks-federal-judge-to-let-it-re",
    "x": 0
+  },
+  {
+   "id": "2026-10-21-msip-led-consortium-sold-chicago-parking-meters-da1fca",
+   "d": "2026-10-21",
+   "h": "MSIP-led consortium sold Chicago Parking Meters to Stonepeak; deal closed Oct 21 at $2.53bn winning bid",
+   "s": "sponsor_moves",
+   "f": [
+    "MSIP",
+    "Stonepeak",
+    "ADIA"
+   ],
+   "u": [],
+   "c": [
+    "Transport & Logistics"
+   ],
+   "p": "high",
+   "m": "2026-10",
+   "t": "story-msip-led-consortium-sold-chicago-parking",
+   "x": 1
   },
   {
    "id": "2026-10-21-stonepeak-completes-purchase-of-chicago-parking-a0dd5e",

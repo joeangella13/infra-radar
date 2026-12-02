@@ -1,6 +1,20 @@
 # Global Infrastructure Partners
 
-9 items, 2026-05-15 to 2026-11-17.
+10 items, 2026-05-15 to 2026-12-01.
+
+---
+
+### **[watchlist]** AES's last NYSE trading day was due Dec 1; $33.4bn GIP/EQT take-private still expected to close Dec 2
+
+`2026-12-01` · Sponsor moves · [AES 8-K exhibit (SEC)](https://www.sec.gov/Archives/edgar/data/874761/000114036126044548/ny20085743x1_ex99-1.htm), [TradingView weekly recap](https://www.tradingview.com/news/tradingview:93b3771623ef0:0-weekly-recap-ferc-approves-buyout-and-aes-declares-conditional-dividend/), [Vantedge M&A Research](https://vantedgeorg.com/static/reports/saiee-gip-eqt-aes-nov2026.pdf)
+
+**Deal / players.** AES said on Nov 17 that FERC's order was the last suspensory approval and closing is expected Dec 2, subject to remaining conditions. Dec 1 was the expected final NYSE trading day, and AES declared a conditional $0.06369 dividend payable Dec 7 if the deal closes. Terms are $15.00 a share in cash, $10.7bn equity value and about $33.4bn enterprise value, funded 100% with equity. I found no closing announcement yet.
+
+**Why it matters.** All-equity funding means returns rest on growth, not leverage. Vantedge notes about nine months from signing to close and about 17 months from GIP's first indication, a timing comp for large utility take-privates. AES Indiana and AES Ohio stay regulated, so the next test is how rate cases treat the new owners.
+
+**Why you care.** EQT is a direct rival and this is a priced benchmark for buying a power platform with data-centre customers; the closing notice and any early moves on the AES portfolio are worth tracking.
+
+<sub>Firms: EQT Infrastructure, Global Infrastructure Partners, CalPERS, Qatar Investment Authority · Sectors: Power & Renewables · Geo: US · id: `2026-12-01-aes-s-last-nyse-trading-day-was-due-dec-1-33-4bn-5d1eec`</sub>
 
 ---
 

@@ -1,0 +1,117 @@
+[
+ {
+  "date": "2026-12-01",
+  "headline": "House puts Senate-amended permitting bill on Dec 1 agenda; text would make new large data centres bear grid costs",
+  "section": "market_regulatory",
+  "sources": [
+   {
+    "name": "Longbridge",
+    "url": "https://longbridge.com/en/news/307341281"
+   }
+  ],
+  "players": "Per Longbridge, the House listed the Senate-amended permitting text on its Dec 1 agenda; any change to the text would send it back to the Senate. The bill sets decision deadlines for federal reviews of cross-state transmission, power plants and gas pipelines, and requires newly connected large data centres to pay the incremental infrastructure costs they cause. I could not confirm the outcome of the House vote.",
+  "why_it_matters": "Faster federal review shortens development timelines for transmission, gas plants and pipelines, which matters for what developers can underwrite and sell. The large-load cost rule lowers the risk of ratepayer pushback but may raise the all-in cost of data-centre power. Watch the House vote, any amendments, and how the cost rule is written.",
+  "why_you_care": "This sets the permitting-timeline and cost-allocation assumptions you will use on any power, gas pipeline or data-centre-linked deal, building on the Senate passage already in the archive.",
+  "firms": [],
+  "companies": [],
+  "sectors": [
+   "Regulatory & Policy",
+   "Power & Renewables",
+   "Midstream & Gas"
+  ],
+  "geo": [
+   "US"
+  ],
+  "priority": "normal",
+  "situations": [],
+  "flags": [],
+  "id": "2026-12-01-house-puts-senate-amended-permitting-bill-on-dec-017ea4",
+  "story_id": "story-house-puts-senate-amended-permitting-bil",
+  "story_size": 1
+ },
+ {
+  "date": "2026-12-01",
+  "headline": "AES's last NYSE trading day was due Dec 1; $33.4bn GIP/EQT take-private still expected to close Dec 2",
+  "section": "sponsor_moves",
+  "sources": [
+   {
+    "name": "AES 8-K exhibit (SEC)",
+    "url": "https://www.sec.gov/Archives/edgar/data/874761/000114036126044548/ny20085743x1_ex99-1.htm"
+   },
+   {
+    "name": "TradingView weekly recap",
+    "url": "https://www.tradingview.com/news/tradingview:93b3771623ef0:0-weekly-recap-ferc-approves-buyout-and-aes-declares-conditional-dividend/"
+   },
+   {
+    "name": "Vantedge M&A Research",
+    "url": "https://vantedgeorg.com/static/reports/saiee-gip-eqt-aes-nov2026.pdf"
+   }
+  ],
+  "players": "AES said on Nov 17 that FERC's order was the last suspensory approval and closing is expected Dec 2, subject to remaining conditions. Dec 1 was the expected final NYSE trading day, and AES declared a conditional $0.06369 dividend payable Dec 7 if the deal closes. Terms are $15.00 a share in cash, $10.7bn equity value and about $33.4bn enterprise value, funded 100% with equity. I found no closing announcement yet.",
+  "why_it_matters": "All-equity funding means returns rest on growth, not leverage. Vantedge notes about nine months from signing to close and about 17 months from GIP's first indication, a timing comp for large utility take-privates. AES Indiana and AES Ohio stay regulated, so the next test is how rate cases treat the new owners.",
+  "why_you_care": "EQT is a direct rival and this is a priced benchmark for buying a power platform with data-centre customers; the closing notice and any early moves on the AES portfolio are worth tracking.",
+  "firms": [
+   "EQT Infrastructure",
+   "Global Infrastructure Partners",
+   "CalPERS",
+   "Qatar Investment Authority"
+  ],
+  "companies": [
+   "AES"
+  ],
+  "sectors": [
+   "Power & Renewables"
+  ],
+  "geo": [
+   "US"
+  ],
+  "priority": "normal",
+  "situations": [],
+  "flags": [
+   "secondary_firm"
+  ],
+  "id": "2026-12-01-aes-s-last-nyse-trading-day-was-due-dec-1-33-4bn-5d1eec",
+  "story_id": "story-aes-gets-final-ferc-approval-for-gip-eqt",
+  "story_size": 2
+ },
+ {
+  "date": "2026-12-01",
+  "headline": "SpaceX air permit filing proposes up to 4.3 GW of Bloom fuel cells for Texas AI data centre",
+  "section": "sector_themes",
+  "sources": [
+   {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/bloom-surges-on-deal-to-supply-power-systems-for-spacex-project"
+   },
+   {
+    "name": "Blockspace",
+    "url": "https://blockspace.media/insight/spacex-bloom-energy-fuel-cells/"
+   }
+  ],
+  "players": "A Nov 13 Texas air permit application from SpaceX lists up to 4.3 GW of Bloom Energy fuel cells at its Starbase data-centre site, per Bloomberg, which obtained the filing through a records request. The modules are 325 kW each and run on pipeline gas. The filing shows a Dec 31, 2026 construction start and Jan 31, 2027 start of operations; it is a permit filing, and no supply contract terms are public.",
+  "why_it_matters": "At 4.3 GW this would be Bloom's largest deployment, well above its up to 2.8 GW Oracle deal and 1 GW AEP deal. It shows AI buyers paying for speed and on-site gas power over waiting for grid connections. The limits are Bloom's factory output and gas delivery to site. Watch for a signed contract, pricing and who funds the fleet.",
+  "why_you_care": "A sizing and pace comp for on-site gas power built to AI load, and a read-across for Sisu/Miratech-style gas-to-power ideas: supplier capacity and gas delivery set how fast it scales.",
+  "firms": [],
+  "companies": [
+   "Bloom Energy",
+   "SpaceX",
+   "Oracle",
+   "American Electric Power"
+  ],
+  "sectors": [
+   "Digital Infrastructure",
+   "Power & Renewables",
+   "Midstream & Gas"
+  ],
+  "geo": [
+   "US",
+   "Texas"
+  ],
+  "priority": "high",
+  "situations": [],
+  "flags": [],
+  "id": "2026-12-01-spacex-air-permit-filing-proposes-up-to-4-3-gw-o-719892",
+  "story_id": "story-spacex-air-permit-filing-proposes-up-to",
+  "story_size": 1
+ }
+]
