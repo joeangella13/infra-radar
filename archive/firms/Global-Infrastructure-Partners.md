@@ -1,6 +1,20 @@
 # Global Infrastructure Partners
 
-10 items, 2026-05-15 to 2026-12-01.
+11 items, 2026-05-15 to 2026-12-02.
+
+---
+
+### **[watchlist]** AES take-private closes Dec 2; enterprise value now put at about $35.1bn, up from $33.4bn at signing
+
+`2026-12-02` · Sponsor moves · [AES / PR Newswire release](https://www.prnewswire.com/news-releases/aes-announces-completion-of-acquisition-by-a-consortium-led-by-global-infrastructure-partners-and-eqt-302955551.html), [SEC Exhibit 99.1](https://www.sec.gov/Archives/edgar/data/874761/000114036126046489/ef20086798_ex99-1.htm), [El Fondo](https://www.el-fondo.com/en/news/blackrocks-gip-completes-107-billion-buyout-of-aes)
+
+**Deal / players.** GIP (part of BlackRock), the EQT Infrastructure VI fund, CalPERS and QIA completed the AES take-private on Dec 2. Shareholders got $15.00 a share for a total equity value of $10.7bn, and the consortium funded 100% of the purchase price with equity. Ricardo Manuel Falú is now CEO; Andrés Gluski stays as chairman. AES stock has stopped trading on the NYSE.
+
+**Why it matters.** The release now puts enterprise value at about $35.1bn, versus about $33.4bn when the deal was signed in March; the sources I read do not explain the gap. With the price paid fully in equity, returns depend on growth capex and the regulated utilities (AES Indiana, AES Ohio keep running as locally managed utilities) plus the renewables build. Watch for the first private-company capital plan and any asset sales.
+
+**Why you care.** EQT is a direct rival, and this sets a marker for taking a listed power platform private at about $35.1bn enterprise value, a useful comp for any MSIP power or utility underwriting.
+
+<sub>Firms: EQT Infrastructure, Global Infrastructure Partners · Sectors: Power & Renewables · Geo: United States · id: `2026-12-02-aes-take-private-closes-dec-2-enterprise-value-n-a28569`</sub>
 
 ---
 

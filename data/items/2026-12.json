@@ -1,5 +1,129 @@
 [
  {
+  "date": "2026-12-02",
+  "headline": "NERC large-load standards: comments due Dec 17 at FERC; FERC's July order sets Dec 31 filing deadline",
+  "section": "market_regulatory",
+  "sources": [
+   {
+    "name": "Foley & Lardner",
+    "url": "https://www.foley.com/insights/publications/2026/12/ferc-large-load-tariffs-compliance-filing-comment-deadlines-imminent/"
+   },
+   {
+    "name": "Snell & Wilmer",
+    "url": "https://www.swlaw.com/publication/ferc-moves-to-bring-data-centers-and-other-computational-loads-into-the-mandatory-reliability-framework/"
+   }
+  ],
+  "players": "Comments on NERC's petition (Docket RD27-3) for large-load reliability standards are due Dec 17. FERC's July 16 order told NERC to file new or modified standards by Dec 31, 2026. Separately, six grid operators and their transmission owners have filed large-load rules under FERC's June 18 show-cause orders, and comment deadlines on those filings are close.",
+  "why_it_matters": "These rules decide what a data centre must do to connect and stay connected, including ride-through and registration as a reliability entity. That feeds directly into build cost, timing and curtailment risk for sites. The first obligations could land faster than development, financing and interconnection timelines allow, so watch the Dec 17 comments.",
+  "why_you_care": "If MSIP is looking at data-centre or co-located power deals, these standards are a likely new cost and timing item in the underwriting case.",
+  "firms": [],
+  "companies": [
+   "NERC",
+   "FERC"
+  ],
+  "sectors": [
+   "Regulatory & Policy",
+   "Digital Infrastructure"
+  ],
+  "geo": [
+   "United States"
+  ],
+  "priority": "normal",
+  "situations": [],
+  "flags": [],
+  "id": "2026-12-02-nerc-large-load-standards-comments-due-dec-17-at-3c3497",
+  "story_id": "story-nerc-large-load-standards-comments-due-d",
+  "story_size": 1
+ },
+ {
+  "date": "2026-12-02",
+  "headline": "AES take-private closes Dec 2; enterprise value now put at about $35.1bn, up from $33.4bn at signing",
+  "section": "sponsor_moves",
+  "sources": [
+   {
+    "name": "AES / PR Newswire release",
+    "url": "https://www.prnewswire.com/news-releases/aes-announces-completion-of-acquisition-by-a-consortium-led-by-global-infrastructure-partners-and-eqt-302955551.html"
+   },
+   {
+    "name": "SEC Exhibit 99.1",
+    "url": "https://www.sec.gov/Archives/edgar/data/874761/000114036126046489/ef20086798_ex99-1.htm"
+   },
+   {
+    "name": "El Fondo",
+    "url": "https://www.el-fondo.com/en/news/blackrocks-gip-completes-107-billion-buyout-of-aes"
+   }
+  ],
+  "players": "GIP (part of BlackRock), the EQT Infrastructure VI fund, CalPERS and QIA completed the AES take-private on Dec 2. Shareholders got $15.00 a share for a total equity value of $10.7bn, and the consortium funded 100% of the purchase price with equity. Ricardo Manuel Falú is now CEO; Andrés Gluski stays as chairman. AES stock has stopped trading on the NYSE.",
+  "why_it_matters": "The release now puts enterprise value at about $35.1bn, versus about $33.4bn when the deal was signed in March; the sources I read do not explain the gap. With the price paid fully in equity, returns depend on growth capex and the regulated utilities (AES Indiana, AES Ohio keep running as locally managed utilities) plus the renewables build. Watch for the first private-company capital plan and any asset sales.",
+  "why_you_care": "EQT is a direct rival, and this sets a marker for taking a listed power platform private at about $35.1bn enterprise value, a useful comp for any MSIP power or utility underwriting.",
+  "firms": [
+   "EQT Infrastructure",
+   "Global Infrastructure Partners"
+  ],
+  "companies": [
+   "AES",
+   "CalPERS",
+   "Qatar Investment Authority"
+  ],
+  "sectors": [
+   "Power & Renewables"
+  ],
+  "geo": [
+   "United States"
+  ],
+  "priority": "high",
+  "situations": [],
+  "flags": [
+   "secondary_firm"
+  ],
+  "id": "2026-12-02-aes-take-private-closes-dec-2-enterprise-value-n-a28569",
+  "story_id": "story-aes-take-private-closes-dec-2-enterprise",
+  "story_size": 1
+ },
+ {
+  "date": "2026-12-01",
+  "headline": "Eiffel Investment Group buys New York infrastructure manager GDEV, rebrands it Eiffel North America; terms undisclosed",
+  "section": "sponsor_moves",
+  "sources": [
+   {
+    "name": "ESG Today",
+    "url": "https://www.esgtoday.com/eiffel-acquires-gdev-to-expand-into-north-american-sustainable-infrastructure-market/"
+   },
+   {
+    "name": "Securities.io",
+    "url": "https://www.securities.io/eiffel-acquires-gdev-as-combined-aum-exceeds-10-billion/"
+   },
+   {
+    "name": "Alternative Credit Investor",
+    "url": "https://alternativecreditinvestor.com/2026/12/01/eiffel-investment-group-buys-gdev-management-to-expand-into-north-america/"
+   }
+  ],
+  "players": "Paris-based Eiffel bought GDEV, a New York middle-market manager founded in 2020 that focuses on distributed energy and sustainable infrastructure. Combined AUM is above $10bn including uncalled commitments, as of Sept 30. Eiffel's Guillaume Panié and GDEV founder Benjamin Baker are co-CEOs of the new Eiffel North America; financial terms were not disclosed.",
+  "why_it_matters": "A European impact manager is paying to get a US origination team in distributed energy, with both credit and equity strategies. That adds mid-market capital to a niche where larger sponsors are also buying platforms. It is a small deal, but it shows manager consolidation continuing. Watch for early Eiffel North America deals and any fund launch.",
+  "why_you_care": "Background for now: a new mid-market buyer in US distributed energy, the same theme EQT is chasing, so it may show up as competition on smaller platform deals.",
+  "firms": [],
+  "companies": [
+   "Eiffel Investment Group",
+   "GDEV Management"
+  ],
+  "sectors": [
+   "Funds & Fundraising",
+   "Energy Transition & Storage",
+   "Power & Renewables"
+  ],
+  "geo": [
+   "United States",
+   "Canada",
+   "France"
+  ],
+  "priority": "normal",
+  "situations": [],
+  "flags": [],
+  "id": "2026-12-01-eiffel-investment-group-buys-new-york-infrastruc-77402f",
+  "story_id": "story-eiffel-investment-group-buys-new-york-in",
+  "story_size": 1
+ },
+ {
   "date": "2026-12-01",
   "headline": "House puts Senate-amended permitting bill on Dec 1 agenda; text would make new large data centres bear grid costs",
   "section": "market_regulatory",
@@ -27,6 +151,43 @@
   "flags": [],
   "id": "2026-12-01-house-puts-senate-amended-permitting-bill-on-dec-017ea4",
   "story_id": "story-house-puts-senate-amended-permitting-bil",
+  "story_size": 1
+ },
+ {
+  "date": "2026-12-01",
+  "headline": "Stonepeak registers Cornerstone Government Affairs, three lobbyists, for natural resources and energy/nuclear issues",
+  "section": "sponsor_moves",
+  "sources": [
+   {
+    "name": "Legis1",
+    "url": "https://legis1.com/news/stonepeak-lobbying-hires-cornerstone-government"
+   }
+  ],
+  "players": "Stonepeak now has a three-person Cornerstone team registered on natural resources and energy/nuclear issues; one of them lists Senate Energy and Natural Resources Committee experience. The source also notes Stonepeak's April 27 agreement with Bernhard Capital Partners to acquire Cleco, a Louisiana utility.",
+  "why_it_matters": "A lobbying registration is a small signal, not a deal. It fits a sponsor with a regulated utility to close and an interest in energy policy, where permitting, large-load and nuclear rules affect value. It does not show a specific transaction. Watch for what Stonepeak says on Cleco approvals and any nuclear or power platform move.",
+  "why_you_care": "Minor read on where a rival is putting policy effort; useful context for how Stonepeak positions on utilities and nuclear, areas where MSIP may also compete.",
+  "firms": [
+   "Stonepeak"
+  ],
+  "companies": [
+   "Cornerstone Government Affairs",
+   "Cleco"
+  ],
+  "sectors": [
+   "Power & Renewables",
+   "Nuclear & SMR",
+   "Regulatory & Policy"
+  ],
+  "geo": [
+   "United States"
+  ],
+  "priority": "normal",
+  "situations": [],
+  "flags": [
+   "secondary_firm"
+  ],
+  "id": "2026-12-01-stonepeak-registers-cornerstone-government-affai-49a649",
+  "story_id": "story-stonepeak-registers-cornerstone-governme",
   "story_size": 1
  },
  {
@@ -112,6 +273,42 @@
   "flags": [],
   "id": "2026-12-01-spacex-air-permit-filing-proposes-up-to-4-3-gw-o-719892",
   "story_id": "story-spacex-air-permit-filing-proposes-up-to",
+  "story_size": 1
+ },
+ {
+  "date": "2026-12-01",
+  "headline": "Five state consumer advocates ask FERC to postpone PJM's Dec 9 capacity auction over data-centre load forecasts",
+  "section": "market_regulatory",
+  "sources": [
+   {
+    "name": "AI Data Center Insights – The Changelog, Ed. 20",
+    "url": "https://aidatacenterinsights.substack.com/p/the-changelog-edition-20"
+   },
+   {
+    "name": "Memesita (citing Reuters)",
+    "url": "https://www.memesita.com/five-state-advocates-ask-ferc-to-postpone-pjm-auction-over-data-center-costs/"
+   }
+  ],
+  "players": "Consumer advocate offices from Ohio, Maryland, Pennsylvania, Delaware and Illinois filed a complaint (FERC docket EL27-21) asking FERC to order a postponement by Dec 8; the auction opens Dec 9. PJM's board had said only a FERC order would let it delay, and PJM has asked FERC to deny the complaint. The advocates argue inflated data-centre demand forecasts could lock 67 million customers into billions in unnecessary costs.",
+  "why_it_matters": "The auction sets capacity prices, which drive cash flows for merchant generation and storage in PJM. A delay or a forecast change would move those values. FERC rejected most of PJM's interim large-load plan in October, so the auction is set to run on the 2026 load forecast unless FERC steps in. Watch for the Dec 7 answers and any FERC order by Dec 8.",
+  "why_you_care": "Any PJM power or storage asset MSIP owns or bids on is priced off this auction, so a FERC ruling before Dec 8 changes the revenue assumption in underwriting.",
+  "firms": [],
+  "companies": [
+   "PJM Interconnection"
+  ],
+  "sectors": [
+   "Regulatory & Policy",
+   "Digital Infrastructure",
+   "Power & Renewables"
+  ],
+  "geo": [
+   "United States"
+  ],
+  "priority": "high",
+  "situations": [],
+  "flags": [],
+  "id": "2026-12-01-house-passes-senate-amended-permitting-bill-249-021e99",
+  "story_id": "story-five-state-consumer-advocates-ask-ferc-t",
   "story_size": 1
  }
 ]

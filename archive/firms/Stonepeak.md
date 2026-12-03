@@ -1,6 +1,20 @@
 # Stonepeak
 
-20 items, 2026-05-11 to 2026-11-17.
+21 items, 2026-05-11 to 2026-12-01.
+
+---
+
+### **[watchlist]** Stonepeak registers Cornerstone Government Affairs, three lobbyists, for natural resources and energy/nuclear issues
+
+`2026-12-01` · Sponsor moves · [Legis1](https://legis1.com/news/stonepeak-lobbying-hires-cornerstone-government)
+
+**Deal / players.** Stonepeak now has a three-person Cornerstone team registered on natural resources and energy/nuclear issues; one of them lists Senate Energy and Natural Resources Committee experience. The source also notes Stonepeak's April 27 agreement with Bernhard Capital Partners to acquire Cleco, a Louisiana utility.
+
+**Why it matters.** A lobbying registration is a small signal, not a deal. It fits a sponsor with a regulated utility to close and an interest in energy policy, where permitting, large-load and nuclear rules affect value. It does not show a specific transaction. Watch for what Stonepeak says on Cleco approvals and any nuclear or power platform move.
+
+**Why you care.** Minor read on where a rival is putting policy effort; useful context for how Stonepeak positions on utilities and nuclear, areas where MSIP may also compete.
+
+<sub>Firms: Stonepeak · Sectors: Power & Renewables, Nuclear & SMR, Regulatory & Policy · Geo: United States · id: `2026-12-01-stonepeak-registers-cornerstone-government-affai-49a649`</sub>
 
 ---
 
