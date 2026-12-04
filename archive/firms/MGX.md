@@ -1,6 +1,20 @@
 # MGX
 
-2 items, 2026-06-23 to 2026-07-21.
+3 items, 2026-06-23 to 2026-12-01.
+
+---
+
+### GIP's AI infrastructure partnership reportedly at $20bn, two-thirds of its $30bn equity target
+
+`2026-12-01` · Market / regulatory · [Dakota - Private Markets This Week](https://www.dakota.com/resources/blog/private-markets-this-week-gips-ai-infrastructure-fund-hits-20b-warburg-targets-5b)
+
+**Deal / players.** GIP has reportedly raised $20bn for its open-end AI infrastructure partnership, up from $12.5B in January. The partnership was launched in September 2024 by BlackRock, GIP and MGX, with Microsoft, Nvidia and xAI also involved. It invests in data centres and supporting power infrastructure.
+
+**Why it matters.** This is a report, not a company announcement, so the figure should be treated as unconfirmed. If right, it shows a large pool of patient equity chasing data-centre and power assets, which supports high prices for powered land and gas-to-power. Watch for confirmation and for the deals it funds.
+
+**Why you care.** GIP is part of the AES consortium and is a likely bidder against MSIP for data-centre power assets, so its pool of unspent capital matters for pricing.
+
+<sub>Firms: Global Infrastructure Partners, MGX · Sectors: Funds & Fundraising, Digital Infrastructure · Geo: Global · id: `2026-12-01-gip-s-ai-infrastructure-partnership-reportedly-a-d80f78`</sub>
 
 ---
 

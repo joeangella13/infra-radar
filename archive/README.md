@@ -1,13 +1,13 @@
 # Archive
 
-464 items, 2026-01-13 to 2026-12-02.
+470 items, 2026-01-13 to 2026-12-03.
 
 Plain-text mirror of the JSON the site reads. Every item appears in its
 monthly file; items are additionally cross-filed by situation and by firm.
 
 ## By month
 
-- [2026-12](2026-12.md) — 8 items
+- [2026-12](2026-12.md) — 14 items
 - [2026-11](2026-11.md) — 68 items
 - [2026-10](2026-10.md) — 76 items
 - [2026-09](2026-09.md) — 46 items
@@ -35,14 +35,14 @@ monthly file; items are additionally cross-filed by situation and by firm.
 ## Firms
 
 - [MSIP](firms/MSIP.md) ◆ — 27 items
-- [Stonepeak](firms/Stonepeak.md) — 21 items
+- [Stonepeak](firms/Stonepeak.md) — 22 items
 - [Fortress Investment Group](firms/Fortress-Investment-Group.md) — 21 items
 - [I Squared Capital](firms/I-Squared-Capital.md) — 20 items
+- [EQT Infrastructure](firms/EQT-Infrastructure.md) — 16 items
 - [Brookfield](firms/Brookfield.md) — 15 items
-- [EQT Infrastructure](firms/EQT-Infrastructure.md) — 15 items
 - [KKR](firms/KKR.md) — 14 items
 - [Blackstone](firms/Blackstone.md) — 14 items
-- [Global Infrastructure Partners](firms/Global-Infrastructure-Partners.md) — 11 items
+- [Global Infrastructure Partners](firms/Global-Infrastructure-Partners.md) — 13 items
 - [Macquarie Asset Management](firms/Macquarie-Asset-Management.md) — 7 items
 - [IFM Investors](firms/IFM-Investors.md) — 7 items
 - [Meridiam](firms/Meridiam.md) — 7 items
@@ -55,6 +55,7 @@ monthly file; items are additionally cross-filed by situation and by firm.
 - [Copenhagen Infrastructure Partners](firms/Copenhagen-Infrastructure-Partners.md) — 3 items
 - [ArcLight](firms/ArcLight.md) — 3 items
 - [Apollo](firms/Apollo.md) — 3 items
+- [MGX](firms/MGX.md) — 3 items
 - [Antin](firms/Antin.md) — 2 items
 - [InfraVia](firms/InfraVia.md) — 2 items
 - [Basalt Infrastructure](firms/Basalt-Infrastructure.md) — 2 items
@@ -62,7 +63,6 @@ monthly file; items are additionally cross-filed by situation and by firm.
 - [Northleaf](firms/Northleaf.md) — 2 items
 - [CDPQ](firms/CDPQ.md) — 2 items
 - [GIC](firms/GIC.md) — 2 items
-- [MGX](firms/MGX.md) — 2 items
 - [Greenbriar Equity Group](firms/Greenbriar-Equity-Group.md) — 1 items
 - [DigitalBridge](firms/DigitalBridge.md) — 1 items
 - [Quinbrook](firms/Quinbrook.md) — 1 items

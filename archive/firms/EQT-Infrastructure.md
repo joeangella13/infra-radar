@@ -1,6 +1,20 @@
 # EQT Infrastructure
 
-15 items, 2026-05-07 to 2026-12-02.
+16 items, 2026-05-07 to 2026-12-03.
+
+---
+
+### **[watchlist]** AES take-private closed Dec 2 at $15 a share, $10.7bn equity value; CalPERS and QIA are in the GIP/EQT group
+
+`2026-12-03` · Sponsor moves · [Universal Asset Owners daily brief](https://www.universalassetowners.com/intelligence/uao-daily-brief-2026-12-03/)
+
+**Deal / players.** A consortium led by Global Infrastructure Partners and EQT completed its acquisition of AES on December 2. CalPERS and Qatar Investment Authority also participate. The briefing puts equity value at US$10.7bn, or US$15 a share, and says AES's Indiana and Ohio utilities stay as locally managed regulated businesses.
+
+**Why it matters.** Against the $35.1bn enterprise value already logged, equity is roughly 30% of the price, so most of the cost is debt and other claims that travel with AES. The regulated utilities give steady cash flows; the owners' room to add value sits in the rest of the portfolio. Watch for asset sales and capital plans.
+
+**Why you care.** EQT is a direct rival, and it now co-leads a $35bn power take-private with a pension fund and a sovereign as co-investors, which sets the scale bar for large power deals.
+
+<sub>Firms: EQT Infrastructure, Global Infrastructure Partners · Sectors: Power & Renewables · Geo: US · id: `2026-12-03-aes-take-private-closed-dec-2-at-15-a-share-10-7-1ad20b`</sub>
 
 ---
 

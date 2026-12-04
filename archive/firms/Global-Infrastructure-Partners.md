@@ -1,6 +1,20 @@
 # Global Infrastructure Partners
 
-11 items, 2026-05-15 to 2026-12-02.
+13 items, 2026-05-15 to 2026-12-03.
+
+---
+
+### **[watchlist]** AES take-private closed Dec 2 at $15 a share, $10.7bn equity value; CalPERS and QIA are in the GIP/EQT group
+
+`2026-12-03` · Sponsor moves · [Universal Asset Owners daily brief](https://www.universalassetowners.com/intelligence/uao-daily-brief-2026-12-03/)
+
+**Deal / players.** A consortium led by Global Infrastructure Partners and EQT completed its acquisition of AES on December 2. CalPERS and Qatar Investment Authority also participate. The briefing puts equity value at US$10.7bn, or US$15 a share, and says AES's Indiana and Ohio utilities stay as locally managed regulated businesses.
+
+**Why it matters.** Against the $35.1bn enterprise value already logged, equity is roughly 30% of the price, so most of the cost is debt and other claims that travel with AES. The regulated utilities give steady cash flows; the owners' room to add value sits in the rest of the portfolio. Watch for asset sales and capital plans.
+
+**Why you care.** EQT is a direct rival, and it now co-leads a $35bn power take-private with a pension fund and a sovereign as co-investors, which sets the scale bar for large power deals.
+
+<sub>Firms: EQT Infrastructure, Global Infrastructure Partners · Sectors: Power & Renewables · Geo: US · id: `2026-12-03-aes-take-private-closed-dec-2-at-15-a-share-10-7-1ad20b`</sub>
 
 ---
 
@@ -29,6 +43,20 @@
 **Why you care.** EQT is a direct rival and this is a priced benchmark for buying a power platform with data-centre customers; the closing notice and any early moves on the AES portfolio are worth tracking.
 
 <sub>Firms: EQT Infrastructure, Global Infrastructure Partners, CalPERS, Qatar Investment Authority · Sectors: Power & Renewables · Geo: US · id: `2026-12-01-aes-s-last-nyse-trading-day-was-due-dec-1-33-4bn-5d1eec`</sub>
+
+---
+
+### GIP's AI infrastructure partnership reportedly at $20bn, two-thirds of its $30bn equity target
+
+`2026-12-01` · Market / regulatory · [Dakota - Private Markets This Week](https://www.dakota.com/resources/blog/private-markets-this-week-gips-ai-infrastructure-fund-hits-20b-warburg-targets-5b)
+
+**Deal / players.** GIP has reportedly raised $20bn for its open-end AI infrastructure partnership, up from $12.5B in January. The partnership was launched in September 2024 by BlackRock, GIP and MGX, with Microsoft, Nvidia and xAI also involved. It invests in data centres and supporting power infrastructure.
+
+**Why it matters.** This is a report, not a company announcement, so the figure should be treated as unconfirmed. If right, it shows a large pool of patient equity chasing data-centre and power assets, which supports high prices for powered land and gas-to-power. Watch for confirmation and for the deals it funds.
+
+**Why you care.** GIP is part of the AES consortium and is a likely bidder against MSIP for data-centre power assets, so its pool of unspent capital matters for pricing.
+
+<sub>Firms: Global Infrastructure Partners, MGX · Sectors: Funds & Fundraising, Digital Infrastructure · Geo: Global · id: `2026-12-01-gip-s-ai-infrastructure-partnership-reportedly-a-d80f78`</sub>
 
 ---
 

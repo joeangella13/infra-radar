@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T12:46:26+00:00",
+ "generated_at": "2026-12-04T19:18:55+00:00",
  "site_title": "Infra Radar",
  "site_tagline": "Infrastructure PE deal flow, sector themes and tracked situations",
  "sections": [
@@ -20,7 +20,7 @@
    "label": "Tracked situations"
   }
  ],
- "total_items": 464,
+ "total_items": 470,
  "months": [
   "2026-12",
   "2026-11",
@@ -37,7 +37,7 @@
  ],
  "date_range": [
   "2026-01-13",
-  "2026-12-02"
+  "2026-12-03"
  ],
  "firms": [
   {
@@ -49,20 +49,20 @@
    "last_seen": "2026-11-24"
   },
   {
+   "name": "Stonepeak",
+   "watchlist": true,
+   "priority": false,
+   "count": 22,
+   "first_seen": "2026-05-11",
+   "last_seen": "2026-12-03"
+  },
+  {
    "name": "Fortress Investment Group",
    "watchlist": true,
    "priority": false,
    "count": 21,
    "first_seen": "2026-04-30",
    "last_seen": "2026-11-16"
-  },
-  {
-   "name": "Stonepeak",
-   "watchlist": true,
-   "priority": false,
-   "count": 21,
-   "first_seen": "2026-05-11",
-   "last_seen": "2026-12-01"
   },
   {
    "name": "I Squared Capital",
@@ -73,20 +73,20 @@
    "last_seen": "2026-11-03"
   },
   {
+   "name": "EQT Infrastructure",
+   "watchlist": true,
+   "priority": false,
+   "count": 16,
+   "first_seen": "2026-05-07",
+   "last_seen": "2026-12-03"
+  },
+  {
    "name": "Brookfield",
    "watchlist": true,
    "priority": false,
    "count": 15,
    "first_seen": "2026-06-30",
    "last_seen": "2026-11-09"
-  },
-  {
-   "name": "EQT Infrastructure",
-   "watchlist": true,
-   "priority": false,
-   "count": 15,
-   "first_seen": "2026-05-07",
-   "last_seen": "2026-12-02"
   },
   {
    "name": "Blackstone",
@@ -108,9 +108,9 @@
    "name": "Global Infrastructure Partners",
    "watchlist": true,
    "priority": false,
-   "count": 11,
+   "count": 13,
    "first_seen": "2026-05-15",
-   "last_seen": "2026-12-02"
+   "last_seen": "2026-12-03"
   },
   {
    "name": "IFM Investors",
@@ -247,6 +247,14 @@
    "count": 3,
    "first_seen": "2026-02-25",
    "last_seen": "2026-07-09"
+  },
+  {
+   "name": "MGX",
+   "watchlist": true,
+   "priority": false,
+   "count": 3,
+   "first_seen": "2026-06-23",
+   "last_seen": "2026-12-01"
   },
   {
    "name": "Antin",
@@ -431,14 +439,6 @@
    "count": 2,
    "first_seen": "2026-07-01",
    "last_seen": "2026-07-09"
-  },
-  {
-   "name": "MGX",
-   "watchlist": true,
-   "priority": false,
-   "count": 2,
-   "first_seen": "2026-06-23",
-   "last_seen": "2026-07-21"
   },
   {
    "name": "Mason Capital Management",
@@ -1398,27 +1398,27 @@
  "sectors": [
   {
    "name": "Power & Renewables",
-   "count": 175,
+   "count": 178,
    "first_seen": "2026-01-13",
-   "last_seen": "2026-12-02"
+   "last_seen": "2026-12-03"
   },
   {
    "name": "Digital Infrastructure",
-   "count": 144,
+   "count": 146,
    "first_seen": "2026-01-15",
    "last_seen": "2026-12-02"
   },
   {
    "name": "Regulatory & Policy",
-   "count": 85,
+   "count": 86,
    "first_seen": "2026-05-04",
-   "last_seen": "2026-12-02"
+   "last_seen": "2026-12-03"
   },
   {
    "name": "Midstream & Gas",
-   "count": 76,
+   "count": 77,
    "first_seen": "2026-04-30",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-02"
   },
   {
    "name": "Transport & Logistics",
@@ -1428,9 +1428,9 @@
   },
   {
    "name": "Funds & Fundraising",
-   "count": 63,
+   "count": 66,
    "first_seen": "2026-05-04",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-03"
   },
   {
    "name": "Energy Transition & Storage",
@@ -1477,6 +1477,72 @@
  ],
  "items": [
   {
+   "id": "2026-12-03-ubs-infrastructure-debt-near-long-term-lows-at-a-0dcb06",
+   "d": "2026-12-03",
+   "h": "UBS: infrastructure debt near long-term lows at about 44% of enterprise value; managers lean on co-investment",
+   "s": "market_regulatory",
+   "f": [],
+   "u": [],
+   "c": [
+    "Funds & Fundraising"
+   ],
+   "p": "normal",
+   "m": "2026-12",
+   "t": "story-ubs-infrastructure-debt-near-long-term-l",
+   "x": 0
+  },
+  {
+   "id": "2026-12-03-ferc-dockets-consumer-advocates-bid-to-delay-pjm-8f557d",
+   "d": "2026-12-03",
+   "h": "FERC dockets consumer advocates' bid to delay PJM's Dec 9 auction as EL27-21; PJM asks for denial or until Jan 8 to answer",
+   "s": "market_regulatory",
+   "f": [],
+   "u": [],
+   "c": [
+    "Regulatory & Policy",
+    "Power & Renewables"
+   ],
+   "p": "high",
+   "m": "2026-12",
+   "t": "story-ferc-dockets-consumer-advocates-bid-to-d",
+   "x": 0
+  },
+  {
+   "id": "2026-12-03-stonepeak-and-indonesia-s-danantara-sign-mou-to-457d42",
+   "d": "2026-12-03",
+   "h": "Stonepeak and Indonesia's Danantara sign MOU to explore Indonesian infrastructure investments; no amount disclosed",
+   "s": "sponsor_moves",
+   "f": [
+    "Stonepeak"
+   ],
+   "u": [],
+   "c": [
+    "Funds & Fundraising"
+   ],
+   "p": "normal",
+   "m": "2026-12",
+   "t": "story-stonepeak-and-indonesia-s-danantara-sign",
+   "x": 1
+  },
+  {
+   "id": "2026-12-03-aes-take-private-closed-dec-2-at-15-a-share-10-7-1ad20b",
+   "d": "2026-12-03",
+   "h": "AES take-private closed Dec 2 at $15 a share, $10.7bn equity value; CalPERS and QIA are in the GIP/EQT group",
+   "s": "sponsor_moves",
+   "f": [
+    "EQT Infrastructure",
+    "Global Infrastructure Partners"
+   ],
+   "u": [],
+   "c": [
+    "Power & Renewables"
+   ],
+   "p": "normal",
+   "m": "2026-12",
+   "t": "story-aes-take-private-closed-dec-2-at-15-a-sh",
+   "x": 1
+  },
+  {
    "id": "2026-12-02-aes-take-private-closes-dec-2-enterprise-value-n-a28569",
    "d": "2026-12-02",
    "h": "AES take-private closes Dec 2; enterprise value now put at about $35.1bn, up from $33.4bn at signing",
@@ -1508,6 +1574,40 @@
    "p": "normal",
    "m": "2026-12",
    "t": "story-nerc-large-load-standards-comments-due-d",
+   "x": 0
+  },
+  {
+   "id": "2026-12-02-williams-signs-2-5-gw-project-argo-power-deal-wi-3baf7e",
+   "d": "2026-12-02",
+   "h": "Williams signs 2.5 GW Project Argo power deal with an unnamed hyperscaler: first power Q4 2028, 20-year contract from 2030",
+   "s": "sector_themes",
+   "f": [],
+   "u": [],
+   "c": [
+    "Power & Renewables",
+    "Digital Infrastructure",
+    "Midstream & Gas"
+   ],
+   "p": "normal",
+   "m": "2026-12",
+   "t": "story-williams-signs-2-5-gw-project-argo-power",
+   "x": 0
+  },
+  {
+   "id": "2026-12-01-house-passes-senate-amended-permitting-bill-249-021e99",
+   "d": "2026-12-01",
+   "h": "Five state consumer advocates ask FERC to postpone PJM's Dec 9 capacity auction over data-centre load forecasts",
+   "s": "market_regulatory",
+   "f": [],
+   "u": [],
+   "c": [
+    "Regulatory & Policy",
+    "Digital Infrastructure",
+    "Power & Renewables"
+   ],
+   "p": "high",
+   "m": "2026-12",
+   "t": "story-five-state-consumer-advocates-ask-ferc-t",
    "x": 0
   },
   {
@@ -1581,23 +1681,6 @@
    "x": 0
   },
   {
-   "id": "2026-12-01-house-passes-senate-amended-permitting-bill-249-021e99",
-   "d": "2026-12-01",
-   "h": "Five state consumer advocates ask FERC to postpone PJM's Dec 9 capacity auction over data-centre load forecasts",
-   "s": "market_regulatory",
-   "f": [],
-   "u": [],
-   "c": [
-    "Regulatory & Policy",
-    "Digital Infrastructure",
-    "Power & Renewables"
-   ],
-   "p": "high",
-   "m": "2026-12",
-   "t": "story-five-state-consumer-advocates-ask-ferc-t",
-   "x": 0
-  },
-  {
    "id": "2026-12-01-aes-s-last-nyse-trading-day-was-due-dec-1-33-4bn-5d1eec",
    "d": "2026-12-01",
    "h": "AES's last NYSE trading day was due Dec 1; $33.4bn GIP/EQT take-private still expected to close Dec 2",
@@ -1616,6 +1699,25 @@
    "m": "2026-12",
    "t": "story-aes-gets-final-ferc-approval-for-gip-eqt",
    "x": 1
+  },
+  {
+   "id": "2026-12-01-gip-s-ai-infrastructure-partnership-reportedly-a-d80f78",
+   "d": "2026-12-01",
+   "h": "GIP's AI infrastructure partnership reportedly at $20bn, two-thirds of its $30bn equity target",
+   "s": "market_regulatory",
+   "f": [
+    "Global Infrastructure Partners",
+    "MGX"
+   ],
+   "u": [],
+   "c": [
+    "Funds & Fundraising",
+    "Digital Infrastructure"
+   ],
+   "p": "normal",
+   "m": "2026-12",
+   "t": "story-gip-s-ai-infrastructure-partnership-repo",
+   "x": 0
   },
   {
    "id": "2026-11-30-cambridge-associates-to-buy-majority-of-frankfur-501f8a",

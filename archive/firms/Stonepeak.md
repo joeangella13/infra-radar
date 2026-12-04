@@ -1,6 +1,20 @@
 # Stonepeak
 
-21 items, 2026-05-11 to 2026-12-01.
+22 items, 2026-05-11 to 2026-12-03.
+
+---
+
+### **[watchlist]** Stonepeak and Indonesia's Danantara sign MOU to explore Indonesian infrastructure investments; no amount disclosed
+
+`2026-12-03` · Sponsor moves · [Matrix News](https://web.matrixnews.in/news/wnbdsvh2nxxi4/danantara-and-stonepeak-agree-to-explore-indonesian-infrastructure-investments)
+
+**Deal / players.** Indonesia's Danantara investment agency and Stonepeak signed a memorandum of understanding on December 3, in Bali and New York, through Danantara Investment Management. It covers identifying, assessing and developing investments, supporting Stonepeak's Indonesian portfolio, and sharing deal information. Stonepeak began investing in Indonesia in 2021; no capital amount or asset is named.
+
+**Why it matters.** An MOU is not a deal and carries no capital commitment, so there are no cash flows to underwrite yet. What it gives Stonepeak is a state-backed partner and early deal flow in a market where it already owns assets, which can help it win bilateral processes. Watch for the first named asset or co-investment vehicle.
+
+**Why you care.** A direct rival is lining up sovereign deal flow in Indonesia, a market outside MSIP's mainly OECD focus, so this is a positioning point rather than a head-to-head contest.
+
+<sub>Firms: Stonepeak · Sectors: Funds & Fundraising · Geo: Indonesia · id: `2026-12-03-stonepeak-and-indonesia-s-danantara-sign-mou-to-457d42`</sub>
 
 ---
 
