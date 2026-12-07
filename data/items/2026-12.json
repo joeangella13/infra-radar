@@ -1,5 +1,106 @@
 [
  {
+  "date": "2026-12-07",
+  "headline": "Stonepeak says its Indonesian portfolio companies expect to invest over $5bn; Danantara MOU carries no amount",
+  "section": "sponsor_moves",
+  "sources": [
+   {
+    "name": "Adgully",
+    "url": "https://adgully.me/post/16709/new-asia-forum-closes-inaugural-edition-with-investor-interest"
+   }
+  ],
+  "players": "A summary of the New Asia Forum in Bali says Stonepeak and Danantara Investment Management signed an MOU to explore Indonesian investments. It adds that Stonepeak's portfolio companies operating in Indonesia expect to invest more than $5bn in the country. It describes Stonepeak as having about $98bn of assets under management, focused on digital infrastructure, energy transition, and transport and logistics.",
+  "why_it_matters": "The $5bn is planned spend by existing Stonepeak companies, so Stonepeak has a pipeline in Indonesia before any Danantara money arrives. The MOU only commits to exploring and has no amount. A sovereign co-investor could cut Stonepeak's equity cheque on Asian deals. Watch for a named asset or joint vehicle.",
+  "why_you_care": "Stonepeak is a main rival; this shows where it is leaning in Asia, a region where MSIP's Asia-Pacific team competes mainly through local relationships.",
+  "firms": [
+   "Stonepeak"
+  ],
+  "companies": [],
+  "sectors": [
+   "Digital Infrastructure",
+   "Transport & Logistics",
+   "Power & Renewables"
+  ],
+  "geo": [
+   "Indonesia"
+  ],
+  "priority": "normal",
+  "situations": [],
+  "flags": [
+   "secondary_firm"
+  ],
+  "id": "2026-12-07-stonepeak-says-its-indonesian-portfolio-companie-ff7510",
+  "story_id": "story-stonepeak-says-its-indonesian-portfolio",
+  "story_size": 1
+ },
+ {
+  "date": "2026-12-04",
+  "headline": "ERCOT pauses some large data-centre energisations while it audits grid impact; report due Dec 10",
+  "section": "market_regulatory",
+  "sources": [
+   {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/analysis/texas-data-center-boom-faces-a-roadblockbut-these-2-power-stocks-have-options-200692944"
+   },
+   {
+    "name": "Motley Fool",
+    "url": "https://www.fool.com/investing/2026/12/05/this-power-producer-sells-electricity-straight-to-ai-data-centers-heres-the-catch/"
+   }
+  ],
+  "players": "Investing.com reports ERCOT has temporarily paused certain energisation approvals for large data centres while it audits their grid impact, with a report due Dec 10, 2026. Motley Fool says Texas tightened large-load interconnection standards, paused certain approvals and imposed strict financial collateral requirements to weed out phantom projects. The two sources describe who acted slightly differently.",
+  "why_it_matters": "A pause on approvals slows how fast data-centre load can start drawing power, which pushes out revenue for developers and for generators tied to that load. Collateral rules aim to screen out speculative projects, which may make load forecasts firmer. ERCOT's large-load queue was recently put at 474 GW. Watch the Dec 10 report for new connection conditions.",
+  "why_you_care": "Texas is a core market for gas-to-power and data-centre deals; a pause and collateral rules change timing and credit assumptions you would put in any ERCOT-linked underwriting.",
+  "firms": [],
+  "companies": [
+   "ERCOT"
+  ],
+  "sectors": [
+   "Regulatory & Policy",
+   "Digital Infrastructure",
+   "Power & Renewables"
+  ],
+  "geo": [
+   "United States",
+   "Texas"
+  ],
+  "priority": "normal",
+  "situations": [],
+  "flags": [],
+  "id": "2026-12-04-ercot-pauses-some-large-data-centre-energisation-5bbb1a",
+  "story_id": "story-ercot-pauses-some-large-data-centre-ener",
+  "story_size": 1
+ },
+ {
+  "date": "2026-12-03",
+  "headline": "Blackstone Infrastructure Partners Europe fully committed after about €4bn of deals; to seek fresh fund capital",
+  "section": "market_regulatory",
+  "sources": [
+   {
+    "name": "Infrastructure Investor",
+    "url": "https://www.infrastructureinvestor.com/"
+   }
+  ],
+  "players": "Infrastructure Investor reported on Dec 3 (exclusive) that Blackstone Infrastructure Partners Europe has fully committed its original capital raised, after a year of sizeable deals worth about €4bn per the headline. Blackstone is set to seek fresh European fund capital. Fund size and target were not visible in the page I read.",
+  "why_it_matters": "A European vehicle that has put all its capital to work shows how quickly Blackstone deployed and that competition for European assets stayed strong. A new raise means more Blackstone money chasing the same core-plus deals. I only saw the headline and teaser, so size, timing and sector mix are unconfirmed; watch for a target and launch date.",
+  "why_you_care": "Blackstone is a watchlist rival; a refill for its European vehicle means more competition on the core-plus deals MSIP's Europe team also bids on.",
+  "firms": [
+   "Blackstone"
+  ],
+  "companies": [],
+  "sectors": [
+   "Funds & Fundraising"
+  ],
+  "geo": [
+   "Europe"
+  ],
+  "priority": "normal",
+  "situations": [],
+  "flags": [],
+  "id": "2026-12-03-blackstone-infrastructure-partners-europe-fully-0b454e",
+  "story_id": "story-blackstone-infrastructure-partners-europ",
+  "story_size": 1
+ },
+ {
   "date": "2026-12-03",
   "headline": "UBS: infrastructure debt near long-term lows at about 44% of enterprise value; managers lean on co-investment",
   "section": "market_regulatory",

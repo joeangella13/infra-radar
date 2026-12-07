@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T19:18:55+00:00",
+ "generated_at": "2026-12-07T23:56:19+00:00",
  "site_title": "Infra Radar",
  "site_tagline": "Infrastructure PE deal flow, sector themes and tracked situations",
  "sections": [
@@ -20,7 +20,7 @@
    "label": "Tracked situations"
   }
  ],
- "total_items": 470,
+ "total_items": 473,
  "months": [
   "2026-12",
   "2026-11",
@@ -37,7 +37,7 @@
  ],
  "date_range": [
   "2026-01-13",
-  "2026-12-03"
+  "2026-12-07"
  ],
  "firms": [
   {
@@ -52,9 +52,9 @@
    "name": "Stonepeak",
    "watchlist": true,
    "priority": false,
-   "count": 22,
+   "count": 23,
    "first_seen": "2026-05-11",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-07"
   },
   {
    "name": "Fortress Investment Group",
@@ -81,20 +81,20 @@
    "last_seen": "2026-12-03"
   },
   {
+   "name": "Blackstone",
+   "watchlist": true,
+   "priority": false,
+   "count": 15,
+   "first_seen": "2026-05-04",
+   "last_seen": "2026-12-03"
+  },
+  {
    "name": "Brookfield",
    "watchlist": true,
    "priority": false,
    "count": 15,
    "first_seen": "2026-06-30",
    "last_seen": "2026-11-09"
-  },
-  {
-   "name": "Blackstone",
-   "watchlist": true,
-   "priority": false,
-   "count": 14,
-   "first_seen": "2026-05-04",
-   "last_seen": "2026-11-16"
   },
   {
    "name": "KKR",
@@ -1398,21 +1398,21 @@
  "sectors": [
   {
    "name": "Power & Renewables",
-   "count": 178,
+   "count": 180,
    "first_seen": "2026-01-13",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-07"
   },
   {
    "name": "Digital Infrastructure",
-   "count": 146,
+   "count": 148,
    "first_seen": "2026-01-15",
-   "last_seen": "2026-12-02"
+   "last_seen": "2026-12-07"
   },
   {
    "name": "Regulatory & Policy",
-   "count": 86,
+   "count": 87,
    "first_seen": "2026-05-04",
-   "last_seen": "2026-12-03"
+   "last_seen": "2026-12-04"
   },
   {
    "name": "Midstream & Gas",
@@ -1422,13 +1422,13 @@
   },
   {
    "name": "Transport & Logistics",
-   "count": 66,
+   "count": 67,
    "first_seen": "2026-02-17",
-   "last_seen": "2026-11-24"
+   "last_seen": "2026-12-07"
   },
   {
    "name": "Funds & Fundraising",
-   "count": 66,
+   "count": 67,
    "first_seen": "2026-05-04",
    "last_seen": "2026-12-03"
   },
@@ -1476,6 +1476,59 @@
   }
  ],
  "items": [
+  {
+   "id": "2026-12-07-stonepeak-says-its-indonesian-portfolio-companie-ff7510",
+   "d": "2026-12-07",
+   "h": "Stonepeak says its Indonesian portfolio companies expect to invest over $5bn; Danantara MOU carries no amount",
+   "s": "sponsor_moves",
+   "f": [
+    "Stonepeak"
+   ],
+   "u": [],
+   "c": [
+    "Digital Infrastructure",
+    "Transport & Logistics",
+    "Power & Renewables"
+   ],
+   "p": "normal",
+   "m": "2026-12",
+   "t": "story-stonepeak-says-its-indonesian-portfolio",
+   "x": 1
+  },
+  {
+   "id": "2026-12-04-ercot-pauses-some-large-data-centre-energisation-5bbb1a",
+   "d": "2026-12-04",
+   "h": "ERCOT pauses some large data-centre energisations while it audits grid impact; report due Dec 10",
+   "s": "market_regulatory",
+   "f": [],
+   "u": [],
+   "c": [
+    "Regulatory & Policy",
+    "Digital Infrastructure",
+    "Power & Renewables"
+   ],
+   "p": "normal",
+   "m": "2026-12",
+   "t": "story-ercot-pauses-some-large-data-centre-ener",
+   "x": 0
+  },
+  {
+   "id": "2026-12-03-blackstone-infrastructure-partners-europe-fully-0b454e",
+   "d": "2026-12-03",
+   "h": "Blackstone Infrastructure Partners Europe fully committed after about €4bn of deals; to seek fresh fund capital",
+   "s": "market_regulatory",
+   "f": [
+    "Blackstone"
+   ],
+   "u": [],
+   "c": [
+    "Funds & Fundraising"
+   ],
+   "p": "normal",
+   "m": "2026-12",
+   "t": "story-blackstone-infrastructure-partners-europ",
+   "x": 0
+  },
   {
    "id": "2026-12-03-ubs-infrastructure-debt-near-long-term-lows-at-a-0dcb06",
    "d": "2026-12-03",

@@ -1,6 +1,20 @@
 # Blackstone
 
-14 items, 2026-05-04 to 2026-11-16.
+15 items, 2026-05-04 to 2026-12-03.
+
+---
+
+### Blackstone Infrastructure Partners Europe fully committed after about €4bn of deals; to seek fresh fund capital
+
+`2026-12-03` · Market / regulatory · [Infrastructure Investor](https://www.infrastructureinvestor.com/)
+
+**Deal / players.** Infrastructure Investor reported on Dec 3 (exclusive) that Blackstone Infrastructure Partners Europe has fully committed its original capital raised, after a year of sizeable deals worth about €4bn per the headline. Blackstone is set to seek fresh European fund capital. Fund size and target were not visible in the page I read.
+
+**Why it matters.** A European vehicle that has put all its capital to work shows how quickly Blackstone deployed and that competition for European assets stayed strong. A new raise means more Blackstone money chasing the same core-plus deals. I only saw the headline and teaser, so size, timing and sector mix are unconfirmed; watch for a target and launch date.
+
+**Why you care.** Blackstone is a watchlist rival; a refill for its European vehicle means more competition on the core-plus deals MSIP's Europe team also bids on.
+
+<sub>Firms: Blackstone · Sectors: Funds & Fundraising · Geo: Europe · id: `2026-12-03-blackstone-infrastructure-partners-europe-fully-0b454e`</sub>
 
 ---
 

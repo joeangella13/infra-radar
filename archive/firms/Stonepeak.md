@@ -1,6 +1,20 @@
 # Stonepeak
 
-22 items, 2026-05-11 to 2026-12-03.
+23 items, 2026-05-11 to 2026-12-07.
+
+---
+
+### **[watchlist]** Stonepeak says its Indonesian portfolio companies expect to invest over $5bn; Danantara MOU carries no amount
+
+`2026-12-07` · Sponsor moves · [Adgully](https://adgully.me/post/16709/new-asia-forum-closes-inaugural-edition-with-investor-interest)
+
+**Deal / players.** A summary of the New Asia Forum in Bali says Stonepeak and Danantara Investment Management signed an MOU to explore Indonesian investments. It adds that Stonepeak's portfolio companies operating in Indonesia expect to invest more than $5bn in the country. It describes Stonepeak as having about $98bn of assets under management, focused on digital infrastructure, energy transition, and transport and logistics.
+
+**Why it matters.** The $5bn is planned spend by existing Stonepeak companies, so Stonepeak has a pipeline in Indonesia before any Danantara money arrives. The MOU only commits to exploring and has no amount. A sovereign co-investor could cut Stonepeak's equity cheque on Asian deals. Watch for a named asset or joint vehicle.
+
+**Why you care.** Stonepeak is a main rival; this shows where it is leaning in Asia, a region where MSIP's Asia-Pacific team competes mainly through local relationships.
+
+<sub>Firms: Stonepeak · Sectors: Digital Infrastructure, Transport & Logistics, Power & Renewables · Geo: Indonesia · id: `2026-12-07-stonepeak-says-its-indonesian-portfolio-companie-ff7510`</sub>
 
 ---
 
