@@ -2,7 +2,21 @@
 
 North American wind and solar portfolio transactions
 
-7 items, 2026-05-27 to 2026-10-22.
+8 items, 2026-05-27 to 2026-12-08.
+
+---
+
+### Barnstable council lets easements for Avangrid's New England Wind 1 expire Dec 15, removing a key local approval
+
+`2026-12-08` · Tracked situations · [CommonWealth Beacon](https://commonwealthbeacon.org/energy/a-cape-cod-town-just-yanked-a-key-offshore-wind-approval-but-beacon-hill-might-get-the-last-word/)
+
+**Deal / players.** Barnstable's town council voted unanimously last week to let the easements expire on Dec 15, stripping Avangrid of an approval needed for New England Wind 1. The town says Avangrid has paid nothing yet, including a $2.4m reimbursement for sewer-upgrade costs, and Avangrid told it no payments would come before financial close. The state legislature may still have the final word. Avangrid owns half of Vineyard Wind with Copenhagen Infrastructure Partners.
+
+**Why it matters.** Local easements are a hard gate on offshore wind cable routes, and a town holding them can delay a project that has no payment obligations until financial close. This is a development-stage permitting risk, not operating cash flow. Watch Dec 15 and whether the legislature steps in. Any state fix would set a template for other Massachusetts offshore projects.
+
+**Why you care.** This is Avangrid's offshore project, a separate asset from the onshore ArcLight portfolio you worked on, so treat it as background on Avangrid's North American renewables exposure.
+
+<sub>Situations: avangrid_arclight · Sectors: Power & Renewables · Geo: US, Massachusetts · id: `2026-12-08-barnstable-council-lets-easements-for-avangrid-s-c0fd67`</sub>
 
 ---
 

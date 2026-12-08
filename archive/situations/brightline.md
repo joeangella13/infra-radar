@@ -2,7 +2,21 @@
 
 Passenger rail; bond restructuring, ridership, commuter rail
 
-33 items, 2026-05-15 to 2026-11-16.
+34 items, 2026-05-15 to 2026-12-04.
+
+---
+
+### Brightline parents file Chapter 11 plan on Dec 4; Jan 26 confirmation hearing proposed, $2.2bn Series 2024 bonds stay in place
+
+`2026-12-04` · Tracked situations · [Railway Supply](https://www.railway.supply/brightline-parent-companies-file-chapter-11-plan-propose-jan-26-hearing/), [Brightline press room](https://www.gobrightline.com/press-room/2026/brightline-florida-reaches-agreement-on-financial-restructuring), [KBRA](https://www.kbra.com/publications/TKFRYpWG/kbra-downgrades-ratings-for-brightline-florida-s-2-2-billion-revenue-bonds-to-c-from-ccc?format=web)
+
+**Deal / players.** Parent companies of the Miami–Orlando railroad filed their reorganisation plan in New Jersey on Dec 4, 71 days after the Sept 24 Chapter 11 filing, and propose a Jan 26 confirmation hearing. The plan is backed by Assured Guaranty, an ad hoc mutual-fund bondholder group, a second ad hoc group and the East noteholder group, all of which signed the amended restructuring support agreement. The operating company, Brightline Trains Florida, is not in Chapter 11.
+
+**Why it matters.** The operating company stays out of court and its $2.2bn Series 2024 tax-exempt bonds stay in place, so the fight is over parent-level debt and new money: $490m, of which $140m senior and $350m junior. KBRA cut the $2.2bn bonds to C in September, citing deferred debt service. Watch the Dec 16 disclosure-statement hearing, the Dec 21 consent date and the Jan 26 confirmation hearing.
+
+**Why you care.** Your Brightline deal is now on a court timetable; worth checking whether the new junior debt or the Florida rail footprint gives MSIP any angle.
+
+<sub>Situations: brightline · Sectors: Rail, Transport & Logistics · Geo: US, Florida · id: `2026-12-04-brightline-parents-file-chapter-11-plan-on-dec-4-7a91dd`</sub>
 
 ---
 

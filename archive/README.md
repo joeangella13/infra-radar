@@ -1,13 +1,13 @@
 # Archive
 
-473 items, 2026-01-13 to 2026-12-07.
+479 items, 2026-01-13 to 2026-12-08.
 
 Plain-text mirror of the JSON the site reads. Every item appears in its
 monthly file; items are additionally cross-filed by situation and by firm.
 
 ## By month
 
-- [2026-12](2026-12.md) — 17 items
+- [2026-12](2026-12.md) — 23 items
 - [2026-11](2026-11.md) — 68 items
 - [2026-10](2026-10.md) — 76 items
 - [2026-09](2026-09.md) — 46 items
@@ -22,8 +22,8 @@ monthly file; items are additionally cross-filed by situation and by firm.
 
 ## Tracked situations
 
-- [Avangrid / ArcLight Renewables](situations/avangrid_arclight.md) — 7 items
-- [Brightline Florida](situations/brightline.md) — 33 items
+- [Avangrid / ArcLight Renewables](situations/avangrid_arclight.md) — 8 items
+- [Brightline Florida](situations/brightline.md) — 34 items
 - [FTAI Infrastructure](situations/ftai_infrastructure.md) — 16 items
 - [Hydrostor](situations/hydrostor.md) — 10 items
 - [Jennmar / Weber Mining](situations/jennmar_weber.md) — 2 items
@@ -57,6 +57,7 @@ monthly file; items are additionally cross-filed by situation and by firm.
 - [Apollo](firms/Apollo.md) — 3 items
 - [MGX](firms/MGX.md) — 3 items
 - [Antin](firms/Antin.md) — 2 items
+- [Ares](firms/Ares.md) — 2 items
 - [InfraVia](firms/InfraVia.md) — 2 items
 - [Basalt Infrastructure](firms/Basalt-Infrastructure.md) — 2 items
 - [Tiger Infrastructure](firms/Tiger-Infrastructure.md) — 2 items
@@ -67,7 +68,6 @@ monthly file; items are additionally cross-filed by situation and by firm.
 - [DigitalBridge](firms/DigitalBridge.md) — 1 items
 - [Quinbrook](firms/Quinbrook.md) — 1 items
 - [Ridgewood Infrastructure](firms/Ridgewood-Infrastructure.md) — 1 items
-- [Ares](firms/Ares.md) — 1 items
 - [Actis](firms/Actis.md) — 1 items
 - [Argo Infrastructure](firms/Argo-Infrastructure.md) — 1 items
 - [OMERS](firms/OMERS.md) — 1 items

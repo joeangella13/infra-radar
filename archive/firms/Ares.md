@@ -1,6 +1,20 @@
 # Ares
 
-1 items, 2026-10-19 to 2026-10-19.
+2 items, 2026-10-19 to 2026-12-07.
+
+---
+
+### Ares closes Infrastructure Debt Fund VI at $8.1bn against $6bn target; $2.7bn committed across 23 investments
+
+`2026-12-07` · Market / regulatory · [Pensions & Investments](https://www.pionline.com/alternative-investments/pi-ares-infrastructure-credit-debit-fund-close/), [Wisevoter](https://wisevoter.com/world/2026/12/07/ares-infrastructure-debt-fund-vi-close)
+
+**Deal / players.** Ares announced the final close of Infrastructure Debt Fund VI on Dec 7 at $8.1bn, made up of $7.2bn of equity commitments and $900m of anticipated leverage. It lends across digital, energy, transport and utilities in North America, Europe and Asia-Pacific; borrowers' Ebitda averages above $500m. Total raised for Ares' infrastructure debt strategy is $13.4bn.
+
+**Why it matters.** A fund that beat its target by a third shows lenders still want infrastructure paper, which keeps debt cheap and plentiful for sponsors buying platforms. Borrowers averaging $500m-plus Ebitda points to larger assets, not mid-market. It also adds a large private lender competing with banks on data-centre and power financings. Watch spreads on new deals and how much of the fund goes to AI-linked borrowers.
+
+**Why you care.** More private credit available means more leverage and refinancing options when MSIP underwrites or exits, so it feeds directly into the financing assumptions in your models.
+
+<sub>Firms: Ares · Sectors: Funds & Fundraising · Geo: Global · id: `2026-12-07-ares-closes-infrastructure-debt-fund-vi-at-8-1bn-9b5d0d`</sub>
 
 ---
 
