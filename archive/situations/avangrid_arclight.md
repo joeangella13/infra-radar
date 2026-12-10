@@ -2,7 +2,21 @@
 
 North American wind and solar portfolio transactions
 
-8 items, 2026-05-27 to 2026-12-08.
+9 items, 2026-05-27 to 2026-12-09.
+
+---
+
+### Barnstable says Avangrid owes $2.4m for road work; Avangrid says no payment until financial close, not before 2029
+
+`2026-12-09` · Tracked situations · [NHPR](https://www.nhpr.org/2026-12-09/barnstable-wont-renew-easements-for-offshore-wind-cables)
+
+**Deal / players.** In a letter to Avangrid's chief development officer, Barnstable's town manager said the town has not been reimbursed for $2.4m spent on road work for wind infrastructure. Avangrid told the town no payment will be made until New England Wind 1 reaches financial close, expected no earlier than 2029 and possibly years later. Avangrid declined to say whether it could ask the state Energy Facilities Siting Board for cable permission and bypass the local denial.
+
+**Why it matters.** The easement fight is partly about money, and a financial close no earlier than 2029 shows how far New England Wind 1 is from construction funding. A state siting route could override the town, but Avangrid has not said it will use it. For anyone valuing the project, delay and extra community payments are the live risks.
+
+**Why you care.** Mostly background: this is Avangrid's offshore project, separate from the wind and solar portfolio work you did, but it tracks the same counterparty's permitting risk.
+
+<sub>Situations: avangrid_arclight · Sectors: Power & Renewables · Geo: US, Massachusetts · id: `2026-12-09-barnstable-says-avangrid-owes-2-4m-for-road-work-e46673`</sub>
 
 ---
 

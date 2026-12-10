@@ -1,6 +1,34 @@
 # I Squared Capital
 
-20 items, 2026-05-25 to 2026-11-03.
+22 items, 2026-05-25 to 2026-12-09.
+
+---
+
+### **[watchlist]** I Squared and InfraVia launch €2.5bn takeover offer for Germany's Ströer at €44.75 a share
+
+`2026-12-09` · Sponsor moves · [I Squared / InfraVia announcement (Business Wire via FinancialContent)](https://www.financialcontent.com/article/bizwire-2026-12-9-i-squared-capital-and-infravia-announce-public-takeover-offer-for-strer-se-and-co-kgaa-and-enter-into-investment-agreement), [Kirkland & Ellis](https://www.kirkland.com/news/press-release/2026/12/kirkland-advises-i-squared-and-infravia-on-public-takeover-offer-for-stroer), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-09/i-squared-infravia-said-to-near-2-5-billion-deal-for-stroeer)
+
+**Deal / players.** I Squared Capital and InfraVia Capital Partners announced on Dec 9 a voluntary public takeover offer for Ströer SE & Co. KGaA at €44.75 per share in cash, an equity valuation of about €2.5bn. The offer needs 65% acceptance, and closing is expected in Q2 2027. Bloomberg reports the bidders have already secured stakes from large shareholders holding about 44%, and co-founder Udo Müller will roll about 13% into the acquisition structure.
+
+**Why it matters.** This is a take-private at a reported 9% premium to Tuesday's close, with the founder rolling over rather than cashing out. Two infrastructure funds are treating an outdoor advertising business as an infrastructure-style asset, which shows how wide mid-market sponsors are casting. Watch whether the 65% threshold is met and whether the price moves once the offer document is out.
+
+**Why you care.** I Squared is a direct rival, and this is a listed media take-privatisation outside MSIP's usual transport, digital and energy-transition lanes, so it is a read on where rivals will stretch.
+
+<sub>Firms: I Squared Capital, InfraVia · Sectors: Digital Infrastructure · Geo: Germany · id: `2026-12-09-i-squared-and-infravia-launch-2-5bn-takeover-off-e072d6`</sub>
+
+---
+
+### **[watchlist]** I Squared-owned Low Carbon Infrastructure lines up $2.9bn for Illinois gas plant with carbon capture serving Google
+
+`2026-12-09` · Sponsor moves · [Bloomberg](https://bloomberg.com/news/articles/2026-12-09/i-squared-backed-firm-gets-2-9-billion-for-plant-to-power-google-data-centers), [Crain's Chicago Business](https://www.chicagobusiness.com/technology/ccb-google-data-center-decatur-illinois-deal-20261209/), [POWER Magazine](https://www.powermag.com/category/data-centers/)
+
+**Deal / players.** Houston-based Low Carbon Infrastructure (LCI), owned by I Squared Capital, secured $2.9bn of financing for a gas power plant in Decatur, Illinois that will help power Google. POWER reports the 400-MW plant, which integrates carbon capture and permanent geologic storage, reached final investment decision and started full construction on Dec 9. The debt/equity split, lenders and contract terms were not in the sources I read.
+
+**Why it matters.** Lenders are funding a hyperscaler-linked gas plant with carbon capture, a template for power-for-AI projects. The split of the $2.9bn between debt and equity, and what it covers beyond the 400 MW, is not disclosed, so cost per MW cannot be marked yet. Watch the Google contract terms and the carbon storage permits.
+
+**Why you care.** A rival's portfolio company now has a financed, hyperscaler-linked gas-plus-capture build, a live comp for any MSIP power-for-data-centre underwriting.
+
+<sub>Firms: I Squared Capital · Sectors: Power & Renewables, Energy Transition & Storage, Digital Infrastructure · Geo: US, Illinois · id: `2026-12-09-i-squared-owned-low-carbon-infrastructure-lines-8f6e76`</sub>
 
 ---
 

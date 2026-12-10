@@ -1,6 +1,20 @@
 # Fortress Investment Group
 
-21 items, 2026-04-30 to 2026-11-16.
+22 items, 2026-04-30 to 2026-12-09.
+
+---
+
+### Brightline disclosure statement: parent found no buyer after approaching dozens of investors; total debt about $7.1bn
+
+`2026-12-09` · Tracked situations · [WUSF](https://www.wusf.org/transportation/2026-12-09/no-haircut-for-most-brightline-lenders-as-rail-service-restructures-heavy-debt-load), [WLRN](https://www.wlrn.org/business/2026-12-09/no-haircut-for-most-brightline-lenders-as-rail-service-restructures-heavy-debt-load)
+
+**Deal / players.** Brightline's disclosure statement, filed with the New Jersey bankruptcy court on Friday, says the parent spent more than a year trying to sell part or all of itself and contacted dozens of investors, and no one wanted an ownership position. Reporting puts total debt at about $7.1bn and says most lenders face no haircut; lenders have until late January to decide. The subsidiary running the Miami-Orlando trains is outside the filing, and the company lost over $100m in the first nine months of the year.
+
+**Why it matters.** A year of marketing the company produced no equity buyer, which is a hard data point on what the market will pay for a ramp-up passenger rail asset with weak early cash flows. The restructuring extends debt rather than cutting it, so value rests on ridership and revenue growth, both reported to be rising. Watch the January lender vote and the proposed Jan 26 confirmation hearing.
+
+**Why you care.** You worked on Brightline at Rothschild; the failed sale process is the key datapoint on equity appetite, and worth knowing before US passenger rail comes up at MSIP.
+
+<sub>Firms: Fortress Investment Group · Situations: brightline · Sectors: Rail, Transport & Logistics · Geo: US, Florida · id: `2026-12-09-brightline-disclosure-statement-parent-found-no-95d7b6`</sub>
 
 ---
 

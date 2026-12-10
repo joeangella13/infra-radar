@@ -1,6 +1,20 @@
 # Copenhagen Infrastructure Partners
 
-3 items, 2026-06-19 to 2026-10-13.
+4 items, 2026-06-19 to 2026-12-09.
+
+---
+
+### Ares buys 2.5% of Copenhagen Infrastructure Partners from Vestas and forms investing partnership; price undisclosed
+
+`2026-12-09` · Sponsor moves · [ESG Today](https://www.esgtoday.com/ares-takes-stake-in-copenhagen-infrastructure-partners-to-expand-energy-transition-investing/), [TradingView News](https://www.tradingview.com/news/tradingview:6ad123253e704:0-copenhagen-infrastructure-partners-p-s-partners-with-ares-ares-acquires-2-5-stake/)
+
+**Deal / players.** Ares and Copenhagen Infrastructure Partners announced a long-term partnership covering product innovation, joint investments and capital solutions. As part of it, Ares bought a 2.5% equity stake in CIP from Vestas for cash. Terms were not disclosed, and Vestas, which held 25% of CIP, stays a significant shareholder; Ares may buy a further minority stake, but that is not committed.
+
+**Why it matters.** A large credit and private-markets manager is buying into a leading energy-transition fund manager, a sign that GP stakes plus joint investing are becoming a route for capital into renewables and power. With no price disclosed there is no valuation read on CIP. Watch for Ares co-investing alongside CIP funds and for any exercise of the further stake.
+
+**Why you care.** Mostly background: Ares gains a route into energy-transition deals through CIP, which could mean another well-funded co-investor in MSIP's energy-transition space.
+
+<sub>Firms: Ares, Copenhagen Infrastructure Partners · Sectors: Power & Renewables, Funds & Fundraising · Geo: Europe · id: `2026-12-09-ares-buys-2-5-of-copenhagen-infrastructure-partn-1c6ddc`</sub>
 
 ---
 

@@ -2,7 +2,21 @@
 
 Energy engineering and marine construction
 
-8 items, 2026-05-18 to 2026-11-19.
+9 items, 2026-05-18 to 2026-12-08.
+
+---
+
+### McDermott reports Q3 2026 results; headline cites $2.6bn revenue and trailing adjusted EBITDA of $536m
+
+`2026-12-08` · Tracked situations · [PR Newswire (McDermott)](https://prnewswire.com/news-releases/mcdermott-announces-third-quarter-2026-results-302959639.html)
+
+**Deal / players.** McDermott International announced third-quarter 2026 results on Dec 8. The release headline cites revenue of $2.6bn and trailing-twelve-month adjusted EBITDA of $536m. CEO Michael McKelvy said disciplined project execution and a selective approach to new business remain central to the strategy.
+
+**Why it matters.** The headline gives scale and trailing earnings, but I did not read the quarter detail, backlog or refinancing terms, so treat this as a first look. Management's line about being selective on new business points to margin over volume. Pull the full release for backlog and net debt before using it as a marine and offshore engineering comp.
+
+**Why you care.** Fresh numbers on a company you worked on at Rothschild; check backlog and net debt in the full release to see whether the thesis you underwrote still holds.
+
+<sub>Situations: mcdermott_nmdc · Sectors: Midstream & Gas · Geo: US · id: `2026-12-08-mcdermott-reports-q3-2026-results-headline-cites-e023d6`</sub>
 
 ---
 

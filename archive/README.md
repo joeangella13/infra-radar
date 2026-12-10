@@ -1,13 +1,13 @@
 # Archive
 
-479 items, 2026-01-13 to 2026-12-08.
+487 items, 2026-01-13 to 2026-12-09.
 
 Plain-text mirror of the JSON the site reads. Every item appears in its
 monthly file; items are additionally cross-filed by situation and by firm.
 
 ## By month
 
-- [2026-12](2026-12.md) — 23 items
+- [2026-12](2026-12.md) — 31 items
 - [2026-11](2026-11.md) — 68 items
 - [2026-10](2026-10.md) — 76 items
 - [2026-09](2026-09.md) — 46 items
@@ -22,13 +22,13 @@ monthly file; items are additionally cross-filed by situation and by firm.
 
 ## Tracked situations
 
-- [Avangrid / ArcLight Renewables](situations/avangrid_arclight.md) — 8 items
-- [Brightline Florida](situations/brightline.md) — 34 items
+- [Avangrid / ArcLight Renewables](situations/avangrid_arclight.md) — 9 items
+- [Brightline Florida](situations/brightline.md) — 35 items
 - [FTAI Infrastructure](situations/ftai_infrastructure.md) — 16 items
 - [Hydrostor](situations/hydrostor.md) — 10 items
 - [Jennmar / Weber Mining](situations/jennmar_weber.md) — 2 items
 - [LOGISTEC / Termont](situations/logistec_termont.md) — 9 items
-- [McDermott / NMDC](situations/mcdermott_nmdc.md) — 8 items
+- [McDermott / NMDC](situations/mcdermott_nmdc.md) — 9 items
 - [Odfjell Terminals](situations/odfjell_terminals.md) — 5 items
 - [Sisu / Miratech](situations/sisu_miratech.md) — 6 items
 
@@ -36,8 +36,8 @@ monthly file; items are additionally cross-filed by situation and by firm.
 
 - [MSIP](firms/MSIP.md) ◆ — 27 items
 - [Stonepeak](firms/Stonepeak.md) — 23 items
-- [Fortress Investment Group](firms/Fortress-Investment-Group.md) — 21 items
-- [I Squared Capital](firms/I-Squared-Capital.md) — 20 items
+- [I Squared Capital](firms/I-Squared-Capital.md) — 22 items
+- [Fortress Investment Group](firms/Fortress-Investment-Group.md) — 22 items
 - [EQT Infrastructure](firms/EQT-Infrastructure.md) — 16 items
 - [Brookfield](firms/Brookfield.md) — 15 items
 - [Blackstone](firms/Blackstone.md) — 15 items
@@ -49,16 +49,16 @@ monthly file; items are additionally cross-filed by situation and by firm.
 - [Energy Capital Partners](firms/Energy-Capital-Partners.md) — 5 items
 - [Partners Group](firms/Partners-Group.md) — 5 items
 - [CPP Investments](firms/CPP-Investments.md) — 5 items
+- [Copenhagen Infrastructure Partners](firms/Copenhagen-Infrastructure-Partners.md) — 4 items
 - [Carlyle](firms/Carlyle.md) — 4 items
 - [Grain Management](firms/Grain-Management.md) — 4 items
 - [ADIA](firms/ADIA.md) — 4 items
-- [Copenhagen Infrastructure Partners](firms/Copenhagen-Infrastructure-Partners.md) — 3 items
 - [ArcLight](firms/ArcLight.md) — 3 items
 - [Apollo](firms/Apollo.md) — 3 items
+- [Ares](firms/Ares.md) — 3 items
+- [InfraVia](firms/InfraVia.md) — 3 items
 - [MGX](firms/MGX.md) — 3 items
 - [Antin](firms/Antin.md) — 2 items
-- [Ares](firms/Ares.md) — 2 items
-- [InfraVia](firms/InfraVia.md) — 2 items
 - [Basalt Infrastructure](firms/Basalt-Infrastructure.md) — 2 items
 - [Tiger Infrastructure](firms/Tiger-Infrastructure.md) — 2 items
 - [Northleaf](firms/Northleaf.md) — 2 items
