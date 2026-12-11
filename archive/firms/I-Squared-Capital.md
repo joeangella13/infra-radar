@@ -1,6 +1,20 @@
 # I Squared Capital
 
-22 items, 2026-05-25 to 2026-12-09.
+23 items, 2026-05-25 to 2026-12-10.
+
+---
+
+### **[watchlist]** I Squared's oOh!media takeover reported complete on Dec 10, after bid rose from A$1.45 to A$1.60 a share
+
+`2026-12-10` · Sponsor moves · [MarketScreener](https://www.marketscreener.com/news/i-squared-capital-advisors-llc-completed-the-acquisition-of-ooh-media-limited-from-a-group-of-share-ce7850dbdf81f224)
+
+**Deal / players.** MarketScreener reports I Squared completed its acquisition of ASX-listed oOh!media on Dec 10, 2026. It began with an unsolicited A$1.45 a share indicative offer on May 11, raised it to A$1.60 on June 15, and signed a binding scheme agreement on Aug 9. The first offer was valued at about A$900m. Pacific Equity Partners and Oaktree had also made indicative proposals. JP Morgan advised I Squared.
+
+**Why it matters.** Out-of-home media is being bought as infrastructure: roadside and transit screens on long-term site contracts, with digital upgrades as the growth lever. The price rose about 10% from the first bid once rival bidders appeared, which sets a take-private premium reference. I Squared and InfraVia launched a €44.75 a share offer for Ströer this week, so it is now working the same theme in two regions.
+
+**Why you care.** A direct competitor has taken a listed asset private and is pursuing a second outdoor-media deal; MSIP has not been in either, but the pricing is a take-private comp.
+
+<sub>Firms: I Squared Capital · Sectors: Digital Infrastructure · Geo: Australia, New Zealand · id: `2026-12-10-i-squared-s-ooh-media-takeover-reported-complete-63b3d1`</sub>
 
 ---
 

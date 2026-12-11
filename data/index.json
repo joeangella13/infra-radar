@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T01:01:31+00:00",
+ "generated_at": "2026-12-11T03:41:31+00:00",
  "site_title": "Infra Radar",
  "site_tagline": "Infrastructure PE deal flow, sector themes and tracked situations",
  "sections": [
@@ -20,7 +20,7 @@
    "label": "Tracked situations"
   }
  ],
- "total_items": 487,
+ "total_items": 490,
  "months": [
   "2026-12",
   "2026-11",
@@ -37,7 +37,7 @@
  ],
  "date_range": [
   "2026-01-13",
-  "2026-12-09"
+  "2026-12-10"
  ],
  "firms": [
   {
@@ -47,6 +47,14 @@
    "count": 27,
    "first_seen": "2026-01-15",
    "last_seen": "2026-11-24"
+  },
+  {
+   "name": "I Squared Capital",
+   "watchlist": true,
+   "priority": false,
+   "count": 23,
+   "first_seen": "2026-05-25",
+   "last_seen": "2026-12-10"
   },
   {
    "name": "Stonepeak",
@@ -62,14 +70,6 @@
    "priority": false,
    "count": 22,
    "first_seen": "2026-04-30",
-   "last_seen": "2026-12-09"
-  },
-  {
-   "name": "I Squared Capital",
-   "watchlist": true,
-   "priority": false,
-   "count": 22,
-   "first_seen": "2026-05-25",
    "last_seen": "2026-12-09"
   },
   {
@@ -1398,21 +1398,21 @@
  "sectors": [
   {
    "name": "Power & Renewables",
-   "count": 187,
+   "count": 189,
    "first_seen": "2026-01-13",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-10"
   },
   {
    "name": "Digital Infrastructure",
-   "count": 153,
+   "count": 155,
    "first_seen": "2026-01-15",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-10"
   },
   {
    "name": "Regulatory & Policy",
-   "count": 89,
+   "count": 91,
    "first_seen": "2026-05-04",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-10"
   },
   {
    "name": "Midstream & Gas",
@@ -1476,6 +1476,56 @@
   }
  ],
  "items": [
+  {
+   "id": "2026-12-10-i-squared-s-ooh-media-takeover-reported-complete-63b3d1",
+   "d": "2026-12-10",
+   "h": "I Squared's oOh!media takeover reported complete on Dec 10, after bid rose from A$1.45 to A$1.60 a share",
+   "s": "sponsor_moves",
+   "f": [
+    "I Squared Capital"
+   ],
+   "u": [],
+   "c": [
+    "Digital Infrastructure"
+   ],
+   "p": "normal",
+   "m": "2026-12",
+   "t": "story-i-squared-s-ooh-media-takeover-reported",
+   "x": 1
+  },
+  {
+   "id": "2026-12-10-ercot-disqualifies-18-data-centre-projects-11-23-27fb21",
+   "d": "2026-12-10",
+   "h": "ERCOT disqualifies 18 data-centre projects (11,237 MW) from Batch Zero; one report counts 344 projects, 180,072 MW, as cleared",
+   "s": "market_regulatory",
+   "f": [],
+   "u": [],
+   "c": [
+    "Power & Renewables",
+    "Digital Infrastructure",
+    "Regulatory & Policy"
+   ],
+   "p": "high",
+   "m": "2026-12",
+   "t": "story-ercot-disqualifies-18-data-centre-projec",
+   "x": 0
+  },
+  {
+   "id": "2026-12-09-pjm-2029-30-capacity-auction-window-runs-dec-915-ad39b8",
+   "d": "2026-12-09",
+   "h": "PJM 2029/30 capacity auction window runs Dec 9–15 with a $337.83/MW-day cap; results due Dec 22",
+   "s": "market_regulatory",
+   "f": [],
+   "u": [],
+   "c": [
+    "Power & Renewables",
+    "Regulatory & Policy"
+   ],
+   "p": "normal",
+   "m": "2026-12",
+   "t": "story-pjm-2029-30-capacity-auction-window-runs",
+   "x": 0
+  },
   {
    "id": "2026-12-09-brightline-disclosure-statement-parent-found-no-95d7b6",
    "d": "2026-12-09",
