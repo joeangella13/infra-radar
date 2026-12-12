@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T03:41:31+00:00",
+ "generated_at": "2026-12-12T03:33:01+00:00",
  "site_title": "Infra Radar",
  "site_tagline": "Infrastructure PE deal flow, sector themes and tracked situations",
  "sections": [
@@ -20,7 +20,7 @@
    "label": "Tracked situations"
   }
  ],
- "total_items": 490,
+ "total_items": 492,
  "months": [
   "2026-12",
   "2026-11",
@@ -37,7 +37,7 @@
  ],
  "date_range": [
   "2026-01-13",
-  "2026-12-10"
+  "2026-12-11"
  ],
  "firms": [
   {
@@ -49,20 +49,20 @@
    "last_seen": "2026-11-24"
   },
   {
+   "name": "Stonepeak",
+   "watchlist": true,
+   "priority": false,
+   "count": 24,
+   "first_seen": "2026-05-11",
+   "last_seen": "2026-12-10"
+  },
+  {
    "name": "I Squared Capital",
    "watchlist": true,
    "priority": false,
    "count": 23,
    "first_seen": "2026-05-25",
    "last_seen": "2026-12-10"
-  },
-  {
-   "name": "Stonepeak",
-   "watchlist": true,
-   "priority": false,
-   "count": 23,
-   "first_seen": "2026-05-11",
-   "last_seen": "2026-12-07"
   },
   {
    "name": "Fortress Investment Group",
@@ -1398,15 +1398,15 @@
  "sectors": [
   {
    "name": "Power & Renewables",
-   "count": 189,
+   "count": 190,
    "first_seen": "2026-01-13",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "name": "Digital Infrastructure",
-   "count": 155,
+   "count": 156,
    "first_seen": "2026-01-15",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-11"
   },
   {
    "name": "Regulatory & Policy",
@@ -1416,15 +1416,15 @@
   },
   {
    "name": "Midstream & Gas",
-   "count": 79,
+   "count": 80,
    "first_seen": "2026-04-30",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-11"
   },
   {
    "name": "Funds & Fundraising",
-   "count": 70,
+   "count": 71,
    "first_seen": "2026-05-04",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-10"
   },
   {
    "name": "Transport & Logistics",
@@ -1477,6 +1477,23 @@
  ],
  "items": [
   {
+   "id": "2026-12-11-burtech-spac-to-merge-with-power-upp-a-gas-to-po-73cd8c",
+   "d": "2026-12-11",
+   "h": "Burtech SPAC to merge with Power Upp, a gas-to-power platform; contemplated 10-year deal at $0.14/kWh for Texas data centre",
+   "s": "sector_themes",
+   "f": [],
+   "u": [],
+   "c": [
+    "Power & Renewables",
+    "Digital Infrastructure",
+    "Midstream & Gas"
+   ],
+   "p": "normal",
+   "m": "2026-12",
+   "t": "story-burtech-spac-to-merge-with-power-upp-a-g",
+   "x": 0
+  },
+  {
    "id": "2026-12-10-i-squared-s-ooh-media-takeover-reported-complete-63b3d1",
    "d": "2026-12-10",
    "h": "I Squared's oOh!media takeover reported complete on Dec 10, after bid rose from A$1.45 to A$1.60 a share",
@@ -1509,6 +1526,23 @@
    "m": "2026-12",
    "t": "story-ercot-disqualifies-18-data-centre-projec",
    "x": 0
+  },
+  {
+   "id": "2026-12-10-stonepeak-plus-infra2-trust-issues-1-000-000-uni-17ab62",
+   "d": "2026-12-10",
+   "h": "Stonepeak-Plus INFRA2 Trust issues 1,000,000 units at $100 each; ASX trading due Dec 14",
+   "s": "market_regulatory",
+   "f": [
+    "Stonepeak"
+   ],
+   "u": [],
+   "c": [
+    "Funds & Fundraising"
+   ],
+   "p": "normal",
+   "m": "2026-12",
+   "t": "story-stonepeak-plus-infra2-trust-issues-1-000",
+   "x": 1
   },
   {
    "id": "2026-12-09-pjm-2029-30-capacity-auction-window-runs-dec-915-ad39b8",

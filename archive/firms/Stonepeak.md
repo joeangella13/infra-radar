@@ -1,6 +1,20 @@
 # Stonepeak
 
-23 items, 2026-05-11 to 2026-12-07.
+24 items, 2026-05-11 to 2026-12-10.
+
+---
+
+### **[watchlist]** Stonepeak-Plus INFRA2 Trust issues 1,000,000 units at $100 each; ASX trading due Dec 14
+
+`2026-12-10` · Market / regulatory · [Kalkine Media (ASX pre-quotation disclosure)](https://kalkinemedia.com/au/news/announcements/stonepeak-plus-infra2-trust-finalizes-issuance-of-1000000-units-at-10000-each-ahead-of-asx-launch-on-14-december-2026)
+
+**Deal / players.** Equity Trustees, as responsible entity, filed a pre-quotation disclosure on Dec 10 confirming the offer closed with 1,000,000 units issued at $100 each. Trading on the ASX under SP2 is due to start Monday Dec 14. The trust expects to hold about 28.2% of each of Asset Holding Trust 1 and 2, above the roughly 23% estimated in the product disclosure statement. The ASX granted a waiver on the term of the investment management agreement with Stonepeak-Plus Infra Debt Management.
+
+**Why it matters.** It is another listed retail vehicle from Stonepeak, so the firm is widening how it raises capital beyond institutional funds. The higher-than-planned holding suggests demand ran above what the offer document assumed. The size is small next to flagship funds. Watch where units trade versus the $100 issue price after Dec 14.
+
+**Why you care.** Background on how a direct competitor is tapping retail money, which can add to the pool of buyers for infrastructure assets. Nothing here touches MSIP deals.
+
+<sub>Firms: Stonepeak · Sectors: Funds & Fundraising · Geo: Australia · id: `2026-12-10-stonepeak-plus-infra2-trust-issues-1-000-000-uni-17ab62`</sub>
 
 ---
 
