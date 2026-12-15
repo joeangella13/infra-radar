@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T03:33:01+00:00",
+ "generated_at": "2026-12-15T07:50:52+00:00",
  "site_title": "Infra Radar",
  "site_tagline": "Infrastructure PE deal flow, sector themes and tracked situations",
  "sections": [
@@ -20,7 +20,7 @@
    "label": "Tracked situations"
   }
  ],
- "total_items": 492,
+ "total_items": 495,
  "months": [
   "2026-12",
   "2026-11",
@@ -37,7 +37,7 @@
  ],
  "date_range": [
   "2026-01-13",
-  "2026-12-11"
+  "2026-12-14"
  ],
  "firms": [
   {
@@ -52,9 +52,9 @@
    "name": "Stonepeak",
    "watchlist": true,
    "priority": false,
-   "count": 24,
+   "count": 25,
    "first_seen": "2026-05-11",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-14"
   },
   {
    "name": "I Squared Capital",
@@ -97,20 +97,20 @@
    "last_seen": "2026-11-09"
   },
   {
+   "name": "Global Infrastructure Partners",
+   "watchlist": true,
+   "priority": false,
+   "count": 14,
+   "first_seen": "2026-05-15",
+   "last_seen": "2026-12-11"
+  },
+  {
    "name": "KKR",
    "watchlist": true,
    "priority": false,
    "count": 14,
    "first_seen": "2026-06-10",
    "last_seen": "2026-11-20"
-  },
-  {
-   "name": "Global Infrastructure Partners",
-   "watchlist": true,
-   "priority": false,
-   "count": 13,
-   "first_seen": "2026-05-15",
-   "last_seen": "2026-12-03"
   },
   {
    "name": "IFM Investors",
@@ -1398,15 +1398,15 @@
  "sectors": [
   {
    "name": "Power & Renewables",
-   "count": 190,
+   "count": 191,
    "first_seen": "2026-01-13",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-14"
   },
   {
    "name": "Digital Infrastructure",
-   "count": 156,
+   "count": 157,
    "first_seen": "2026-01-15",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-14"
   },
   {
    "name": "Regulatory & Policy",
@@ -1422,9 +1422,9 @@
   },
   {
    "name": "Funds & Fundraising",
-   "count": 71,
+   "count": 72,
    "first_seen": "2026-05-04",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-14"
   },
   {
    "name": "Transport & Logistics",
@@ -1477,6 +1477,39 @@
  ],
  "items": [
   {
+   "id": "2026-12-14-new-era-energy-digital-signs-20-year-up-to-207-m-796ab7",
+   "d": "2026-12-14",
+   "h": "New Era Energy & Digital signs 20-year, up to 207 MW firm power deal with a Vistra unit for Permian data centre site",
+   "s": "sector_themes",
+   "f": [],
+   "u": [],
+   "c": [
+    "Digital Infrastructure",
+    "Power & Renewables"
+   ],
+   "p": "normal",
+   "m": "2026-12",
+   "t": "story-new-era-energy-digital-signs-20-year-up",
+   "x": 0
+  },
+  {
+   "id": "2026-12-14-stonepeak-plus-infra2-trust-starts-asx-trading-a-7f08da",
+   "d": "2026-12-14",
+   "h": "Stonepeak-Plus INFRA2 Trust starts ASX trading as SP2; demand topped A$168m against a A$100m offer",
+   "s": "sponsor_moves",
+   "f": [
+    "Stonepeak"
+   ],
+   "u": [],
+   "c": [
+    "Funds & Fundraising"
+   ],
+   "p": "normal",
+   "m": "2026-12",
+   "t": "story-stonepeak-plus-infra2-trust-starts-asx-t",
+   "x": 1
+  },
+  {
    "id": "2026-12-11-burtech-spac-to-merge-with-power-upp-a-gas-to-po-73cd8c",
    "d": "2026-12-11",
    "h": "Burtech SPAC to merge with Power Upp, a gas-to-power platform; contemplated 10-year deal at $0.14/kWh for Texas data centre",
@@ -1491,6 +1524,21 @@
    "p": "normal",
    "m": "2026-12",
    "t": "story-burtech-spac-to-merge-with-power-upp-a-g",
+   "x": 0
+  },
+  {
+   "id": "2026-12-11-blackrock-s-gip-completes-cash-purchase-of-40-of-cb29f9",
+   "d": "2026-12-11",
+   "h": "BlackRock's GIP completes cash purchase of 40% of Aboitiz InfraCapital, closing Dec 10",
+   "s": "sponsor_moves",
+   "f": [
+    "Global Infrastructure Partners"
+   ],
+   "u": [],
+   "c": [],
+   "p": "normal",
+   "m": "2026-12",
+   "t": "story-blackrock-s-gip-completes-cash-purchase",
    "x": 0
   },
   {

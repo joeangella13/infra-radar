@@ -1,6 +1,20 @@
 # Global Infrastructure Partners
 
-13 items, 2026-05-15 to 2026-12-03.
+14 items, 2026-05-15 to 2026-12-11.
+
+---
+
+### BlackRock's GIP completes cash purchase of 40% of Aboitiz InfraCapital, closing Dec 10
+
+`2026-12-11` · Sponsor moves · [Briev (summarising Aboitiz Equity Ventures PSE disclosure)](https://briev.ai/story/blackrock-acquires-40-stake-in-aboitiz-infracapital-through-multi-84e94790)
+
+**Deal / players.** Aboitiz Equity Ventures told the Philippine Stock Exchange that BlackRock, through its Global Infrastructure Partners unit, bought 40% of Aboitiz InfraCapital for cash. The deal closed on Dec 10 and was paid in full at closing. The summary I read does not give the price; treat terms as undisclosed here. I did not open the original filing.
+
+**Why it matters.** This is a completed minority stake, not a control deal. GIP gets exposure to a Philippine infrastructure platform with a local partner. The price would show what a large global investor pays for Southeast Asian infrastructure. Check the original PSE filing for the amount and the assets in scope.
+
+**Why you care.** GIP is a watchlist rival adding Asian platform exposure. Once the price is confirmed, it is a minority-stake comp for emerging-market infrastructure. MSIP's mandate is mostly OECD, so this is background.
+
+<sub>Firms: Global Infrastructure Partners · Geo: Philippines · id: `2026-12-11-blackrock-s-gip-completes-cash-purchase-of-40-of-cb29f9`</sub>
 
 ---
 

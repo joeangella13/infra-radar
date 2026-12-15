@@ -1,6 +1,20 @@
 # Stonepeak
 
-24 items, 2026-05-11 to 2026-12-10.
+25 items, 2026-05-11 to 2026-12-14.
+
+---
+
+### **[watchlist]** Stonepeak-Plus INFRA2 Trust starts ASX trading as SP2; demand topped A$168m against a A$100m offer
+
+`2026-12-14` · Sponsor moves · [Stonepeak via Business Wire / Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/stonepeak-infrastructure-debt-investment-trust-001800730.html), [Stonepeak](https://stonepeak.com/)
+
+**Deal / players.** Stonepeak said its listed investment trust, Stonepeak-Plus INFRA2 Trust, began trading on the ASX on Dec 14 under the ticker SP2. Demand exceeded A$168 million for the A$100 million offering. The trust aims to pay regular monthly income from a portfolio focused on infrastructure debt.
+
+**Why it matters.** Demand was about 1.7 times the offer size, so Australian investors want listed infrastructure-debt income. It gives Stonepeak a permanent, retail-facing source of capital for its credit business, separate from its closed-end funds. The offer is small, so watch whether the trust raises more capital and whether rivals copy the structure.
+
+**Why you care.** A direct competitor is building a retail channel for infrastructure credit. It is not a deal MSIP competes on, but it shows where rival capital is coming from.
+
+<sub>Firms: Stonepeak · Sectors: Funds & Fundraising · Geo: Australia · id: `2026-12-14-stonepeak-plus-infra2-trust-starts-asx-trading-a-7f08da`</sub>
 
 ---
 

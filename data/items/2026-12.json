@@ -1,5 +1,77 @@
 [
  {
+  "date": "2026-12-14",
+  "headline": "New Era Energy & Digital signs 20-year, up to 207 MW firm power deal with a Vistra unit for Permian data centre site",
+  "section": "sector_themes",
+  "sources": [
+   {
+    "name": "Wisevoter",
+    "url": "https://wisevoter.com/world/us/tx/odessa/2026/12/14/new-era-207-mw-power-deal-odessa-data-center"
+   }
+  ],
+  "players": "New Era Energy & Digital signed a 20-year power purchase agreement for up to 207 MW of firm power from Luminant ET Services, a Vistra subsidiary. The site is in Ector County/Odessa, Texas. Target gross capacity is about 757 MW, with potential long-term scale of 1.4 GW. Power is expected from Q3 2027 and initial service from Q4 2027. Price undisclosed.",
+  "why_it_matters": "The contract covers only about a quarter of the site's target capacity, and the developer is small. It shows how data-centre developers are locking in long-term firm power from a creditworthy generator before finding a tenant. New Era disclosed lease talks with a possible hyperscale tenant on Dec 12. Watch whether that lease is signed and at what rent.",
+  "why_you_care": "A 20-year firm-supply contract with an investment-grade generator is a structure you can mark against when underwriting power-for-data-centre deals. The unnamed tenant and undisclosed price limit it as a comp.",
+  "firms": [],
+  "companies": [
+   "New Era Energy & Digital",
+   "Vistra",
+   "Luminant ET Services"
+  ],
+  "sectors": [
+   "Digital Infrastructure",
+   "Power & Renewables"
+  ],
+  "geo": [
+   "United States",
+   "Texas"
+  ],
+  "priority": "normal",
+  "situations": [],
+  "flags": [],
+  "id": "2026-12-14-new-era-energy-digital-signs-20-year-up-to-207-m-796ab7",
+  "story_id": "story-new-era-energy-digital-signs-20-year-up",
+  "story_size": 1
+ },
+ {
+  "date": "2026-12-14",
+  "headline": "Stonepeak-Plus INFRA2 Trust starts ASX trading as SP2; demand topped A$168m against a A$100m offer",
+  "section": "sponsor_moves",
+  "sources": [
+   {
+    "name": "Stonepeak via Business Wire / Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stonepeak-infrastructure-debt-investment-trust-001800730.html"
+   },
+   {
+    "name": "Stonepeak",
+    "url": "https://stonepeak.com/"
+   }
+  ],
+  "players": "Stonepeak said its listed investment trust, Stonepeak-Plus INFRA2 Trust, began trading on the ASX on Dec 14 under the ticker SP2. Demand exceeded A$168 million for the A$100 million offering. The trust aims to pay regular monthly income from a portfolio focused on infrastructure debt.",
+  "why_it_matters": "Demand was about 1.7 times the offer size, so Australian investors want listed infrastructure-debt income. It gives Stonepeak a permanent, retail-facing source of capital for its credit business, separate from its closed-end funds. The offer is small, so watch whether the trust raises more capital and whether rivals copy the structure.",
+  "why_you_care": "A direct competitor is building a retail channel for infrastructure credit. It is not a deal MSIP competes on, but it shows where rival capital is coming from.",
+  "firms": [
+   "Stonepeak"
+  ],
+  "companies": [
+   "Stonepeak-Plus INFRA2 Trust"
+  ],
+  "sectors": [
+   "Funds & Fundraising"
+  ],
+  "geo": [
+   "Australia"
+  ],
+  "priority": "normal",
+  "situations": [],
+  "flags": [
+   "secondary_firm"
+  ],
+  "id": "2026-12-14-stonepeak-plus-infra2-trust-starts-asx-trading-a-7f08da",
+  "story_id": "story-stonepeak-plus-infra2-trust-starts-asx-t",
+  "story_size": 1
+ },
+ {
   "date": "2026-12-11",
   "headline": "Burtech SPAC to merge with Power Upp, a gas-to-power platform; contemplated 10-year deal at $0.14/kWh for Texas data centre",
   "section": "sector_themes",
@@ -31,6 +103,37 @@
   "flags": [],
   "id": "2026-12-11-burtech-spac-to-merge-with-power-upp-a-gas-to-po-73cd8c",
   "story_id": "story-burtech-spac-to-merge-with-power-upp-a-g",
+  "story_size": 1
+ },
+ {
+  "date": "2026-12-11",
+  "headline": "BlackRock's GIP completes cash purchase of 40% of Aboitiz InfraCapital, closing Dec 10",
+  "section": "sponsor_moves",
+  "sources": [
+   {
+    "name": "Briev (summarising Aboitiz Equity Ventures PSE disclosure)",
+    "url": "https://briev.ai/story/blackrock-acquires-40-stake-in-aboitiz-infracapital-through-multi-84e94790"
+   }
+  ],
+  "players": "Aboitiz Equity Ventures told the Philippine Stock Exchange that BlackRock, through its Global Infrastructure Partners unit, bought 40% of Aboitiz InfraCapital for cash. The deal closed on Dec 10 and was paid in full at closing. The summary I read does not give the price; treat terms as undisclosed here. I did not open the original filing.",
+  "why_it_matters": "This is a completed minority stake, not a control deal. GIP gets exposure to a Philippine infrastructure platform with a local partner. The price would show what a large global investor pays for Southeast Asian infrastructure. Check the original PSE filing for the amount and the assets in scope.",
+  "why_you_care": "GIP is a watchlist rival adding Asian platform exposure. Once the price is confirmed, it is a minority-stake comp for emerging-market infrastructure. MSIP's mandate is mostly OECD, so this is background.",
+  "firms": [
+   "Global Infrastructure Partners"
+  ],
+  "companies": [
+   "Aboitiz InfraCapital",
+   "Aboitiz Equity Ventures"
+  ],
+  "sectors": [],
+  "geo": [
+   "Philippines"
+  ],
+  "priority": "normal",
+  "situations": [],
+  "flags": [],
+  "id": "2026-12-11-blackrock-s-gip-completes-cash-purchase-of-40-of-cb29f9",
+  "story_id": "story-blackrock-s-gip-completes-cash-purchase",
   "story_size": 1
  },
  {
