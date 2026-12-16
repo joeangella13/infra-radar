@@ -1,6 +1,6 @@
 # I Squared Capital
 
-24 items, 2026-05-25 to 2026-12-15.
+25 items, 2026-05-25 to 2026-12-15.
 
 ---
 
@@ -15,6 +15,20 @@
 **Why you care.** I Squared is a direct rival, and the close tells MSIP how much new equity it will face on control deals in power, transport and digital next year.
 
 <sub>Firms: I Squared Capital · Sectors: Funds & Fundraising · Geo: Global · id: `2026-12-15-i-squared-s-fourth-infrastructure-fund-at-11-4bn-e80be2`</sub>
+
+---
+
+### **[watchlist]** I Squared Fund IV reported above $18bn, past its $15bn target; one report puts final close in Q1 2027
+
+`2026-12-14` · Market / regulatory · [Infrastructure Investor](https://www.infrastructureinvestor.com/i-squared-cruises-past-target-as-fund-iv-exceeds-18-billion-exclusive/), [Asia Business Daily](https://view.asiae.co.kr/en/article/2026121415125759904)
+
+**Deal / players.** Infrastructure Investor's exclusive says ISQ Global Infrastructure Fund IV now exceeds $18bn; the fund launched in December 2024 targeting $15bn. Asia Business Daily (Dec 14) says four Korean institutions are weighing about KRW 1 trillion in total and that the fund is expected to close at $18bn to $19bn when fundraising ends in Q1 next year. Earlier archive items had the fund at $11.4bn with a Dec 31 close expected.
+
+**Why it matters.** The fund is far bigger than the $11.4bn previously reported. Its pension paperwork shows 25 to 30 deals, $400m to $1bn average equity cheques, and at least 60% in platform buy-and-build plays. That is a larger war chest for the mid-market deals MSIP also sees. Watch whether it closes Dec 31 or slips to Q1, and the final number.
+
+**Why you care.** I Squared is a direct rival with a much bigger cheque book for mid-market platforms; expect it to bid harder against MSIP on the same power, digital and transport processes.
+
+<sub>Firms: I Squared Capital · Sectors: Funds & Fundraising · Geo: Global · id: `2026-12-14-i-squared-fund-iv-reported-above-18bn-past-its-1-6b8039`</sub>
 
 ---
 

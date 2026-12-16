@@ -1,5 +1,38 @@
 [
  {
+  "date": "2026-12-16",
+  "headline": "Texas clears air permits for Chevron's roughly 2.67 GW off-grid gas plant for Microsoft, per Bloomberg",
+  "section": "sector_themes",
+  "sources": [
+   {
+    "name": "FourWeekMBA (citing Bloomberg)",
+    "url": "https://fourweekmba.com/ai-texas-approves-chevrons-2-67gw-gas-plant-for-microsoft/"
+   }
+  ],
+  "players": "Per Bloomberg as relayed by FourWeekMBA, Texas approved air permits for Chevron's Project Kilby, an off-grid gas plant of about 2.67 GW serving a Microsoft data centre. Chevron agreed on June 22 to fuel the site under a 20-year agreement. The permit came 177 days after that deal. The source does not give the project cost.",
+  "why_it_matters": "Permits are a gating item for off-grid gas built around a 20-year hyperscaler contract, the structure many sponsors are underwriting. The source cites a count of 130 proposed data-centre gas plants, and says this one now has air permits. Watch for a final investment decision, which an earlier archived item said was targeted by year-end, and for the capex figure.",
+  "why_you_care": "A permitted, contracted gas-for-data-centre project is a comp for MSIP's gas-to-power underwriting; the open questions are cost, return and who ends up holding the equity.",
+  "firms": [],
+  "companies": [
+   "Chevron",
+   "Microsoft"
+  ],
+  "sectors": [
+   "Midstream & Gas",
+   "Power & Renewables",
+   "Digital Infrastructure"
+  ],
+  "geo": [
+   "United States"
+  ],
+  "priority": "normal",
+  "situations": [],
+  "flags": [],
+  "id": "2026-12-16-texas-clears-air-permits-for-chevron-s-roughly-2-fce40b",
+  "story_id": "story-texas-clears-air-permits-for-chevron-s-r",
+  "story_size": 1
+ },
+ {
   "date": "2026-12-15",
   "headline": "Texas regulators OK Amazon taking up to 1.2 GW from Vistra's Comanche Peak nuclear plant",
   "section": "sector_themes",
@@ -189,6 +222,42 @@
   ],
   "id": "2026-12-14-stonepeak-plus-infra2-trust-starts-asx-trading-a-7f08da",
   "story_id": "story-stonepeak-plus-infra2-trust-starts-asx-t",
+  "story_size": 1
+ },
+ {
+  "date": "2026-12-14",
+  "headline": "I Squared Fund IV reported above $18bn, past its $15bn target; one report puts final close in Q1 2027",
+  "section": "market_regulatory",
+  "sources": [
+   {
+    "name": "Infrastructure Investor",
+    "url": "https://www.infrastructureinvestor.com/i-squared-cruises-past-target-as-fund-iv-exceeds-18-billion-exclusive/"
+   },
+   {
+    "name": "Asia Business Daily",
+    "url": "https://view.asiae.co.kr/en/article/2026121415125759904"
+   }
+  ],
+  "players": "Infrastructure Investor's exclusive says ISQ Global Infrastructure Fund IV now exceeds $18bn; the fund launched in December 2024 targeting $15bn. Asia Business Daily (Dec 14) says four Korean institutions are weighing about KRW 1 trillion in total and that the fund is expected to close at $18bn to $19bn when fundraising ends in Q1 next year. Earlier archive items had the fund at $11.4bn with a Dec 31 close expected.",
+  "why_it_matters": "The fund is far bigger than the $11.4bn previously reported. Its pension paperwork shows 25 to 30 deals, $400m to $1bn average equity cheques, and at least 60% in platform buy-and-build plays. That is a larger war chest for the mid-market deals MSIP also sees. Watch whether it closes Dec 31 or slips to Q1, and the final number.",
+  "why_you_care": "I Squared is a direct rival with a much bigger cheque book for mid-market platforms; expect it to bid harder against MSIP on the same power, digital and transport processes.",
+  "firms": [
+   "I Squared Capital"
+  ],
+  "companies": [],
+  "sectors": [
+   "Funds & Fundraising"
+  ],
+  "geo": [
+   "Global"
+  ],
+  "priority": "high",
+  "situations": [],
+  "flags": [
+   "secondary_firm"
+  ],
+  "id": "2026-12-14-i-squared-fund-iv-reported-above-18bn-past-its-1-6b8039",
+  "story_id": "story-i-squared-fund-iv-reported-above-18bn-pa",
   "story_size": 1
  },
  {

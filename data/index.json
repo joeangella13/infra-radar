@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T04:49:21+00:00",
+ "generated_at": "2026-12-16T20:00:09+00:00",
  "site_title": "Infra Radar",
  "site_tagline": "Infrastructure PE deal flow, sector themes and tracked situations",
  "sections": [
@@ -20,7 +20,7 @@
    "label": "Tracked situations"
   }
  ],
- "total_items": 499,
+ "total_items": 501,
  "months": [
   "2026-12",
   "2026-11",
@@ -37,7 +37,7 @@
  ],
  "date_range": [
   "2026-01-13",
-  "2026-12-15"
+  "2026-12-16"
  ],
  "firms": [
   {
@@ -49,20 +49,20 @@
    "last_seen": "2026-11-24"
   },
   {
+   "name": "I Squared Capital",
+   "watchlist": true,
+   "priority": false,
+   "count": 25,
+   "first_seen": "2026-05-25",
+   "last_seen": "2026-12-15"
+  },
+  {
    "name": "Stonepeak",
    "watchlist": true,
    "priority": false,
    "count": 25,
    "first_seen": "2026-05-11",
    "last_seen": "2026-12-14"
-  },
-  {
-   "name": "I Squared Capital",
-   "watchlist": true,
-   "priority": false,
-   "count": 24,
-   "first_seen": "2026-05-25",
-   "last_seen": "2026-12-15"
   },
   {
    "name": "Fortress Investment Group",
@@ -1414,15 +1414,15 @@
  "sectors": [
   {
    "name": "Power & Renewables",
-   "count": 194,
+   "count": 195,
    "first_seen": "2026-01-13",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "name": "Digital Infrastructure",
-   "count": 159,
+   "count": 160,
    "first_seen": "2026-01-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "name": "Regulatory & Policy",
@@ -1432,13 +1432,13 @@
   },
   {
    "name": "Midstream & Gas",
-   "count": 80,
+   "count": 81,
    "first_seen": "2026-04-30",
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-16"
   },
   {
    "name": "Funds & Fundraising",
-   "count": 74,
+   "count": 75,
    "first_seen": "2026-05-04",
    "last_seen": "2026-12-15"
   },
@@ -1492,6 +1492,23 @@
   }
  ],
  "items": [
+  {
+   "id": "2026-12-16-texas-clears-air-permits-for-chevron-s-roughly-2-fce40b",
+   "d": "2026-12-16",
+   "h": "Texas clears air permits for Chevron's roughly 2.67 GW off-grid gas plant for Microsoft, per Bloomberg",
+   "s": "sector_themes",
+   "f": [],
+   "u": [],
+   "c": [
+    "Midstream & Gas",
+    "Power & Renewables",
+    "Digital Infrastructure"
+   ],
+   "p": "normal",
+   "m": "2026-12",
+   "t": "story-texas-clears-air-permits-for-chevron-s-r",
+   "x": 0
+  },
   {
    "id": "2026-12-15-texas-regulators-ok-amazon-taking-up-to-1-2-gw-f-a68c6a",
    "d": "2026-12-15",
@@ -1577,6 +1594,23 @@
    "p": "normal",
    "m": "2026-12",
    "t": "story-stonepeak-plus-infra2-trust-starts-asx-t",
+   "x": 1
+  },
+  {
+   "id": "2026-12-14-i-squared-fund-iv-reported-above-18bn-past-its-1-6b8039",
+   "d": "2026-12-14",
+   "h": "I Squared Fund IV reported above $18bn, past its $15bn target; one report puts final close in Q1 2027",
+   "s": "market_regulatory",
+   "f": [
+    "I Squared Capital"
+   ],
+   "u": [],
+   "c": [
+    "Funds & Fundraising"
+   ],
+   "p": "high",
+   "m": "2026-12",
+   "t": "story-i-squared-fund-iv-reported-above-18bn-pa",
    "x": 1
   },
   {
