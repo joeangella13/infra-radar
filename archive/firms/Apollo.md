@@ -1,6 +1,20 @@
 # Apollo
 
-3 items, 2026-07-13 to 2026-08-31.
+4 items, 2026-07-13 to 2026-12-03.
+
+---
+
+### Apollo and CPP Investments agree C$85-a-share cash deal for Capital Power, about C$14bn
+
+`2026-12-03` · Sponsor moves · [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-03/apollo-cppib-to-take-capital-power-private-in-10-billion-deal)
+
+**Deal / players.** Apollo and the Canada Pension Plan Investment Board agreed to buy power generator Capital Power for C$85 a share in cash, a 23% premium to the prior close. Bloomberg puts the deal at about C$14bn ($9.8bn); the snippet did not say whether that is equity or enterprise value. The buyers say it could lead to as much as 10 GW of new capacity to support data centre development. This was not in earlier briefs.
+
+**Why it matters.** Two large capital pools are paying a control premium for a listed generator, with the pitch tied to data centre power rather than the existing fleet. Value comes from building new capacity under long-term contracts to hyperscalers. It adds to AES as a take-private comp. Watch the vote, regulatory approvals and any first data centre contract.
+
+**Why you care.** This is a fresh take-private comp for listed power platforms, with a 23% premium and a data-centre build thesis, and it shows Apollo and CPP competing on the large power deals MSIP will see.
+
+<sub>Firms: Apollo, CPP Investments · Sectors: Power & Renewables, Digital Infrastructure · Geo: Canada, US · id: `2026-12-03-apollo-and-cpp-investments-agree-c-85-a-share-ca-5e19b6`</sub>
 
 ---
 

@@ -1,5 +1,125 @@
 [
  {
+  "date": "2026-12-15",
+  "headline": "Texas regulators OK Amazon taking up to 1.2 GW from Vistra's Comanche Peak nuclear plant",
+  "section": "sector_themes",
+  "sources": [
+   {
+    "name": "Dallas Morning News",
+    "url": "https://www.dallasnews.com/business/energy/article/amazon-vistra-nuclear-power-deal-22581829.php"
+   }
+  ],
+  "players": "The Public Utility Commission of Texas approved a deal for an Amazon data centre campus near Glen Rose to draw up to 1.2 GW from Vistra's Comanche Peak nuclear plant. The campus sits on Vistra-owned land next to the plant and has a projected $5bn investment. A tax abatement document says it could be energised before the end of 2027.",
+  "why_it_matters": "The regulator approving a direct hookup to a nuclear plant gives other co-located power-and-data-centre projects a path to follow. The generator earns long-term contracted cash flow on existing assets without new transmission. Underwriting should note that Comanche Peak's output is about half committed to one customer. Watch whether other Texas co-location filings follow.",
+  "why_you_care": "Co-located nuclear supply is a template for pricing firm power to data centres and a competing option against the gas-to-power projects MSIP may be screening.",
+  "firms": [],
+  "companies": [
+   "Vistra",
+   "Amazon",
+   "Comanche Peak"
+  ],
+  "sectors": [
+   "Nuclear & SMR",
+   "Digital Infrastructure",
+   "Power & Renewables"
+  ],
+  "geo": [
+   "US",
+   "Texas"
+  ],
+  "priority": "normal",
+  "situations": [],
+  "flags": [],
+  "id": "2026-12-15-texas-regulators-ok-amazon-taking-up-to-1-2-gw-f-a68c6a",
+  "story_id": "story-texas-regulators-ok-amazon-taking-up-to",
+  "story_size": 1
+ },
+ {
+  "date": "2026-12-15",
+  "headline": "I Squared's fourth infrastructure fund at $11.4bn of $15bn target; final close expected Dec 31, per Dakota",
+  "section": "market_regulatory",
+  "sources": [
+   {
+    "name": "Dakota",
+    "url": "https://www.dakota.com/resources/blog/top-10-funds-to-watch-in-december-2026"
+   },
+   {
+    "name": "Dakota",
+    "url": "https://www.dakota.com/resources/blog/top-10-infrastructure-fundraises-to-watch-heading-into-2027"
+   }
+  ],
+  "players": "Dakota reports ISQ Global Infrastructure Fund IV had raised $11.4bn against a $15bn target in early November. It says pension board materials show a final close expected on December 31. Dakota also lists the fund as a control-oriented, global value-creation strategy. The final size has not been announced.",
+  "why_it_matters": "If the fund closes near $11bn to $12bn it will be short of target but still a large pool of fresh equity. It is the capital behind I Squared's recent bids, including Ströer and the Illinois gas plant. The final size sets how many large deals it can run in 2027. Watch the Dec 31 announcement.",
+  "why_you_care": "I Squared is a direct rival, and the close tells MSIP how much new equity it will face on control deals in power, transport and digital next year.",
+  "firms": [
+   "I Squared Capital"
+  ],
+  "companies": [],
+  "sectors": [
+   "Funds & Fundraising"
+  ],
+  "geo": [
+   "Global"
+  ],
+  "priority": "normal",
+  "situations": [],
+  "flags": [
+   "secondary_firm"
+  ],
+  "id": "2026-12-15-i-squared-s-fourth-infrastructure-fund-at-11-4bn-e80be2",
+  "story_id": "story-i-squared-s-fourth-infrastructure-fund-a",
+  "story_size": 1
+ },
+ {
+  "date": "2026-12-14",
+  "headline": "HRTG Partners agrees to buy energy investor EIG ($29.1bn AUM); terms undisclosed, close expected H1 2027",
+  "section": "sponsor_moves",
+  "sources": [
+   {
+    "name": "IPE Real Assets",
+    "url": "https://realassets.ipe.com/news/hrtg-partners-agrees-deal-to-acquire-energy-infrastructure-investor-eig/10139766.article"
+   },
+   {
+    "name": "Energy Connects (Bloomberg)",
+    "url": "https://www.energyconnects.com/news/utilities/2026/december/hrtg-acquires-29-billion-energy-infrastructure-investor-eig/"
+   },
+   {
+    "name": "TaiyangNews",
+    "url": "https://taiyangnews.info/business/hrtg-partners-eig-acquisition"
+   }
+  ],
+  "players": "HRTG Partners, formerly Sequoia Capital's wealth-management arm, signed a definitive agreement to buy EIG, which manages $29.1bn and has committed over $56bn across 434 projects. Terms were not disclosed; Bloomberg, citing people familiar, puts the value at $1bn to $1.5bn. Affiliated Managers Group is selling its minority stake in EIG for about $217.5m in cash. EIG keeps its brand and runs standalone; closing is expected in H1 2027.",
+  "why_it_matters": "A tech-linked buyer is paying for an energy and infrastructure manager because AI is pulling money into power. EIG's portfolio includes Matrix Renewables, Fidra Energy and Jupiter Power, so more of the battery and renewables bid may now sit behind a deeper-pocketed owner. The reported value is the pricing point for a manager of this size. Watch for new co-investment capacity.",
+  "why_you_care": "EIG is a rival bidder in power and storage, and a new owner with Silicon Valley money could make it a tougher competitor on deals MSIP also chases.",
+  "firms": [
+   "EIG",
+   "HRTG Partners"
+  ],
+  "companies": [
+   "EIG",
+   "HRTG Partners",
+   "Affiliated Managers Group",
+   "Matrix Renewables",
+   "Fidra Energy",
+   "Jupiter Power"
+  ],
+  "sectors": [
+   "Funds & Fundraising",
+   "Power & Renewables",
+   "Energy Transition & Storage"
+  ],
+  "geo": [
+   "US",
+   "Global"
+  ],
+  "priority": "normal",
+  "situations": [],
+  "flags": [],
+  "id": "2026-12-14-hrtg-partners-agrees-to-buy-energy-investor-eig-7d800e",
+  "story_id": "story-hrtg-partners-agrees-to-buy-energy-inves",
+  "story_size": 1
+ },
+ {
   "date": "2026-12-14",
   "headline": "New Era Energy & Digital signs 20-year, up to 207 MW firm power deal with a Vistra unit for Permian data centre site",
   "section": "sector_themes",
@@ -1011,6 +1131,41 @@
   ],
   "id": "2026-12-03-aes-take-private-closed-dec-2-at-15-a-share-10-7-1ad20b",
   "story_id": "story-aes-take-private-closed-dec-2-at-15-a-sh",
+  "story_size": 1
+ },
+ {
+  "date": "2026-12-03",
+  "headline": "Apollo and CPP Investments agree C$85-a-share cash deal for Capital Power, about C$14bn",
+  "section": "sponsor_moves",
+  "sources": [
+   {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/apollo-cppib-to-take-capital-power-private-in-10-billion-deal"
+   }
+  ],
+  "players": "Apollo and the Canada Pension Plan Investment Board agreed to buy power generator Capital Power for C$85 a share in cash, a 23% premium to the prior close. Bloomberg puts the deal at about C$14bn ($9.8bn); the snippet did not say whether that is equity or enterprise value. The buyers say it could lead to as much as 10 GW of new capacity to support data centre development. This was not in earlier briefs.",
+  "why_it_matters": "Two large capital pools are paying a control premium for a listed generator, with the pitch tied to data centre power rather than the existing fleet. Value comes from building new capacity under long-term contracts to hyperscalers. It adds to AES as a take-private comp. Watch the vote, regulatory approvals and any first data centre contract.",
+  "why_you_care": "This is a fresh take-private comp for listed power platforms, with a 23% premium and a data-centre build thesis, and it shows Apollo and CPP competing on the large power deals MSIP will see.",
+  "firms": [
+   "Apollo",
+   "CPP Investments"
+  ],
+  "companies": [
+   "Capital Power"
+  ],
+  "sectors": [
+   "Power & Renewables",
+   "Digital Infrastructure"
+  ],
+  "geo": [
+   "Canada",
+   "US"
+  ],
+  "priority": "high",
+  "situations": [],
+  "flags": [],
+  "id": "2026-12-03-apollo-and-cpp-investments-agree-c-85-a-share-ca-5e19b6",
+  "story_id": "story-apollo-and-cpp-investments-agree-c-85-a",
   "story_size": 1
  },
  {

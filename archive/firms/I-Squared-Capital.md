@@ -1,6 +1,20 @@
 # I Squared Capital
 
-23 items, 2026-05-25 to 2026-12-10.
+24 items, 2026-05-25 to 2026-12-15.
+
+---
+
+### **[watchlist]** I Squared's fourth infrastructure fund at $11.4bn of $15bn target; final close expected Dec 31, per Dakota
+
+`2026-12-15` · Market / regulatory · [Dakota](https://www.dakota.com/resources/blog/top-10-funds-to-watch-in-december-2026), [Dakota](https://www.dakota.com/resources/blog/top-10-infrastructure-fundraises-to-watch-heading-into-2027)
+
+**Deal / players.** Dakota reports ISQ Global Infrastructure Fund IV had raised $11.4bn against a $15bn target in early November. It says pension board materials show a final close expected on December 31. Dakota also lists the fund as a control-oriented, global value-creation strategy. The final size has not been announced.
+
+**Why it matters.** If the fund closes near $11bn to $12bn it will be short of target but still a large pool of fresh equity. It is the capital behind I Squared's recent bids, including Ströer and the Illinois gas plant. The final size sets how many large deals it can run in 2027. Watch the Dec 31 announcement.
+
+**Why you care.** I Squared is a direct rival, and the close tells MSIP how much new equity it will face on control deals in power, transport and digital next year.
+
+<sub>Firms: I Squared Capital · Sectors: Funds & Fundraising · Geo: Global · id: `2026-12-15-i-squared-s-fourth-infrastructure-fund-at-11-4bn-e80be2`</sub>
 
 ---
 

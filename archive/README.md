@@ -1,13 +1,13 @@
 # Archive
 
-495 items, 2026-01-13 to 2026-12-14.
+499 items, 2026-01-13 to 2026-12-15.
 
 Plain-text mirror of the JSON the site reads. Every item appears in its
 monthly file; items are additionally cross-filed by situation and by firm.
 
 ## By month
 
-- [2026-12](2026-12.md) — 39 items
+- [2026-12](2026-12.md) — 43 items
 - [2026-11](2026-11.md) — 68 items
 - [2026-10](2026-10.md) — 76 items
 - [2026-09](2026-09.md) — 46 items
@@ -36,7 +36,7 @@ monthly file; items are additionally cross-filed by situation and by firm.
 
 - [MSIP](firms/MSIP.md) ◆ — 27 items
 - [Stonepeak](firms/Stonepeak.md) — 25 items
-- [I Squared Capital](firms/I-Squared-Capital.md) — 23 items
+- [I Squared Capital](firms/I-Squared-Capital.md) — 24 items
 - [Fortress Investment Group](firms/Fortress-Investment-Group.md) — 22 items
 - [EQT Infrastructure](firms/EQT-Infrastructure.md) — 16 items
 - [Brookfield](firms/Brookfield.md) — 15 items
@@ -46,15 +46,15 @@ monthly file; items are additionally cross-filed by situation and by firm.
 - [Macquarie Asset Management](firms/Macquarie-Asset-Management.md) — 7 items
 - [IFM Investors](firms/IFM-Investors.md) — 7 items
 - [Meridiam](firms/Meridiam.md) — 7 items
+- [CPP Investments](firms/CPP-Investments.md) — 6 items
 - [Energy Capital Partners](firms/Energy-Capital-Partners.md) — 5 items
 - [Partners Group](firms/Partners-Group.md) — 5 items
-- [CPP Investments](firms/CPP-Investments.md) — 5 items
 - [Copenhagen Infrastructure Partners](firms/Copenhagen-Infrastructure-Partners.md) — 4 items
+- [Apollo](firms/Apollo.md) — 4 items
 - [Carlyle](firms/Carlyle.md) — 4 items
 - [Grain Management](firms/Grain-Management.md) — 4 items
 - [ADIA](firms/ADIA.md) — 4 items
 - [ArcLight](firms/ArcLight.md) — 3 items
-- [Apollo](firms/Apollo.md) — 3 items
 - [Ares](firms/Ares.md) — 3 items
 - [InfraVia](firms/InfraVia.md) — 3 items
 - [MGX](firms/MGX.md) — 3 items
