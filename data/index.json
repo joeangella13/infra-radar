@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T20:00:09+00:00",
+ "generated_at": "2026-12-17T16:46:53+00:00",
  "site_title": "Infra Radar",
  "site_tagline": "Infrastructure PE deal flow, sector themes and tracked situations",
  "sections": [
@@ -20,7 +20,7 @@
    "label": "Tracked situations"
   }
  ],
- "total_items": 501,
+ "total_items": 508,
  "months": [
   "2026-12",
   "2026-11",
@@ -37,7 +37,7 @@
  ],
  "date_range": [
   "2026-01-13",
-  "2026-12-16"
+  "2026-12-17"
  ],
  "firms": [
   {
@@ -441,6 +441,14 @@
    "last_seen": "2026-06-17"
   },
   {
+   "name": "La Caisse",
+   "watchlist": false,
+   "priority": false,
+   "count": 2,
+   "first_seen": "2026-07-29",
+   "last_seen": "2026-12-17"
+  },
+  {
    "name": "MFN Partners",
    "watchlist": false,
    "priority": false,
@@ -793,6 +801,14 @@
    "last_seen": "2026-07-08"
   },
   {
+   "name": "Deka Immobilien",
+   "watchlist": false,
+   "priority": false,
+   "count": 1,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
    "name": "Diameter Capital Partners",
    "watchlist": false,
    "priority": false,
@@ -1057,14 +1073,6 @@
    "last_seen": "2026-10-06"
   },
   {
-   "name": "La Caisse",
-   "watchlist": false,
-   "priority": false,
-   "count": 1,
-   "first_seen": "2026-07-29",
-   "last_seen": "2026-07-29"
-  },
-  {
    "name": "Lazard",
    "watchlist": false,
    "priority": false,
@@ -1217,6 +1225,14 @@
    "last_seen": "2026-06-26"
   },
   {
+   "name": "QIC",
+   "watchlist": true,
+   "priority": false,
+   "count": 1,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17"
+  },
+  {
    "name": "Quinbrook",
    "watchlist": true,
    "priority": false,
@@ -1350,9 +1366,9 @@
    "key": "ftai_infrastructure",
    "label": "FTAI Infrastructure",
    "note": "Transtar, Long Ridge, Jefferson, Repauno",
-   "count": 16,
+   "count": 17,
    "first_seen": "2026-04-30",
-   "last_seen": "2026-11-30"
+   "last_seen": "2026-12-11"
   },
   {
    "key": "hydrostor",
@@ -1414,39 +1430,39 @@
  "sectors": [
   {
    "name": "Power & Renewables",
-   "count": 195,
+   "count": 200,
    "first_seen": "2026-01-13",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "name": "Digital Infrastructure",
-   "count": 160,
+   "count": 164,
    "first_seen": "2026-01-15",
    "last_seen": "2026-12-16"
   },
   {
    "name": "Regulatory & Policy",
-   "count": 91,
+   "count": 94,
    "first_seen": "2026-05-04",
-   "last_seen": "2026-12-10"
+   "last_seen": "2026-12-16"
   },
   {
    "name": "Midstream & Gas",
-   "count": 81,
+   "count": 83,
    "first_seen": "2026-04-30",
    "last_seen": "2026-12-16"
   },
   {
    "name": "Funds & Fundraising",
-   "count": 75,
+   "count": 76,
    "first_seen": "2026-05-04",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "name": "Transport & Logistics",
-   "count": 69,
+   "count": 70,
    "first_seen": "2026-02-17",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-11"
   },
   {
    "name": "Energy Transition & Storage",
@@ -1462,9 +1478,9 @@
   },
   {
    "name": "Ports & Terminals",
-   "count": 51,
+   "count": 52,
    "first_seen": "2026-02-17",
-   "last_seen": "2026-11-24"
+   "last_seen": "2026-12-11"
   },
   {
    "name": "Nuclear & SMR",
@@ -1493,6 +1509,24 @@
  ],
  "items": [
   {
+   "id": "2026-12-17-la-caisse-completes-purchase-of-qic-managed-vehi-51030f",
+   "d": "2026-12-17",
+   "h": "La Caisse completes purchase of QIC-managed vehicle's stake in Renewa; terms undisclosed",
+   "s": "sponsor_moves",
+   "f": [
+    "QIC",
+    "La Caisse"
+   ],
+   "u": [],
+   "c": [
+    "Power & Renewables"
+   ],
+   "p": "normal",
+   "m": "2026-12",
+   "t": "story-la-caisse-completes-purchase-of-qic-mana",
+   "x": 0
+  },
+  {
    "id": "2026-12-16-texas-clears-air-permits-for-chevron-s-roughly-2-fce40b",
    "d": "2026-12-16",
    "h": "Texas clears air permits for Chevron's roughly 2.67 GW off-grid gas plant for Microsoft, per Bloomberg",
@@ -1507,6 +1541,91 @@
    "p": "normal",
    "m": "2026-12",
    "t": "story-texas-clears-air-permits-for-chevron-s-r",
+   "x": 0
+  },
+  {
+   "id": "2026-12-16-georgia-psc-adopts-settlement-shifting-more-of-g-60bb39",
+   "d": "2026-12-16",
+   "h": "Georgia PSC adopts settlement shifting more of Georgia Power's costs onto data centres and other large users",
+   "s": "market_regulatory",
+   "f": [],
+   "u": [],
+   "c": [
+    "Power & Renewables",
+    "Digital Infrastructure",
+    "Regulatory & Policy"
+   ],
+   "p": "normal",
+   "m": "2026-12",
+   "t": "story-georgia-psc-adopts-settlement-shifting-m",
+   "x": 0
+  },
+  {
+   "id": "2026-12-16-ferc-december-agenda-lists-pjm-large-load-and-co-5ca164",
+   "d": "2026-12-16",
+   "h": "FERC December agenda lists PJM large-load and co-location compliance item E-1; may be an order on filings and rehearing requests",
+   "s": "market_regulatory",
+   "f": [],
+   "u": [],
+   "c": [
+    "Regulatory & Policy",
+    "Power & Renewables",
+    "Digital Infrastructure"
+   ],
+   "p": "normal",
+   "m": "2026-12",
+   "t": "story-ferc-december-agenda-lists-pjm-large-loa",
+   "x": 0
+  },
+  {
+   "id": "2026-12-16-tally-counts-130-proposed-us-data-centre-gas-pla-e3f39e",
+   "d": "2026-12-16",
+   "h": "Tally counts 130 proposed US data-centre gas plants, 191 GW, up 76% since April; most use second-hand turbines",
+   "s": "sector_themes",
+   "f": [],
+   "u": [],
+   "c": [
+    "Power & Renewables",
+    "Midstream & Gas",
+    "Digital Infrastructure"
+   ],
+   "p": "normal",
+   "m": "2026-12",
+   "t": "story-tally-counts-130-proposed-us-data-centre",
+   "x": 0
+  },
+  {
+   "id": "2026-12-16-louisiana-psc-approves-seven-gas-plants-for-meta-9394dc",
+   "d": "2026-12-16",
+   "h": "Louisiana PSC approves seven gas plants for Meta's Hyperion data centre in 4-1 vote; about $16bn with power lines",
+   "s": "market_regulatory",
+   "f": [],
+   "u": [],
+   "c": [
+    "Power & Renewables",
+    "Digital Infrastructure",
+    "Regulatory & Policy"
+   ],
+   "p": "high",
+   "m": "2026-12",
+   "t": "story-louisiana-psc-approves-seven-gas-plants",
+   "x": 0
+  },
+  {
+   "id": "2026-12-16-deka-immobilien-closes-debut-infrastructure-fund-10c886",
+   "d": "2026-12-16",
+   "h": "Deka Immobilien closes debut infrastructure fund of funds above €320m; plans follow-on in 2027",
+   "s": "market_regulatory",
+   "f": [
+    "Deka Immobilien"
+   ],
+   "u": [],
+   "c": [
+    "Funds & Fundraising"
+   ],
+   "p": "normal",
+   "m": "2026-12",
+   "t": "story-deka-immobilien-closes-debut-infrastruct",
    "x": 0
   },
   {
@@ -1612,6 +1731,25 @@
    "m": "2026-12",
    "t": "story-i-squared-fund-iv-reported-above-18bn-pa",
    "x": 1
+  },
+  {
+   "id": "2026-12-11-ftai-infrastructure-says-jefferson-and-repauno-a-307d3f",
+   "d": "2026-12-11",
+   "h": "FTAI Infrastructure says Jefferson and Repauno are next to be sold, with 'reverse inquiry' on Jefferson; sale timing 12–18 months",
+   "s": "tracked_situations",
+   "f": [],
+   "u": [
+    "ftai_infrastructure"
+   ],
+   "c": [
+    "Ports & Terminals",
+    "Midstream & Gas",
+    "Transport & Logistics"
+   ],
+   "p": "normal",
+   "m": "2026-12",
+   "t": "story-ftai-infrastructure-says-jefferson-and-r",
+   "x": 0
   },
   {
    "id": "2026-12-11-burtech-spac-to-merge-with-power-upp-a-gas-to-po-73cd8c",

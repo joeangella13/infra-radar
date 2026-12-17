@@ -1,13 +1,13 @@
 # Archive
 
-501 items, 2026-01-13 to 2026-12-16.
+508 items, 2026-01-13 to 2026-12-17.
 
 Plain-text mirror of the JSON the site reads. Every item appears in its
 monthly file; items are additionally cross-filed by situation and by firm.
 
 ## By month
 
-- [2026-12](2026-12.md) — 45 items
+- [2026-12](2026-12.md) — 52 items
 - [2026-11](2026-11.md) — 68 items
 - [2026-10](2026-10.md) — 76 items
 - [2026-09](2026-09.md) — 46 items
@@ -24,7 +24,7 @@ monthly file; items are additionally cross-filed by situation and by firm.
 
 - [Avangrid / ArcLight Renewables](situations/avangrid_arclight.md) — 9 items
 - [Brightline Florida](situations/brightline.md) — 35 items
-- [FTAI Infrastructure](situations/ftai_infrastructure.md) — 16 items
+- [FTAI Infrastructure](situations/ftai_infrastructure.md) — 17 items
 - [Hydrostor](situations/hydrostor.md) — 10 items
 - [Jennmar / Weber Mining](situations/jennmar_weber.md) — 2 items
 - [LOGISTEC / Termont](situations/logistec_termont.md) — 9 items
@@ -72,6 +72,7 @@ monthly file; items are additionally cross-filed by situation and by firm.
 - [Argo Infrastructure](firms/Argo-Infrastructure.md) — 1 items
 - [OMERS](firms/OMERS.md) — 1 items
 - [PSP Investments](firms/PSP-Investments.md) — 1 items
+- [QIC](firms/QIC.md) — 1 items
 - [Mubadala](firms/Mubadala.md) — 1 items
 
 ---

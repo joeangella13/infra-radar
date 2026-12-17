@@ -2,7 +2,21 @@
 
 Transtar, Long Ridge, Jefferson, Repauno
 
-16 items, 2026-04-30 to 2026-11-30.
+17 items, 2026-04-30 to 2026-12-11.
+
+---
+
+### FTAI Infrastructure says Jefferson and Repauno are next to be sold, with 'reverse inquiry' on Jefferson; sale timing 12–18 months
+
+`2026-12-11` · Tracked situations · [FTAI Infrastructure conference transcript (StockAnalysis)](https://stockanalysis.com/stocks/fip/transcripts/681316-16th-annual-east-coast-ideas-conference/), [FTAI Infrastructure Q3 2026 call (TradingKey)](https://www.tradingkey.com/news/transcripts/262293015-)
+
+**Deal / players.** At an investor conference (the transcript page shows Dec 11 pricing; the exact date of the remarks is not stated), management said Jefferson in Beaumont, Texas and Repauno on the Delaware River are the next sale candidates, with some reverse inquiry on Jefferson. They put the sales at roughly 12 to 18 months out. On the Q3 call, USD Group assets were said to add about $50m of annual EBITDA at contracted minimum volumes, taking Jefferson above $100m. Jefferson posted $14.2m adjusted EBITDA on $24.9m revenue in Q3. Repauno Phase 2 targets about $80m of annual EBITDA from early 2027.
+
+**Why it matters.** Both terminals are being packaged for sale after the Long Ridge deal, so buyers will price Jefferson on the combined USD Group earnings and Repauno on Phase 2 cash flow that has not started yet. Repauno currently breaks even, so the price will hinge on contracting and commissioning. Watch for a banker process in early 2027.
+
+**Why you care.** Your FTAI deal is moving to asset sales: Jefferson and Repauno could come to market in 2027, and a combined Jefferson above $100m EBITDA is worth flagging to MSIP's midstream and terminals view.
+
+<sub>Situations: ftai_infrastructure · Sectors: Ports & Terminals, Midstream & Gas, Transport & Logistics · Geo: US · id: `2026-12-11-ftai-infrastructure-says-jefferson-and-repauno-a-307d3f`</sub>
 
 ---
 
