@@ -1,6 +1,20 @@
 # Stonepeak
 
-25 items, 2026-05-11 to 2026-12-14.
+26 items, 2026-05-11 to 2026-12-18.
+
+---
+
+### **[watchlist]** Stonepeak and Bernhard complete Cleco acquisition; Stonepeak holds the majority, price not given in releases
+
+`2026-12-18` · Sponsor moves · [PR Newswire (Stonepeak/Bernhard release)](https://www.prnewswire.com/news-releases/stonepeak-and-bernhard-complete-acquisition-of-cleco-302971809.html), [Securities.io](https://www.securities.io/stonepeak-takes-majority-interest-in-cleco-as-acquisition-closes/)
+
+**Deal / players.** Stonepeak and Bernhard Capital Partners closed their purchase of Cleco Group on Dec 18 from a consortium of Macquarie Asset Management, BCI and Manulife Investment Management. Stonepeak holds the majority and Bernhard is a minority investor. The Louisiana PSC approved the deal unanimously on Nov 18; the pair first announced it on Apr 27, 2026 (per Securities.io). Greenhill advised Stonepeak; Simpson Thacher was legal counsel.
+
+**Why it matters.** Cleco is a regulated Louisiana utility, so earnings come from state-approved rates on a growing asset base. Stonepeak's task is to fund grid spending while keeping the reliability and affordability commitments given to win approval. Cleco invested about $3bn under the old owners. The price was not in the releases I read, so the multiple is still unknown; watch for it.
+
+**Why you care.** A direct rival now owns a majority of a regulated utility, a sector MSIP's mandate covers; mark it as a utility-ownership comp once a price surfaces.
+
+<sub>Firms: Stonepeak, Macquarie Asset Management · Sectors: Power & Renewables · Geo: US, Louisiana · id: `2026-12-18-stonepeak-and-bernhard-complete-cleco-acquisitio-6ca70f`</sub>
 
 ---
 

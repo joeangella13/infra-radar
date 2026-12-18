@@ -1,5 +1,185 @@
 [
  {
+  "date": "2026-12-18",
+  "headline": "Stonepeak and Bernhard complete Cleco acquisition; Stonepeak holds the majority, price not given in releases",
+  "section": "sponsor_moves",
+  "sources": [
+   {
+    "name": "PR Newswire (Stonepeak/Bernhard release)",
+    "url": "https://www.prnewswire.com/news-releases/stonepeak-and-bernhard-complete-acquisition-of-cleco-302971809.html"
+   },
+   {
+    "name": "Securities.io",
+    "url": "https://www.securities.io/stonepeak-takes-majority-interest-in-cleco-as-acquisition-closes/"
+   }
+  ],
+  "players": "Stonepeak and Bernhard Capital Partners closed their purchase of Cleco Group on Dec 18 from a consortium of Macquarie Asset Management, BCI and Manulife Investment Management. Stonepeak holds the majority and Bernhard is a minority investor. The Louisiana PSC approved the deal unanimously on Nov 18; the pair first announced it on Apr 27, 2026 (per Securities.io). Greenhill advised Stonepeak; Simpson Thacher was legal counsel.",
+  "why_it_matters": "Cleco is a regulated Louisiana utility, so earnings come from state-approved rates on a growing asset base. Stonepeak's task is to fund grid spending while keeping the reliability and affordability commitments given to win approval. Cleco invested about $3bn under the old owners. The price was not in the releases I read, so the multiple is still unknown; watch for it.",
+  "why_you_care": "A direct rival now owns a majority of a regulated utility, a sector MSIP's mandate covers; mark it as a utility-ownership comp once a price surfaces.",
+  "firms": [
+   "Stonepeak",
+   "Macquarie Asset Management"
+  ],
+  "companies": [
+   "Cleco",
+   "Bernhard Capital Partners",
+   "Macquarie Asset Management",
+   "BCI",
+   "Manulife Investment Management"
+  ],
+  "sectors": [
+   "Power & Renewables"
+  ],
+  "geo": [
+   "US",
+   "Louisiana"
+  ],
+  "priority": "high",
+  "situations": [],
+  "flags": [
+   "secondary_firm"
+  ],
+  "id": "2026-12-18-stonepeak-and-bernhard-complete-cleco-acquisitio-6ca70f",
+  "story_id": "story-stonepeak-and-bernhard-complete-cleco-ac",
+  "story_size": 1
+ },
+ {
+  "date": "2026-12-17",
+  "headline": "Blackstone's data-centre REIT shares close at $15.42, below $20 IPO price, ahead of its $5bn AWS deal closing",
+  "section": "sector_themes",
+  "sources": [
+   {
+    "name": "Kalkine",
+    "url": "https://kalkine.com/news/real-estate/what-will-blackstone-digital-infrastructure-trust-nysebxdc-own-after-its-first-deal-in-the-russell-2000"
+   },
+   {
+    "name": "Data Center Dynamics",
+    "url": "https://www.datacenterdynamics.com/en/news/blackstone-digital-infrastructure-trust-acquires-majority-stake-in-aws-joint-venture-for-5bn/"
+   }
+  ],
+  "players": "Blackstone Digital Infrastructure Trust (BXDC) agreed on Nov 16 to buy 75.1% of a joint venture owning 13 new Amazon data centres, 647 MW across northern Indiana and Mississippi. The portfolio is valued at $5.0bn including costs; AWS keeps the rest and leases it all back on a triple-net basis, 12-year initial term. Shares closed at $15.42 on Dec 17 against a $20 IPO price. Completion is expected before year-end; the outside date is Dec 31 and the termination fee is $150m.",
+  "why_it_matters": "This is a landmark price for a hyperscaler sale-leaseback: long triple-net leases, with the tenant keeping a quarter. But public investors are valuing the vehicle below its IPO price and its September book value of $19.34. That gap says listed buyers want a discount for data-centre real estate, which may cap what private buyers can pay. Watch whether the deal closes by Dec 31.",
+  "why_you_care": "A fresh pricing point for long-lease data-centre assets and a read on how public markets value them, useful when marking MSIP's digital infrastructure bids against exit multiples.",
+  "firms": [
+   "Blackstone"
+  ],
+  "companies": [
+   "Blackstone Digital Infrastructure Trust",
+   "Amazon Web Services"
+  ],
+  "sectors": [
+   "Digital Infrastructure"
+  ],
+  "geo": [
+   "US"
+  ],
+  "priority": "normal",
+  "situations": [],
+  "flags": [],
+  "id": "2026-12-17-blackstone-s-data-centre-reit-shares-close-at-15-00c352",
+  "story_id": "story-blackstone-s-data-centre-reit-shares-clo",
+  "story_size": 1
+ },
+ {
+  "date": "2026-12-17",
+  "headline": "Anthropic reported in early talks to borrow about $17bn from Goldman, Apollo and Blackstone for Nvidia chips",
+  "section": "sector_themes",
+  "sources": [
+   {
+    "name": "The Bay Area Brief (citing Bloomberg)",
+    "url": "https://thebayareabrief.com/articles/anthropic-talks-borrow-17-billion-buy-nvidia-chips-goldman-apollo-blackstone-financing-dec-17-2026"
+   }
+  ],
+  "players": "Bloomberg reported that Anthropic is in talks with Goldman Sachs, Apollo and Blackstone to borrow about $17bn to buy Nvidia chips. The talks are early and nothing is signed. The same report notes Apollo and Blackstone earlier arranged a $35bn debt deal for Google-designed TPUs leased to Anthropic.",
+  "why_it_matters": "Private credit is financing the chips as well as the buildings and power. That deepens the pool of capital chasing AI-linked assets and sets the cost of capital for tenants who sign the long-term leases and power contracts infrastructure investors underwrite. This is a report, not a deal. Watch whether chip-backed lending crowds out or supports data-centre and power financing.",
+  "why_you_care": "Mostly background: it is chip debt, not infrastructure equity, but it shows how much private capital is pointed at AI demand that underpins MSIP's data-centre and power underwriting.",
+  "firms": [
+   "Apollo",
+   "Blackstone"
+  ],
+  "companies": [
+   "Anthropic",
+   "Nvidia",
+   "Goldman Sachs"
+  ],
+  "sectors": [
+   "Digital Infrastructure",
+   "Funds & Fundraising"
+  ],
+  "geo": [
+   "US"
+  ],
+  "priority": "normal",
+  "situations": [],
+  "flags": [],
+  "id": "2026-12-17-anthropic-reported-in-early-talks-to-borrow-abou-c5fd49",
+  "story_id": "story-anthropic-reported-in-early-talks-to-bor",
+  "story_size": 1
+ },
+ {
+  "date": "2026-12-17",
+  "headline": "Permitting reform now reported signed into law; newsletter says it makes data centres pay more for power",
+  "section": "market_regulatory",
+  "sources": [
+   {
+    "name": "Mission Critical News (Dec 17)",
+    "url": "https://missioncriticalconnections.substack.com/p/mission-critical-news-december-17"
+   }
+  ],
+  "players": "A Dec 17 data-centre newsletter says landmark federal permitting reform was signed into law earlier in December and will make data centres pay more for electricity. Earlier this month the House had put the Senate-amended bill on its Dec 1 agenda. I found only this one secondary source, with no signing date or bill text, so details are unconfirmed.",
+  "why_it_matters": "If confirmed, large new loads bear more grid cost, which raises the all-in power price for data-centre tenants and shifts value toward owners with their own generation or firm contracts. It also lowers the risk that other ratepayers fund the build-out, which has driven state action in Georgia and elsewhere. Check the enacted text and effective dates.",
+  "why_you_care": "A cost-allocation change like this alters power-price and tenant-economics assumptions in any data-centre or power underwriting; confirm the final text before relying on it.",
+  "firms": [],
+  "companies": [],
+  "sectors": [
+   "Regulatory & Policy",
+   "Digital Infrastructure",
+   "Power & Renewables"
+  ],
+  "geo": [
+   "US"
+  ],
+  "priority": "normal",
+  "situations": [],
+  "flags": [],
+  "id": "2026-12-17-permitting-reform-now-reported-signed-into-law-n-e23681",
+  "story_id": "story-permitting-reform-now-reported-signed-in",
+  "story_size": 1
+ },
+ {
+  "date": "2026-12-17",
+  "headline": "Brookfield and CPP Investments line up $1.47bn mortgage on 45 warehouses bought in LXP takeover",
+  "section": "market_regulatory",
+  "sources": [
+   {
+    "name": "CoStar",
+    "url": "https://costar.com/article/2109774410/brookfield-cpp-investments-line-up-1-47-billion-mortgage-after-lxp-takeover"
+   }
+  ],
+  "players": "Brookfield Asset Management and CPP Investments are arranging $1.47bn of mortgage financing on a portfolio of 45 US warehouse and distribution properties, per CoStar. The properties came from their $5.2bn all-cash takeover of LXP Industrial Trust, signed July 20 and valued including net debt and preferred equity.",
+  "why_it_matters": "Financing about 28% of the headline takeover value against the acquired warehouses shows lenders will fund large logistics portfolios after a take-private. Logistics real estate is adjacent to infrastructure, so the debt terms are a useful marker for the credit market. Loan pricing and lender names were not in the snippet I read. Watch for them.",
+  "why_you_care": "Background on how Brookfield and CPP are leveraging a logistics take-private; a loose comp for debt appetite on transport and logistics assets.",
+  "firms": [
+   "Brookfield",
+   "CPP Investments"
+  ],
+  "companies": [
+   "LXP Industrial Trust"
+  ],
+  "sectors": [
+   "Transport & Logistics"
+  ],
+  "geo": [
+   "US"
+  ],
+  "priority": "normal",
+  "situations": [],
+  "flags": [],
+  "id": "2026-12-17-brookfield-and-cpp-investments-line-up-1-47bn-mo-987d52",
+  "story_id": "story-brookfield-and-cpp-investments-line-up-1",
+  "story_size": 1
+ },
+ {
   "date": "2026-12-17",
   "headline": "La Caisse completes purchase of QIC-managed vehicle's stake in Renewa; terms undisclosed",
   "section": "sponsor_moves",

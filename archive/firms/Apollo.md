@@ -1,6 +1,20 @@
 # Apollo
 
-4 items, 2026-07-13 to 2026-12-03.
+5 items, 2026-07-13 to 2026-12-17.
+
+---
+
+### Anthropic reported in early talks to borrow about $17bn from Goldman, Apollo and Blackstone for Nvidia chips
+
+`2026-12-17` · Sector themes · [The Bay Area Brief (citing Bloomberg)](https://thebayareabrief.com/articles/anthropic-talks-borrow-17-billion-buy-nvidia-chips-goldman-apollo-blackstone-financing-dec-17-2026)
+
+**Deal / players.** Bloomberg reported that Anthropic is in talks with Goldman Sachs, Apollo and Blackstone to borrow about $17bn to buy Nvidia chips. The talks are early and nothing is signed. The same report notes Apollo and Blackstone earlier arranged a $35bn debt deal for Google-designed TPUs leased to Anthropic.
+
+**Why it matters.** Private credit is financing the chips as well as the buildings and power. That deepens the pool of capital chasing AI-linked assets and sets the cost of capital for tenants who sign the long-term leases and power contracts infrastructure investors underwrite. This is a report, not a deal. Watch whether chip-backed lending crowds out or supports data-centre and power financing.
+
+**Why you care.** Mostly background: it is chip debt, not infrastructure equity, but it shows how much private capital is pointed at AI demand that underpins MSIP's data-centre and power underwriting.
+
+<sub>Firms: Apollo, Blackstone · Sectors: Digital Infrastructure, Funds & Fundraising · Geo: US · id: `2026-12-17-anthropic-reported-in-early-talks-to-borrow-abou-c5fd49`</sub>
 
 ---
 

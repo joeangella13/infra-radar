@@ -1,6 +1,20 @@
 # Brookfield
 
-15 items, 2026-06-30 to 2026-11-09.
+16 items, 2026-06-30 to 2026-12-17.
+
+---
+
+### Brookfield and CPP Investments line up $1.47bn mortgage on 45 warehouses bought in LXP takeover
+
+`2026-12-17` · Market / regulatory · [CoStar](https://costar.com/article/2109774410/brookfield-cpp-investments-line-up-1-47-billion-mortgage-after-lxp-takeover)
+
+**Deal / players.** Brookfield Asset Management and CPP Investments are arranging $1.47bn of mortgage financing on a portfolio of 45 US warehouse and distribution properties, per CoStar. The properties came from their $5.2bn all-cash takeover of LXP Industrial Trust, signed July 20 and valued including net debt and preferred equity.
+
+**Why it matters.** Financing about 28% of the headline takeover value against the acquired warehouses shows lenders will fund large logistics portfolios after a take-private. Logistics real estate is adjacent to infrastructure, so the debt terms are a useful marker for the credit market. Loan pricing and lender names were not in the snippet I read. Watch for them.
+
+**Why you care.** Background on how Brookfield and CPP are leveraging a logistics take-private; a loose comp for debt appetite on transport and logistics assets.
+
+<sub>Firms: Brookfield, CPP Investments · Sectors: Transport & Logistics · Geo: US · id: `2026-12-17-brookfield-and-cpp-investments-line-up-1-47bn-mo-987d52`</sub>
 
 ---
 

@@ -1,6 +1,34 @@
 # Blackstone
 
-15 items, 2026-05-04 to 2026-12-03.
+17 items, 2026-05-04 to 2026-12-17.
+
+---
+
+### Blackstone's data-centre REIT shares close at $15.42, below $20 IPO price, ahead of its $5bn AWS deal closing
+
+`2026-12-17` · Sector themes · [Kalkine](https://kalkine.com/news/real-estate/what-will-blackstone-digital-infrastructure-trust-nysebxdc-own-after-its-first-deal-in-the-russell-2000), [Data Center Dynamics](https://www.datacenterdynamics.com/en/news/blackstone-digital-infrastructure-trust-acquires-majority-stake-in-aws-joint-venture-for-5bn/)
+
+**Deal / players.** Blackstone Digital Infrastructure Trust (BXDC) agreed on Nov 16 to buy 75.1% of a joint venture owning 13 new Amazon data centres, 647 MW across northern Indiana and Mississippi. The portfolio is valued at $5.0bn including costs; AWS keeps the rest and leases it all back on a triple-net basis, 12-year initial term. Shares closed at $15.42 on Dec 17 against a $20 IPO price. Completion is expected before year-end; the outside date is Dec 31 and the termination fee is $150m.
+
+**Why it matters.** This is a landmark price for a hyperscaler sale-leaseback: long triple-net leases, with the tenant keeping a quarter. But public investors are valuing the vehicle below its IPO price and its September book value of $19.34. That gap says listed buyers want a discount for data-centre real estate, which may cap what private buyers can pay. Watch whether the deal closes by Dec 31.
+
+**Why you care.** A fresh pricing point for long-lease data-centre assets and a read on how public markets value them, useful when marking MSIP's digital infrastructure bids against exit multiples.
+
+<sub>Firms: Blackstone · Sectors: Digital Infrastructure · Geo: US · id: `2026-12-17-blackstone-s-data-centre-reit-shares-close-at-15-00c352`</sub>
+
+---
+
+### Anthropic reported in early talks to borrow about $17bn from Goldman, Apollo and Blackstone for Nvidia chips
+
+`2026-12-17` · Sector themes · [The Bay Area Brief (citing Bloomberg)](https://thebayareabrief.com/articles/anthropic-talks-borrow-17-billion-buy-nvidia-chips-goldman-apollo-blackstone-financing-dec-17-2026)
+
+**Deal / players.** Bloomberg reported that Anthropic is in talks with Goldman Sachs, Apollo and Blackstone to borrow about $17bn to buy Nvidia chips. The talks are early and nothing is signed. The same report notes Apollo and Blackstone earlier arranged a $35bn debt deal for Google-designed TPUs leased to Anthropic.
+
+**Why it matters.** Private credit is financing the chips as well as the buildings and power. That deepens the pool of capital chasing AI-linked assets and sets the cost of capital for tenants who sign the long-term leases and power contracts infrastructure investors underwrite. This is a report, not a deal. Watch whether chip-backed lending crowds out or supports data-centre and power financing.
+
+**Why you care.** Mostly background: it is chip debt, not infrastructure equity, but it shows how much private capital is pointed at AI demand that underpins MSIP's data-centre and power underwriting.
+
+<sub>Firms: Apollo, Blackstone · Sectors: Digital Infrastructure, Funds & Fundraising · Geo: US · id: `2026-12-17-anthropic-reported-in-early-talks-to-borrow-abou-c5fd49`</sub>
 
 ---
 
