@@ -1,6 +1,20 @@
 # I Squared Capital
 
-25 items, 2026-05-25 to 2026-12-15.
+26 items, 2026-05-25 to 2026-12-21.
+
+---
+
+### **[watchlist]** I Squared signs deal to buy 75% of Colombian gas distributor Vanti from Brookfield
+
+`2026-12-21` · Sponsor moves · [The Rio Times](https://riotimesonline.com/i-squared-capital-buys-75-percent-vanti-colombia-gas-2026)
+
+**Deal / players.** I Squared said on Dec 21 it had signed to buy control of Vanti, described as Colombia's largest gas distributor. Brookfield, the current controlling owner, is exiting after about eight years. The report I read gave no price; this is signed, not closed.
+
+**Why it matters.** Gas distribution earns regulated, local cash flows, so value rests on tariff reviews, gas supply, customer growth and the peso. I Squared is arguing gas stays central as renewables grow. Watch for the price against the regulated asset base or EBITDA, financing, and Colombian approvals.
+
+**Why you care.** A direct rival is buying emerging-market gas utility risk from Brookfield; if a price emerges, it is a useful mark for what that risk costs.
+
+<sub>Firms: I Squared Capital, Brookfield · Sectors: Midstream & Gas · Geo: Colombia · id: `2026-12-21-i-squared-signs-deal-to-buy-75-of-colombian-gas-ae54bd`</sub>
 
 ---
 

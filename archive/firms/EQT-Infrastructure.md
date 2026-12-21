@@ -1,6 +1,20 @@
 # EQT Infrastructure
 
-16 items, 2026-05-07 to 2026-12-03.
+17 items, 2026-05-07 to 2026-12-17.
+
+---
+
+### **[watchlist]** EQT files SEC private-offering notices for several Infrastructure VII fund vehicles
+
+`2026-12-17` · Market / regulatory · [HillSignal (SEC Form D)](https://www.hillsignal.com/signals/eqt-infrastructure-vii-no1-usd-scsp-8be14136-77ba-49c5-bf52-2be8b77e187c), [EQT Q3 2026 announcement via LeLezard](https://www.lelezard.com/en/news-eqt-ab-q3-announcement-2026-22402842.html)
+
+**Deal / players.** Form D notices dated Dec 17 cover at least five USD and EUR vehicles of EQT Infrastructure VII. In its Q3 report, EQT said it expected an early close in December and activation around year-end. The listings I read show no amount raised.
+
+**Why it matters.** A filing is not a close, but it fits EQT's stated timetable. Once the fund is activated, a new pool of capital starts competing for large infrastructure assets alongside I Squared's Fund IV. Watch for the first close size and how fast early deals, such as Copia Power, fill it.
+
+**Why you care.** Expect a freshly funded EQT in processes MSIP may also look at during 2027; the close size will signal how large it can bid.
+
+<sub>Firms: EQT Infrastructure · Sectors: Funds & Fundraising · Geo: Global · id: `2026-12-17-eqt-files-sec-private-offering-notices-for-sever-6293fd`</sub>
 
 ---
 

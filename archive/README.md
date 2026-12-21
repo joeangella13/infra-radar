@@ -1,13 +1,13 @@
 # Archive
 
-513 items, 2026-01-13 to 2026-12-18.
+519 items, 2026-01-13 to 2026-12-21.
 
 Plain-text mirror of the JSON the site reads. Every item appears in its
 monthly file; items are additionally cross-filed by situation and by firm.
 
 ## By month
 
-- [2026-12](2026-12.md) — 57 items
+- [2026-12](2026-12.md) — 63 items
 - [2026-11](2026-11.md) — 68 items
 - [2026-10](2026-10.md) — 76 items
 - [2026-09](2026-09.md) — 46 items
@@ -27,20 +27,20 @@ monthly file; items are additionally cross-filed by situation and by firm.
 - [FTAI Infrastructure](situations/ftai_infrastructure.md) — 17 items
 - [Hydrostor](situations/hydrostor.md) — 10 items
 - [Jennmar / Weber Mining](situations/jennmar_weber.md) — 2 items
-- [LOGISTEC / Termont](situations/logistec_termont.md) — 9 items
+- [LOGISTEC / Termont](situations/logistec_termont.md) — 10 items
 - [McDermott / NMDC](situations/mcdermott_nmdc.md) — 9 items
 - [Odfjell Terminals](situations/odfjell_terminals.md) — 5 items
 - [Sisu / Miratech](situations/sisu_miratech.md) — 6 items
 
 ## Firms
 
-- [MSIP](firms/MSIP.md) ◆ — 27 items
+- [MSIP](firms/MSIP.md) ◆ — 28 items
 - [Stonepeak](firms/Stonepeak.md) — 26 items
-- [I Squared Capital](firms/I-Squared-Capital.md) — 25 items
+- [I Squared Capital](firms/I-Squared-Capital.md) — 26 items
 - [Fortress Investment Group](firms/Fortress-Investment-Group.md) — 22 items
-- [Blackstone](firms/Blackstone.md) — 17 items
-- [Brookfield](firms/Brookfield.md) — 16 items
-- [EQT Infrastructure](firms/EQT-Infrastructure.md) — 16 items
+- [Blackstone](firms/Blackstone.md) — 18 items
+- [Brookfield](firms/Brookfield.md) — 17 items
+- [EQT Infrastructure](firms/EQT-Infrastructure.md) — 17 items
 - [KKR](firms/KKR.md) — 14 items
 - [Global Infrastructure Partners](firms/Global-Infrastructure-Partners.md) — 14 items
 - [Macquarie Asset Management](firms/Macquarie-Asset-Management.md) — 8 items

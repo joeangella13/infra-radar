@@ -1,5 +1,40 @@
 [
  {
+  "date": "2026-12-21",
+  "headline": "I Squared signs deal to buy 75% of Colombian gas distributor Vanti from Brookfield",
+  "section": "sponsor_moves",
+  "sources": [
+   {
+    "name": "The Rio Times",
+    "url": "https://riotimesonline.com/i-squared-capital-buys-75-percent-vanti-colombia-gas-2026"
+   }
+  ],
+  "players": "I Squared said on Dec 21 it had signed to buy control of Vanti, described as Colombia's largest gas distributor. Brookfield, the current controlling owner, is exiting after about eight years. The report I read gave no price; this is signed, not closed.",
+  "why_it_matters": "Gas distribution earns regulated, local cash flows, so value rests on tariff reviews, gas supply, customer growth and the peso. I Squared is arguing gas stays central as renewables grow. Watch for the price against the regulated asset base or EBITDA, financing, and Colombian approvals.",
+  "why_you_care": "A direct rival is buying emerging-market gas utility risk from Brookfield; if a price emerges, it is a useful mark for what that risk costs.",
+  "firms": [
+   "I Squared Capital",
+   "Brookfield"
+  ],
+  "companies": [
+   "Vanti"
+  ],
+  "sectors": [
+   "Midstream & Gas"
+  ],
+  "geo": [
+   "Colombia"
+  ],
+  "priority": "high",
+  "situations": [],
+  "flags": [
+   "secondary_firm"
+  ],
+  "id": "2026-12-21-i-squared-signs-deal-to-buy-75-of-colombian-gas-ae54bd",
+  "story_id": "story-i-squared-signs-deal-to-buy-75-of-colomb",
+  "story_size": 1
+ },
+ {
   "date": "2026-12-18",
   "headline": "Stonepeak and Bernhard complete Cleco acquisition; Stonepeak holds the majority, price not given in releases",
   "section": "sponsor_moves",
@@ -181,6 +216,45 @@
  },
  {
   "date": "2026-12-17",
+  "headline": "P5 Infra, with LOGISTEC alumni, completes purchase of Hudson Tank Terminal at Port Newark",
+  "section": "tracked_situations",
+  "sources": [
+   {
+    "name": "PR Newswire",
+    "url": "https://www.prnewswire.com/news-releases/p5-infra-acquires-hudson-tank-terminal-302971149.html"
+   },
+   {
+    "name": "Splash247",
+    "url": "https://splash247.com/p5-infra-acquires-port-newark-liquid-bulk-terminal/"
+   }
+  ],
+  "players": "Horizon Capital, the investment vehicle of the family behind shipper CSL, led the equity with Société Financière Bourgie; Antarctica Capital affiliates lent the debt. The terminal stores and moves bulk liquids, including food-grade oils. Terms undisclosed.",
+  "why_it_matters": "P5's team helped take LOGISTEC private and later ran it through the September sale of its marine services arm to Enstructure. They are now buying small, specialised terminals with family capital and private debt. Value should come from tank expansion, customer contracts and operations; Port Authority lease terms are the thing to check.",
+  "why_you_care": "People from your LOGISTEC deal are now buyers of terminals, making them a possible co-investment or sourcing contact, and a name to watch in tank storage.",
+  "firms": [],
+  "companies": [
+   "P5 Infra",
+   "Hudson Tank Terminal",
+   "Horizon Capital Holdings",
+   "Antarctica Capital"
+  ],
+  "sectors": [
+   "Ports & Terminals"
+  ],
+  "geo": [
+   "United States"
+  ],
+  "priority": "normal",
+  "situations": [
+   "logistec_termont"
+  ],
+  "flags": [],
+  "id": "2026-12-17-p5-infra-with-logistec-alumni-completes-purchase-df633f",
+  "story_id": "story-p5-infra-with-logistec-alumni-completes",
+  "story_size": 1
+ },
+ {
+  "date": "2026-12-17",
   "headline": "La Caisse completes purchase of QIC-managed vehicle's stake in Renewa; terms undisclosed",
   "section": "sponsor_moves",
   "sources": [
@@ -208,6 +282,160 @@
   "flags": [],
   "id": "2026-12-17-la-caisse-completes-purchase-of-qic-managed-vehi-51030f",
   "story_id": "story-la-caisse-completes-purchase-of-qic-mana",
+  "story_size": 1
+ },
+ {
+  "date": "2026-12-17",
+  "headline": "EQT files SEC private-offering notices for several Infrastructure VII fund vehicles",
+  "section": "market_regulatory",
+  "sources": [
+   {
+    "name": "HillSignal (SEC Form D)",
+    "url": "https://www.hillsignal.com/signals/eqt-infrastructure-vii-no1-usd-scsp-8be14136-77ba-49c5-bf52-2be8b77e187c"
+   },
+   {
+    "name": "EQT Q3 2026 announcement via LeLezard",
+    "url": "https://www.lelezard.com/en/news-eqt-ab-q3-announcement-2026-22402842.html"
+   }
+  ],
+  "players": "Form D notices dated Dec 17 cover at least five USD and EUR vehicles of EQT Infrastructure VII. In its Q3 report, EQT said it expected an early close in December and activation around year-end. The listings I read show no amount raised.",
+  "why_it_matters": "A filing is not a close, but it fits EQT's stated timetable. Once the fund is activated, a new pool of capital starts competing for large infrastructure assets alongside I Squared's Fund IV. Watch for the first close size and how fast early deals, such as Copia Power, fill it.",
+  "why_you_care": "Expect a freshly funded EQT in processes MSIP may also look at during 2027; the close size will signal how large it can bid.",
+  "firms": [
+   "EQT Infrastructure"
+  ],
+  "companies": [],
+  "sectors": [
+   "Funds & Fundraising"
+  ],
+  "geo": [
+   "Global"
+  ],
+  "priority": "normal",
+  "situations": [],
+  "flags": [
+   "secondary_firm"
+  ],
+  "id": "2026-12-17-eqt-files-sec-private-offering-notices-for-sever-6293fd",
+  "story_id": "story-eqt-files-sec-private-offering-notices-f",
+  "story_size": 1
+ },
+ {
+  "date": "2026-12-17",
+  "headline": "South Bow agrees to buy PetroChina's 50% of Grand Rapids oil pipeline for about US$640m",
+  "section": "sector_themes",
+  "sources": [
+   {
+    "name": "South Bow release (GlobeNewswire via The Canadian Press)",
+    "url": "https://www.thecanadianpressnews.ca/globenewswire_press_releases/south-bow-to-acquire-remaining-50-interest-in-grand-rapids-pipeline-system/article_4170687b-201b-57f7-bf1e-5133a2ea41a8.html"
+   },
+   {
+    "name": "The Deep Dive",
+    "url": "https://thedeepdive.ca/south-bow-pays-us640-million-to-buy-out-petrochina-in-grand-rapids-pipeline/"
+   }
+  ],
+  "players": "South Bow, already the operator, would own 100% for about US$640m (C$920m) before adjustments. The stake should add about $75m of annual normalised EBITDA and $60m of distributable cash flow. Closing is expected in Q1 2027, subject to approvals, and the partners will settle their disputes.",
+  "why_it_matters": "Price over added EBITDA is roughly 8.5x for a line contracted through 2043. The buyer is the operator and the deal ends litigation, so it may sit below an open-auction price. Enbridge's Tallgrass crude purchase in September was put at 10–11x forward EBITDA.",
+  "why_you_care": "Mark contracted crude pipes against this 8.5x, adjusting for the captive-buyer setting before using it as a market multiple.",
+  "firms": [],
+  "companies": [
+   "South Bow",
+   "PetroChina Canada"
+  ],
+  "sectors": [
+   "Midstream & Gas"
+  ],
+  "geo": [
+   "Canada"
+  ],
+  "priority": "normal",
+  "situations": [],
+  "flags": [],
+  "id": "2026-12-17-south-bow-agrees-to-buy-petrochina-s-50-of-grand-8c4d46",
+  "story_id": "story-south-bow-agrees-to-buy-petrochina-s-50",
+  "story_size": 1
+ },
+ {
+  "date": "2026-12-17",
+  "headline": "FERC accepts PJM's third co-location filing and rules on rehearing of data-centre-at-power-plant orders",
+  "section": "market_regulatory",
+  "sources": [
+   {
+    "name": "FERC December meeting summaries",
+    "url": "https://www.ferc.gov/news-events/news/summaries-december-2026-commission-meeting"
+   },
+   {
+    "name": "Build",
+    "url": "https://build.inc/insights/ferc-approves-pjm-co-located-data-center-rules"
+   },
+   {
+    "name": "Energy News Beat",
+    "url": "https://energynewsbeat.co/electrical-generation/pjms-2029-2030-capacity-auction-faces-a-337-83-cap-after-fercs-co-location-order/"
+   }
+  ],
+  "players": "FERC's Dec 17 order in EL25-49-003 changed and upheld its April and June 2026 orders, granted some clarifications and accepted PJM's third compliance filing. The filing takes effect April 16, 2026.",
+  "why_it_matters": "Rules for siting large loads beside PJM power plants are now firmer, which helps in pricing behind-the-meter and co-located contracts. What a data centre pays for grid service drives the premium a generator can charge. Read the order for cost allocation before relying on any co-location upside; further appeals are possible.",
+  "why_you_care": "Any PJM generator or powered-land deal you underwrite should now be run against these service terms, not the earlier drafts.",
+  "firms": [],
+  "companies": [],
+  "sectors": [
+   "Regulatory & Policy",
+   "Power & Renewables",
+   "Digital Infrastructure"
+  ],
+  "geo": [
+   "United States",
+   "PJM"
+  ],
+  "priority": "high",
+  "situations": [],
+  "flags": [],
+  "id": "2026-12-17-ferc-accepts-pjm-s-third-co-location-filing-and-646caf",
+  "story_id": "story-ferc-accepts-pjm-s-third-co-location-fil",
+  "story_size": 1
+ },
+ {
+  "date": "2026-12-17",
+  "headline": "MSIP commits up to $600m of preferred equity to liquid-cooled data centre developer Colovore",
+  "section": "sponsor_moves",
+  "sources": [
+   {
+    "name": "Business Wire release via Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/ai/articles/colovore-accelerates-expansion-preferred-equity-140000292.html"
+   },
+   {
+    "name": "Unite.AI",
+    "url": "https://www.unite.ai/colovore-secures-up-to-600m-preferred-equity-for-ai-data-centers/"
+   },
+   {
+    "name": "The Inference",
+    "url": "https://theinference.org/article/the-same-day-morgan-stanley-called-the-ai-debt-peak-it-wrote-600-million-into-ai-data-centers"
+   }
+  ],
+  "players": "MSIP funds committed up to $600m, drawn in stages as conditions are met; majority owner King Street is also adding capital. Money goes to land, power and construction in Reno, Chicago, Austin and Dallas-Fort Worth. Colovore has four operating sites and seven in development; pricing, dividend and milestones were not disclosed.",
+  "why_it_matters": "Preferred equity sits behind debt, including a $925m Blackstone facility from 2025, but ahead of common. Returns depend on new halls getting built, powered and leased. The bet is on companies running AI on their own servers near cities, not hyperscale campuses. Watch draw conditions, signed tenants and power delivery.",
+  "why_you_care": "This is your firm's newest data centre exposure; learn the draw tests and downside protection, since follow-on work would turn on them.",
+  "firms": [
+   "MSIP",
+   "Blackstone"
+  ],
+  "companies": [
+   "Colovore",
+   "King Street Capital Management"
+  ],
+  "sectors": [
+   "Digital Infrastructure"
+  ],
+  "geo": [
+   "United States"
+  ],
+  "priority": "high",
+  "situations": [],
+  "flags": [
+   "priority_firm"
+  ],
+  "id": "2026-12-17-msip-commits-up-to-600m-of-preferred-equity-to-l-06266b",
+  "story_id": "story-msip-commits-up-to-600m-of-preferred-equ",
   "story_size": 1
  },
  {

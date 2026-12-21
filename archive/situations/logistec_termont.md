@@ -2,7 +2,21 @@
 
 Canadian port terminal operations
 
-9 items, 2026-02-17 to 2026-11-18.
+10 items, 2026-02-17 to 2026-12-17.
+
+---
+
+### P5 Infra, with LOGISTEC alumni, completes purchase of Hudson Tank Terminal at Port Newark
+
+`2026-12-17` · Tracked situations · [PR Newswire](https://www.prnewswire.com/news-releases/p5-infra-acquires-hudson-tank-terminal-302971149.html), [Splash247](https://splash247.com/p5-infra-acquires-port-newark-liquid-bulk-terminal/)
+
+**Deal / players.** Horizon Capital, the investment vehicle of the family behind shipper CSL, led the equity with Société Financière Bourgie; Antarctica Capital affiliates lent the debt. The terminal stores and moves bulk liquids, including food-grade oils. Terms undisclosed.
+
+**Why it matters.** P5's team helped take LOGISTEC private and later ran it through the September sale of its marine services arm to Enstructure. They are now buying small, specialised terminals with family capital and private debt. Value should come from tank expansion, customer contracts and operations; Port Authority lease terms are the thing to check.
+
+**Why you care.** People from your LOGISTEC deal are now buyers of terminals, making them a possible co-investment or sourcing contact, and a name to watch in tank storage.
+
+<sub>Situations: logistec_termont · Sectors: Ports & Terminals · Geo: United States · id: `2026-12-17-p5-infra-with-logistec-alumni-completes-purchase-df633f`</sub>
 
 ---
 

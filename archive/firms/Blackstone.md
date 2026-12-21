@@ -1,6 +1,6 @@
 # Blackstone
 
-17 items, 2026-05-04 to 2026-12-17.
+18 items, 2026-05-04 to 2026-12-17.
 
 ---
 
@@ -29,6 +29,20 @@
 **Why you care.** Mostly background: it is chip debt, not infrastructure equity, but it shows how much private capital is pointed at AI demand that underpins MSIP's data-centre and power underwriting.
 
 <sub>Firms: Apollo, Blackstone · Sectors: Digital Infrastructure, Funds & Fundraising · Geo: US · id: `2026-12-17-anthropic-reported-in-early-talks-to-borrow-abou-c5fd49`</sub>
+
+---
+
+### **[watchlist]** MSIP commits up to $600m of preferred equity to liquid-cooled data centre developer Colovore
+
+`2026-12-17` · Sponsor moves · [Business Wire release via Yahoo Finance](https://finance.yahoo.com/technology/ai/articles/colovore-accelerates-expansion-preferred-equity-140000292.html), [Unite.AI](https://www.unite.ai/colovore-secures-up-to-600m-preferred-equity-for-ai-data-centers/), [The Inference](https://theinference.org/article/the-same-day-morgan-stanley-called-the-ai-debt-peak-it-wrote-600-million-into-ai-data-centers)
+
+**Deal / players.** MSIP funds committed up to $600m, drawn in stages as conditions are met; majority owner King Street is also adding capital. Money goes to land, power and construction in Reno, Chicago, Austin and Dallas-Fort Worth. Colovore has four operating sites and seven in development; pricing, dividend and milestones were not disclosed.
+
+**Why it matters.** Preferred equity sits behind debt, including a $925m Blackstone facility from 2025, but ahead of common. Returns depend on new halls getting built, powered and leased. The bet is on companies running AI on their own servers near cities, not hyperscale campuses. Watch draw conditions, signed tenants and power delivery.
+
+**Why you care.** This is your firm's newest data centre exposure; learn the draw tests and downside protection, since follow-on work would turn on them.
+
+<sub>Firms: MSIP, Blackstone · Sectors: Digital Infrastructure · Geo: United States · id: `2026-12-17-msip-commits-up-to-600m-of-preferred-equity-to-l-06266b`</sub>
 
 ---
 
