@@ -2,7 +2,21 @@
 
 Energy engineering and marine construction
 
-9 items, 2026-05-18 to 2026-12-08.
+10 items, 2026-05-18 to 2026-12-22.
+
+---
+
+### McDermott completes multi-project subsea installation campaign in Brazil's Campos basin
+
+`2026-12-22` · Tracked situations · [McDermott release (Yahoo Finance)](https://finance.yahoo.com/energy/articles/mcdermott-completes-multi-scope-subsea-120000599.html)
+
+**Deal / players.** McDermott finished transport and installation work for an unnamed Brazilian independent operator, covering a pre-salt project and two others. The original award was in 2023 and the scope later grew, including two rigid pipeline installations and a gas pipeline repair. Contract value was not disclosed.
+
+**Why it matters.** This is delivery of old backlog, not a new order, so it does not change the earnings outlook by itself. The wider scope does suggest a customer willing to add work to an incumbent. New awards and cash conversion matter more for valuing the business.
+
+**Why you care.** Mostly background on a situation you know well; nothing here touches the NMDC angle or creates a reason to raise it at MSIP.
+
+<sub>Situations: mcdermott_nmdc · Sectors: Midstream & Gas · Geo: Brazil · id: `2026-12-22-mcdermott-completes-multi-project-subsea-install-c4e3a1`</sub>
 
 ---
 

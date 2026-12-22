@@ -1,5 +1,189 @@
 [
  {
+  "date": "2026-12-22",
+  "headline": "Odfjell Terminals Korea brings 87,940 m3 Ulsan expansion into service, taking capacity above 400,000 m3",
+  "section": "tracked_situations",
+  "sources": [
+   {
+    "name": "Tank Storage Magazine",
+    "url": "https://tankstorage.com/news/otk-commences-e5-expansion-operations"
+   }
+  ],
+  "players": "Odfjell Terminals Korea's E5 expansion is now operating, with ten new tanks entering service from November 1. It adds 87,940 m3 and lifts the Ulsan site above 400,000 m3. Cost and customer contracts were not disclosed in the report.",
+  "why_it_matters": "Expanding an existing tank site usually earns more than building new, because jetties and staff are already there. The company frames this as step-by-step growth close to customers. It says nothing about Houston or Charleston, and without cost or contract terms the return cannot be judged.",
+  "why_you_care": "Your Odfjell thesis gets a data point on management's appetite for brownfield growth, though this is Korea and not the US terminals you worked on.",
+  "firms": [],
+  "companies": [
+   "Odfjell Terminals",
+   "Odfjell Terminals Korea"
+  ],
+  "sectors": [
+   "Ports & Terminals"
+  ],
+  "geo": [
+   "South Korea"
+  ],
+  "priority": "normal",
+  "situations": [
+   "odfjell_terminals"
+  ],
+  "flags": [],
+  "id": "2026-12-22-odfjell-terminals-korea-brings-87-940-m3-ulsan-e-442d0b",
+  "story_id": "story-odfjell-terminals-korea-brings-87-940-m3",
+  "story_size": 1
+ },
+ {
+  "date": "2026-12-22",
+  "headline": "McDermott completes multi-project subsea installation campaign in Brazil's Campos basin",
+  "section": "tracked_situations",
+  "sources": [
+   {
+    "name": "McDermott release (Yahoo Finance)",
+    "url": "https://finance.yahoo.com/energy/articles/mcdermott-completes-multi-scope-subsea-120000599.html"
+   }
+  ],
+  "players": "McDermott finished transport and installation work for an unnamed Brazilian independent operator, covering a pre-salt project and two others. The original award was in 2023 and the scope later grew, including two rigid pipeline installations and a gas pipeline repair. Contract value was not disclosed.",
+  "why_it_matters": "This is delivery of old backlog, not a new order, so it does not change the earnings outlook by itself. The wider scope does suggest a customer willing to add work to an incumbent. New awards and cash conversion matter more for valuing the business.",
+  "why_you_care": "Mostly background on a situation you know well; nothing here touches the NMDC angle or creates a reason to raise it at MSIP.",
+  "firms": [],
+  "companies": [
+   "McDermott"
+  ],
+  "sectors": [
+   "Midstream & Gas"
+  ],
+  "geo": [
+   "Brazil"
+  ],
+  "priority": "normal",
+  "situations": [
+   "mcdermott_nmdc"
+  ],
+  "flags": [],
+  "id": "2026-12-22-mcdermott-completes-multi-project-subsea-install-c4e3a1",
+  "story_id": "story-mcdermott-completes-multi-project-subsea",
+  "story_size": 1
+ },
+ {
+  "date": "2026-12-21",
+  "headline": "Stonepeak-backed Fenix Marine and CMA CGM propose $1bn expansion of Los Angeles Pier 300 terminal",
+  "section": "sponsor_moves",
+  "sources": [
+   {
+    "name": "California Construction News",
+    "url": "https://www.californiaconstructionnews.com/2026/12/21/1-billion-investment-proposed-for-port-of-los-angeles-terminal-expansion/"
+   }
+  ],
+  "players": "CMA CGM and Fenix Marine Services would each put $500m into the proposed Pier 300 upgrade, adding 600,000 TEUs of annual capacity. The plan includes an electrically powered facility on 40 unused acres serving a new berth. Fenix sits under United Ports, the US port joint venture CMA CGM and Stonepeak set up in 2026.",
+  "why_it_matters": "This is the value-creation plan behind a port platform: build more capacity on land already held, with the shipping line as co-owner to help fill it. Returns depend on volumes and on how CMA CGM's cargo is contracted, neither disclosed here. Watch port approvals, the construction timetable and how each $500m is funded.",
+  "why_you_care": "Your LOGISTEC/Termont port work applies directly: Stonepeak is pairing with an anchor customer to fund growth, a structure worth weighing for any terminal idea at MSIP.",
+  "firms": [
+   "Stonepeak"
+  ],
+  "companies": [
+   "Fenix Marine Services",
+   "CMA CGM",
+   "United Ports"
+  ],
+  "sectors": [
+   "Ports & Terminals",
+   "Transport & Logistics"
+  ],
+  "geo": [
+   "United States",
+   "California"
+  ],
+  "priority": "normal",
+  "situations": [],
+  "flags": [
+   "secondary_firm"
+  ],
+  "id": "2026-12-21-stonepeak-backed-fenix-marine-and-cma-cgm-propos-2cc6a0",
+  "story_id": "story-stonepeak-backed-fenix-marine-and-cma-cg",
+  "story_size": 1
+ },
+ {
+  "date": "2026-12-21",
+  "headline": "Amazon signs 20-year deal for Vistra's 1,872 MW Beaver Valley nuclear plant and backs 960 MW of new SMRs there",
+  "section": "sector_themes",
+  "sources": [
+   {
+    "name": "X-energy / Vistra release (GlobeNewswire)",
+    "url": "https://globenewswire.com/news-release/2026/12/21/3424928/0/en/x-energy-amazon-vistra-announce-1-gw-advanced-smr-project-in-pennsylvania.html"
+   },
+   {
+    "name": "POWER",
+    "url": "https://powermag.com/vistra-x-energy-confirm-amazon-backed-960-mw-nuclear-smr-plans-at-beaver-valley"
+   },
+   {
+    "name": "BNN Bloomberg",
+    "url": "https://bnnbloomberg.ca/business/company-news/2026/12/21/vistra-amazon-backed-x-energy-sign-agreement-on-proposed-us-nuclear-project"
+   }
+  ],
+  "players": "Amazon agreed to a 20-year purchase from Vistra's existing 1,872 MW Beaver Valley plant in Pennsylvania. Vistra and X-energy also signed a joint development agreement for 12 Xe-100 reactors (960 MW) on the site, with Amazon funding early design and permitting work. Price was not disclosed, and Amazon's purchase from the new units depends on a feasibility decision.",
+  "why_it_matters": "Existing nuclear gets two decades of contracted revenue from a top-tier buyer, while the customer helps carry early SMR development risk. That supports valuing merchant nuclear more like contracted infrastructure. The new reactors remain an option, not a build decision. Watch for disclosed pricing, the feasibility call and Nuclear Regulatory Commission filings.",
+  "why_you_care": "Use it as a marker when underwriting power for data centres: hyperscalers are tying up existing PJM supply for 20 years, leaving less uncontracted nuclear to buy.",
+  "firms": [],
+  "companies": [
+   "Amazon",
+   "Vistra",
+   "X-energy"
+  ],
+  "sectors": [
+   "Nuclear & SMR",
+   "Power & Renewables",
+   "Digital Infrastructure"
+  ],
+  "geo": [
+   "United States",
+   "Pennsylvania",
+   "PJM"
+  ],
+  "priority": "high",
+  "situations": [],
+  "flags": [],
+  "id": "2026-12-21-amazon-signs-20-year-deal-for-vistra-s-1-872-mw-4fa942",
+  "story_id": "story-amazon-signs-20-year-deal-for-vistra-s-1",
+  "story_size": 1
+ },
+ {
+  "date": "2026-12-21",
+  "headline": "Now closed: Blackstone's data-centre REIT completes $5bn AWS joint ventures at a 7.0% initial cap rate",
+  "section": "sponsor_moves",
+  "sources": [
+   {
+    "name": "Blackstone Digital Infrastructure Trust 8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/2100161/000119312526503991/d260172d8k.htm"
+   },
+   {
+    "name": "Business Wire release (Yahoo Finance)",
+    "url": "https://finance.yahoo.com/real-estate/articles/blackstone-digital-infrastructure-trust-completes-120000802.html"
+   }
+  ],
+  "players": "Blackstone Digital Infrastructure Trust (NYSE: BXDC) completed its purchase of a 75.1% controlling interest in two joint ventures with AWS, each owning a data-centre campus. The properties carry an aggregate gross value of $5.0bn, which is not the equity cheque. The deal was announced on November 16.",
+  "why_it_matters": "A closed, disclosed price on stabilised hyperscale campuses is rare: 7.0% going in. The seller stays in as partner and recycles capital, while the buyer's return rests on lease income and what it pays to finance it. Check the pro forma filings for lease length, escalators and debt terms before applying the number elsewhere.",
+  "why_you_care": "Mark data-centre underwriting against this 7.0% figure, including how much extra return a developer deal such as MSIP's Colovore preferred equity should earn over stabilised assets.",
+  "firms": [
+   "Blackstone"
+  ],
+  "companies": [
+   "Blackstone Digital Infrastructure Trust",
+   "Amazon Web Services"
+  ],
+  "sectors": [
+   "Digital Infrastructure"
+  ],
+  "geo": [
+   "United States"
+  ],
+  "priority": "high",
+  "situations": [],
+  "flags": [],
+  "id": "2026-12-21-now-closed-blackstone-s-data-centre-reit-complet-196de6",
+  "story_id": "story-blackstone-digital-infrastructure-trust",
+  "story_size": 2
+ },
+ {
   "date": "2026-12-21",
   "headline": "I Squared signs deal to buy 75% of Colombian gas distributor Vanti from Brookfield",
   "section": "sponsor_moves",
@@ -32,6 +216,42 @@
   ],
   "id": "2026-12-21-i-squared-signs-deal-to-buy-75-of-colombian-gas-ae54bd",
   "story_id": "story-i-squared-signs-deal-to-buy-75-of-colomb",
+  "story_size": 1
+ },
+ {
+  "date": "2026-12-20",
+  "headline": "Consumer advocates take PJM capacity fight to a federal appeals court as 2029/30 results come due",
+  "section": "market_regulatory",
+  "sources": [
+   {
+    "name": "mgrid",
+    "url": "https://mgrid.org/2026/12/20/pjm-closes-2029-2030-capacity-auction-bids-as-three-consumer-advocates-go-to-a-federal-appeals-court/"
+   },
+   {
+    "name": "Technology.org",
+    "url": "https://www.technology.org/2026/12/17/pjm-capacity-auction-data-centers-who-pays-2029/"
+   }
+  ],
+  "players": "Advocates from Maryland, New Jersey and Washington, D.C. have gone to a federal appeals court, according to a December 20 report that does not spell out the relief sought. PJM's auction for June 2029 to May 2030 ran under a $337.83/MW-day cap and $181.91 floor. Results are scheduled for after 4 p.m. on December 22 and were not found in this run.",
+  "why_it_matters": "Whatever price prints today may carry legal risk on top of market risk. A result at the cap would extend high capacity revenue for generators through May 2030, but also sharpen the political fight over who pays for data-centre demand. Check the clearing price, the size of any shortfall and the court docket.",
+  "why_you_care": "For any PJM generation you underwrite, run a case where 2029/30 capacity revenue is challenged or redesigned, not just the headline clearing price.",
+  "firms": [],
+  "companies": [
+   "PJM Interconnection"
+  ],
+  "sectors": [
+   "Regulatory & Policy",
+   "Power & Renewables"
+  ],
+  "geo": [
+   "United States",
+   "PJM"
+  ],
+  "priority": "normal",
+  "situations": [],
+  "flags": [],
+  "id": "2026-12-20-consumer-advocates-take-pjm-capacity-fight-to-a-23f531",
+  "story_id": "story-consumer-advocates-take-pjm-capacity-fig",
   "story_size": 1
  },
  {

@@ -1,6 +1,20 @@
 # Stonepeak
 
-26 items, 2026-05-11 to 2026-12-18.
+27 items, 2026-05-11 to 2026-12-21.
+
+---
+
+### **[watchlist]** Stonepeak-backed Fenix Marine and CMA CGM propose $1bn expansion of Los Angeles Pier 300 terminal
+
+`2026-12-21` · Sponsor moves · [California Construction News](https://www.californiaconstructionnews.com/2026/12/21/1-billion-investment-proposed-for-port-of-los-angeles-terminal-expansion/)
+
+**Deal / players.** CMA CGM and Fenix Marine Services would each put $500m into the proposed Pier 300 upgrade, adding 600,000 TEUs of annual capacity. The plan includes an electrically powered facility on 40 unused acres serving a new berth. Fenix sits under United Ports, the US port joint venture CMA CGM and Stonepeak set up in 2026.
+
+**Why it matters.** This is the value-creation plan behind a port platform: build more capacity on land already held, with the shipping line as co-owner to help fill it. Returns depend on volumes and on how CMA CGM's cargo is contracted, neither disclosed here. Watch port approvals, the construction timetable and how each $500m is funded.
+
+**Why you care.** Your LOGISTEC/Termont port work applies directly: Stonepeak is pairing with an anchor customer to fund growth, a structure worth weighing for any terminal idea at MSIP.
+
+<sub>Firms: Stonepeak · Sectors: Ports & Terminals, Transport & Logistics · Geo: United States, California · id: `2026-12-21-stonepeak-backed-fenix-marine-and-cma-cgm-propos-2cc6a0`</sub>
 
 ---
 

@@ -1,6 +1,20 @@
 # Blackstone
 
-18 items, 2026-05-04 to 2026-12-17.
+19 items, 2026-05-04 to 2026-12-21.
+
+---
+
+### Now closed: Blackstone's data-centre REIT completes $5bn AWS joint ventures at a 7.0% initial cap rate
+
+`2026-12-21` · Sponsor moves · [Blackstone Digital Infrastructure Trust 8-K](https://www.sec.gov/Archives/edgar/data/2100161/000119312526503991/d260172d8k.htm), [Business Wire release (Yahoo Finance)](https://finance.yahoo.com/real-estate/articles/blackstone-digital-infrastructure-trust-completes-120000802.html)
+
+**Deal / players.** Blackstone Digital Infrastructure Trust (NYSE: BXDC) completed its purchase of a 75.1% controlling interest in two joint ventures with AWS, each owning a data-centre campus. The properties carry an aggregate gross value of $5.0bn, which is not the equity cheque. The deal was announced on November 16.
+
+**Why it matters.** A closed, disclosed price on stabilised hyperscale campuses is rare: 7.0% going in. The seller stays in as partner and recycles capital, while the buyer's return rests on lease income and what it pays to finance it. Check the pro forma filings for lease length, escalators and debt terms before applying the number elsewhere.
+
+**Why you care.** Mark data-centre underwriting against this 7.0% figure, including how much extra return a developer deal such as MSIP's Colovore preferred equity should earn over stabilised assets.
+
+<sub>Firms: Blackstone · Sectors: Digital Infrastructure · Geo: United States · id: `2026-12-21-now-closed-blackstone-s-data-centre-reit-complet-196de6`</sub>
 
 ---
 

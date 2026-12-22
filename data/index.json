@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T19:53:40+00:00",
+ "generated_at": "2026-12-22T17:38:50+00:00",
  "site_title": "Infra Radar",
  "site_tagline": "Infrastructure PE deal flow, sector themes and tracked situations",
  "sections": [
@@ -20,7 +20,7 @@
    "label": "Tracked situations"
   }
  ],
- "total_items": 519,
+ "total_items": 525,
  "months": [
   "2026-12",
   "2026-11",
@@ -37,7 +37,7 @@
  ],
  "date_range": [
   "2026-01-13",
-  "2026-12-21"
+  "2026-12-22"
  ],
  "firms": [
   {
@@ -49,20 +49,20 @@
    "last_seen": "2026-12-17"
   },
   {
+   "name": "Stonepeak",
+   "watchlist": true,
+   "priority": false,
+   "count": 27,
+   "first_seen": "2026-05-11",
+   "last_seen": "2026-12-21"
+  },
+  {
    "name": "I Squared Capital",
    "watchlist": true,
    "priority": false,
    "count": 26,
    "first_seen": "2026-05-25",
    "last_seen": "2026-12-21"
-  },
-  {
-   "name": "Stonepeak",
-   "watchlist": true,
-   "priority": false,
-   "count": 26,
-   "first_seen": "2026-05-11",
-   "last_seen": "2026-12-18"
   },
   {
    "name": "Fortress Investment Group",
@@ -76,9 +76,9 @@
    "name": "Blackstone",
    "watchlist": true,
    "priority": false,
-   "count": 18,
+   "count": 19,
    "first_seen": "2026-05-04",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-21"
   },
   {
    "name": "Brookfield",
@@ -1387,6 +1387,14 @@
    "last_seen": "2026-12-17"
   },
   {
+   "key": "mcdermott_nmdc",
+   "label": "McDermott / NMDC",
+   "note": "Energy engineering and marine construction",
+   "count": 10,
+   "first_seen": "2026-05-18",
+   "last_seen": "2026-12-22"
+  },
+  {
    "key": "avangrid_arclight",
    "label": "Avangrid / ArcLight Renewables",
    "note": "North American wind and solar portfolio transactions",
@@ -1395,12 +1403,12 @@
    "last_seen": "2026-12-09"
   },
   {
-   "key": "mcdermott_nmdc",
-   "label": "McDermott / NMDC",
-   "note": "Energy engineering and marine construction",
-   "count": 9,
-   "first_seen": "2026-05-18",
-   "last_seen": "2026-12-08"
+   "key": "odfjell_terminals",
+   "label": "Odfjell Terminals",
+   "note": "Liquids tank terminals, Houston and Charleston",
+   "count": 6,
+   "first_seen": "2026-05-06",
+   "last_seen": "2026-12-22"
   },
   {
    "key": "sisu_miratech",
@@ -1409,14 +1417,6 @@
    "count": 6,
    "first_seen": "2026-01-13",
    "last_seen": "2026-11-08"
-  },
-  {
-   "key": "odfjell_terminals",
-   "label": "Odfjell Terminals",
-   "note": "Liquids tank terminals, Houston and Charleston",
-   "count": 5,
-   "first_seen": "2026-05-06",
-   "last_seen": "2026-11-16"
   },
   {
    "key": "jennmar_weber",
@@ -1430,27 +1430,27 @@
  "sectors": [
   {
    "name": "Power & Renewables",
-   "count": 203,
+   "count": 205,
    "first_seen": "2026-01-13",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-21"
   },
   {
    "name": "Digital Infrastructure",
-   "count": 169,
+   "count": 171,
    "first_seen": "2026-01-15",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-21"
   },
   {
    "name": "Regulatory & Policy",
-   "count": 96,
+   "count": 97,
    "first_seen": "2026-05-04",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-20"
   },
   {
    "name": "Midstream & Gas",
-   "count": 85,
+   "count": 86,
    "first_seen": "2026-04-30",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-22"
   },
   {
    "name": "Funds & Fundraising",
@@ -1460,9 +1460,9 @@
   },
   {
    "name": "Transport & Logistics",
-   "count": 71,
+   "count": 72,
    "first_seen": "2026-02-17",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-21"
   },
   {
    "name": "Energy Transition & Storage",
@@ -1478,15 +1478,15 @@
   },
   {
    "name": "Ports & Terminals",
-   "count": 53,
+   "count": 55,
    "first_seen": "2026-02-17",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-22"
   },
   {
    "name": "Nuclear & SMR",
-   "count": 16,
+   "count": 17,
    "first_seen": "2026-05-18",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-21"
   },
   {
    "name": "Social Infrastructure",
@@ -1509,6 +1509,92 @@
  ],
  "items": [
   {
+   "id": "2026-12-22-odfjell-terminals-korea-brings-87-940-m3-ulsan-e-442d0b",
+   "d": "2026-12-22",
+   "h": "Odfjell Terminals Korea brings 87,940 m3 Ulsan expansion into service, taking capacity above 400,000 m3",
+   "s": "tracked_situations",
+   "f": [],
+   "u": [
+    "odfjell_terminals"
+   ],
+   "c": [
+    "Ports & Terminals"
+   ],
+   "p": "normal",
+   "m": "2026-12",
+   "t": "story-odfjell-terminals-korea-brings-87-940-m3",
+   "x": 0
+  },
+  {
+   "id": "2026-12-22-mcdermott-completes-multi-project-subsea-install-c4e3a1",
+   "d": "2026-12-22",
+   "h": "McDermott completes multi-project subsea installation campaign in Brazil's Campos basin",
+   "s": "tracked_situations",
+   "f": [],
+   "u": [
+    "mcdermott_nmdc"
+   ],
+   "c": [
+    "Midstream & Gas"
+   ],
+   "p": "normal",
+   "m": "2026-12",
+   "t": "story-mcdermott-completes-multi-project-subsea",
+   "x": 0
+  },
+  {
+   "id": "2026-12-21-amazon-signs-20-year-deal-for-vistra-s-1-872-mw-4fa942",
+   "d": "2026-12-21",
+   "h": "Amazon signs 20-year deal for Vistra's 1,872 MW Beaver Valley nuclear plant and backs 960 MW of new SMRs there",
+   "s": "sector_themes",
+   "f": [],
+   "u": [],
+   "c": [
+    "Nuclear & SMR",
+    "Power & Renewables",
+    "Digital Infrastructure"
+   ],
+   "p": "high",
+   "m": "2026-12",
+   "t": "story-amazon-signs-20-year-deal-for-vistra-s-1",
+   "x": 0
+  },
+  {
+   "id": "2026-12-21-now-closed-blackstone-s-data-centre-reit-complet-196de6",
+   "d": "2026-12-21",
+   "h": "Now closed: Blackstone's data-centre REIT completes $5bn AWS joint ventures at a 7.0% initial cap rate",
+   "s": "sponsor_moves",
+   "f": [
+    "Blackstone"
+   ],
+   "u": [],
+   "c": [
+    "Digital Infrastructure"
+   ],
+   "p": "high",
+   "m": "2026-12",
+   "t": "story-blackstone-digital-infrastructure-trust",
+   "x": 0
+  },
+  {
+   "id": "2026-12-21-stonepeak-backed-fenix-marine-and-cma-cgm-propos-2cc6a0",
+   "d": "2026-12-21",
+   "h": "Stonepeak-backed Fenix Marine and CMA CGM propose $1bn expansion of Los Angeles Pier 300 terminal",
+   "s": "sponsor_moves",
+   "f": [
+    "Stonepeak"
+   ],
+   "u": [],
+   "c": [
+    "Ports & Terminals",
+    "Transport & Logistics"
+   ],
+   "p": "normal",
+   "m": "2026-12",
+   "t": "story-stonepeak-backed-fenix-marine-and-cma-cg",
+   "x": 1
+  },
+  {
    "id": "2026-12-21-i-squared-signs-deal-to-buy-75-of-colombian-gas-ae54bd",
    "d": "2026-12-21",
    "h": "I Squared signs deal to buy 75% of Colombian gas distributor Vanti from Brookfield",
@@ -1525,6 +1611,22 @@
    "m": "2026-12",
    "t": "story-i-squared-signs-deal-to-buy-75-of-colomb",
    "x": 1
+  },
+  {
+   "id": "2026-12-20-consumer-advocates-take-pjm-capacity-fight-to-a-23f531",
+   "d": "2026-12-20",
+   "h": "Consumer advocates take PJM capacity fight to a federal appeals court as 2029/30 results come due",
+   "s": "market_regulatory",
+   "f": [],
+   "u": [],
+   "c": [
+    "Regulatory & Policy",
+    "Power & Renewables"
+   ],
+   "p": "normal",
+   "m": "2026-12",
+   "t": "story-consumer-advocates-take-pjm-capacity-fig",
+   "x": 0
   },
   {
    "id": "2026-12-18-stonepeak-and-bernhard-complete-cleco-acquisitio-6ca70f",

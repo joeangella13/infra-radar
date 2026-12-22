@@ -2,7 +2,21 @@
 
 Liquids tank terminals, Houston and Charleston
 
-5 items, 2026-05-06 to 2026-11-16.
+6 items, 2026-05-06 to 2026-12-22.
+
+---
+
+### Odfjell Terminals Korea brings 87,940 m3 Ulsan expansion into service, taking capacity above 400,000 m3
+
+`2026-12-22` · Tracked situations · [Tank Storage Magazine](https://tankstorage.com/news/otk-commences-e5-expansion-operations)
+
+**Deal / players.** Odfjell Terminals Korea's E5 expansion is now operating, with ten new tanks entering service from November 1. It adds 87,940 m3 and lifts the Ulsan site above 400,000 m3. Cost and customer contracts were not disclosed in the report.
+
+**Why it matters.** Expanding an existing tank site usually earns more than building new, because jetties and staff are already there. The company frames this as step-by-step growth close to customers. It says nothing about Houston or Charleston, and without cost or contract terms the return cannot be judged.
+
+**Why you care.** Your Odfjell thesis gets a data point on management's appetite for brownfield growth, though this is Korea and not the US terminals you worked on.
+
+<sub>Situations: odfjell_terminals · Sectors: Ports & Terminals · Geo: South Korea · id: `2026-12-22-odfjell-terminals-korea-brings-87-940-m3-ulsan-e-442d0b`</sub>
 
 ---
 
