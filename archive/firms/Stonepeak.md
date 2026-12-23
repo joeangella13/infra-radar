@@ -1,6 +1,20 @@
 # Stonepeak
 
-27 items, 2026-05-11 to 2026-12-21.
+28 items, 2026-05-11 to 2026-12-22.
+
+---
+
+### **[watchlist]** Stonepeak Credit leads $200m initial term loan for WhiteFiber's NC-1 AI data centre
+
+`2026-12-22` · Sponsor moves · [Stonepeak](https://stonepeak.com/news/whitefiber-announces-funding-of-200-million-initial-term-loan-from-stonepeak-credit-for-nc-1-data-center)
+
+**Deal / players.** WhiteFiber subsidiary Enovum NC-1 Bidco received $200m of initial term loan funding, led by Stonepeak's credit arm with two other institutional investors. The money comes under a previously announced credit agreement for the NC-1 data centre.
+
+**Why it matters.** Stonepeak is taking AI data-centre exposure through lending, where returns rest on interest and repayment and it sits ahead of the owner's equity. It shows infrastructure credit funds financing smaller developers directly. Watch for further draws and what contracted revenue supports them.
+
+**Why you care.** A direct competitor is using debt to play the same liquid-cooled AI demand MSIP just backed with preferred equity in Colovore.
+
+<sub>Firms: Stonepeak · Sectors: Digital Infrastructure · Geo: United States · id: `2026-12-22-stonepeak-credit-leads-200m-initial-term-loan-fo-a91c87`</sub>
 
 ---
 

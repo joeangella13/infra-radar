@@ -1,6 +1,20 @@
 # Brookfield
 
-17 items, 2026-06-30 to 2026-12-21.
+18 items, 2026-06-30 to 2026-12-23.
+
+---
+
+### Western Australia agrees to buy Arc Infrastructure freight rail network from Brookfield for $3.1bn
+
+`2026-12-23` · Sponsor moves · [Daily Cargo News](https://www.thedcn.com.au/news/wa-government-strikes-3.1-billion-deal-to-buy-back-arc-infrastructure)
+
+**Deal / players.** The state government has agreed to take back the 5,500 km regional freight network after 26 years of private ownership. The reported price is $3.1bn. Completion is expected in Q1 2027, subject to regulatory and financing approvals.
+
+**Why it matters.** A government buyback is an unusual way out for a sponsor holding a long-life rail asset. The state wants more control over investment and more freight moved by rail, as grain output has grown strongly. No earnings multiple was in the report, so treat the price as a headline marker only.
+
+**Why you care.** Rail concession cases should allow for government as a possible exit buyer, and also for the political pressure on investment levels that can lead there.
+
+<sub>Firms: Brookfield · Sectors: Rail, Transport & Logistics · Geo: Australia · id: `2026-12-23-western-australia-agrees-to-buy-arc-infrastructu-36b39d`</sub>
 
 ---
 

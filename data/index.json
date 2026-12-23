@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T17:38:50+00:00",
+ "generated_at": "2026-12-23T17:29:12+00:00",
  "site_title": "Infra Radar",
  "site_tagline": "Infrastructure PE deal flow, sector themes and tracked situations",
  "sections": [
@@ -20,7 +20,7 @@
    "label": "Tracked situations"
   }
  ],
- "total_items": 525,
+ "total_items": 529,
  "months": [
   "2026-12",
   "2026-11",
@@ -37,7 +37,7 @@
  ],
  "date_range": [
   "2026-01-13",
-  "2026-12-22"
+  "2026-12-23"
  ],
  "firms": [
   {
@@ -52,9 +52,9 @@
    "name": "Stonepeak",
    "watchlist": true,
    "priority": false,
-   "count": 27,
+   "count": 28,
    "first_seen": "2026-05-11",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-22"
   },
   {
    "name": "I Squared Capital",
@@ -84,9 +84,9 @@
    "name": "Brookfield",
    "watchlist": true,
    "priority": false,
-   "count": 17,
+   "count": 18,
    "first_seen": "2026-06-30",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-23"
   },
   {
    "name": "EQT Infrastructure",
@@ -177,6 +177,14 @@
    "last_seen": "2026-11-02"
   },
   {
+   "name": "Ares",
+   "watchlist": true,
+   "priority": false,
+   "count": 4,
+   "first_seen": "2026-10-19",
+   "last_seen": "2026-12-22"
+  },
+  {
    "name": "Blue Wolf Capital Partners",
    "watchlist": false,
    "priority": false,
@@ -215,14 +223,6 @@
    "count": 3,
    "first_seen": "2026-05-27",
    "last_seen": "2026-09-30"
-  },
-  {
-   "name": "Ares",
-   "watchlist": true,
-   "priority": false,
-   "count": 3,
-   "first_seen": "2026-10-19",
-   "last_seen": "2026-12-09"
   },
   {
    "name": "Assured Guaranty",
@@ -1430,21 +1430,21 @@
  "sectors": [
   {
    "name": "Power & Renewables",
-   "count": 205,
+   "count": 206,
    "first_seen": "2026-01-13",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-22"
   },
   {
    "name": "Digital Infrastructure",
-   "count": 171,
+   "count": 173,
    "first_seen": "2026-01-15",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-22"
   },
   {
    "name": "Regulatory & Policy",
-   "count": 97,
+   "count": 98,
    "first_seen": "2026-05-04",
-   "last_seen": "2026-12-20"
+   "last_seen": "2026-12-22"
   },
   {
    "name": "Midstream & Gas",
@@ -1454,15 +1454,15 @@
   },
   {
    "name": "Funds & Fundraising",
-   "count": 78,
+   "count": 79,
    "first_seen": "2026-05-04",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-22"
   },
   {
    "name": "Transport & Logistics",
-   "count": 72,
+   "count": 73,
    "first_seen": "2026-02-17",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-23"
   },
   {
    "name": "Energy Transition & Storage",
@@ -1472,9 +1472,9 @@
   },
   {
    "name": "Rail",
-   "count": 58,
+   "count": 59,
    "first_seen": "2026-05-04",
-   "last_seen": "2026-12-09"
+   "last_seen": "2026-12-23"
   },
   {
    "name": "Ports & Terminals",
@@ -1509,6 +1509,58 @@
  ],
  "items": [
   {
+   "id": "2026-12-23-western-australia-agrees-to-buy-arc-infrastructu-36b39d",
+   "d": "2026-12-23",
+   "h": "Western Australia agrees to buy Arc Infrastructure freight rail network from Brookfield for $3.1bn",
+   "s": "sponsor_moves",
+   "f": [
+    "Brookfield"
+   ],
+   "u": [],
+   "c": [
+    "Rail",
+    "Transport & Logistics"
+   ],
+   "p": "high",
+   "m": "2026-12",
+   "t": "story-western-australia-agrees-to-buy-arc-infr",
+   "x": 0
+  },
+  {
+   "id": "2026-12-22-pjm-2029-30-auction-clears-at-337-83-mw-day-cap-f2f0c6",
+   "d": "2026-12-22",
+   "h": "PJM 2029/30 auction clears at $337.83/MW-day cap and falls 16,313 MW short of reliability requirement",
+   "s": "market_regulatory",
+   "f": [],
+   "u": [],
+   "c": [
+    "Power & Renewables",
+    "Regulatory & Policy",
+    "Digital Infrastructure"
+   ],
+   "p": "high",
+   "m": "2026-12",
+   "t": "story-pjm-2028-2029-capacity-auction-clears-at",
+   "x": 0
+  },
+  {
+   "id": "2026-12-22-ares-core-infrastructure-fund-takes-in-514-9m-in-d5aa7f",
+   "d": "2026-12-22",
+   "h": "Ares Core Infrastructure Fund takes in $514.9m in December monthly close",
+   "s": "market_regulatory",
+   "f": [
+    "Ares"
+   ],
+   "u": [],
+   "c": [
+    "Funds & Fundraising"
+   ],
+   "p": "normal",
+   "m": "2026-12",
+   "t": "story-ares-core-infrastructure-fund-takes-in-5",
+   "x": 0
+  },
+  {
    "id": "2026-12-22-odfjell-terminals-korea-brings-87-940-m3-ulsan-e-442d0b",
    "d": "2026-12-22",
    "h": "Odfjell Terminals Korea brings 87,940 m3 Ulsan expansion into service, taking capacity above 400,000 m3",
@@ -1524,6 +1576,23 @@
    "m": "2026-12",
    "t": "story-odfjell-terminals-korea-brings-87-940-m3",
    "x": 0
+  },
+  {
+   "id": "2026-12-22-stonepeak-credit-leads-200m-initial-term-loan-fo-a91c87",
+   "d": "2026-12-22",
+   "h": "Stonepeak Credit leads $200m initial term loan for WhiteFiber's NC-1 AI data centre",
+   "s": "sponsor_moves",
+   "f": [
+    "Stonepeak"
+   ],
+   "u": [],
+   "c": [
+    "Digital Infrastructure"
+   ],
+   "p": "normal",
+   "m": "2026-12",
+   "t": "story-stonepeak-credit-leads-200m-initial-term",
+   "x": 1
   },
   {
    "id": "2026-12-22-mcdermott-completes-multi-project-subsea-install-c4e3a1",

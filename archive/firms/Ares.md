@@ -1,6 +1,20 @@
 # Ares
 
-3 items, 2026-10-19 to 2026-12-09.
+4 items, 2026-10-19 to 2026-12-22.
+
+---
+
+### Ares Core Infrastructure Fund takes in $514.9m in December monthly close
+
+`2026-12-22` · Market / regulatory · [SEC filing, Ares Core Infrastructure Fund 8-K](https://www.sec.gov/Archives/edgar/data/2031750/000203175026000095/aci-20261216.htm)
+
+**Deal / players.** The fund sold $514.9m of common shares in its December 2026 monthly closing, according to an SEC filing dated December 22. Shares were priced at net asset value as of November 30.
+
+**Why it matters.** More than half a billion dollars in a single month shows that continuously offered infrastructure vehicles can gather sizeable capital between flagship raises. That money needs deploying, which adds another bidder for core assets. One month is not a trend, so compare it with later closings.
+
+**Why you care.** Background on the competition for core assets: evergreen money is a growing rival source of capital to closed-end funds.
+
+<sub>Firms: Ares · Sectors: Funds & Fundraising · Geo: United States · id: `2026-12-22-ares-core-infrastructure-fund-takes-in-514-9m-in-d5aa7f`</sub>
 
 ---
 
