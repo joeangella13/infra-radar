@@ -1,6 +1,20 @@
 # Ares
 
-4 items, 2026-10-19 to 2026-12-22.
+5 items, 2026-10-19 to 2026-12-24.
+
+---
+
+### Ares fund agrees to buy XPLR Infrastructure's public units at $11 each, about double the last close
+
+`2026-12-24` · Tracked situations · [PR Newswire release via Yahoo Finance](https://finance.yahoo.com/energy/articles/xplr-infrastructure-acquired-ares-11-123000914.html), [Business News Today](https://business-news-today.com/xplr-infrastructure-units-nearly-double-as-ares-agrees-1bn-buyout-and-3-3bn-financing-overhaul/), [Kalkine](https://kalkine.com/news/announcements/ares-to-buy-xplr-infrastructure-units-at-1100-each)
+
+**Deal / players.** An Ares Infrastructure Equity fund pays $11 cash per public unit (about $1.04bn) and adds about $1.5bn of equity. With about $1.9bn of new term loan B and about $400m from selling 5.3 GW of spare interconnection rights to NextEra, that repays about $3.3bn of convertible portfolio financings. Ares ends up with about 70% of the operating company and NextEra 30%; 45-day go-shop, close expected Q2 2027.
+
+**Why it matters.** Ares gets majority ownership of operating wind, solar and storage while clearing the financing overhang that weighed on the units. The 100% premium shows how far public pricing sat below what private capital will pay. NextEra keeps running the assets, which limits Ares's operating levers. Watch for a rival bid before the go-shop ends on 7 February.
+
+**Why you care.** This is a fresh mark for North American wind and solar, useful against your ArcLight/Avangrid work; value the whole capital stack, because the $1.04bn covers only the public units.
+
+<sub>Firms: Ares · Situations: avangrid_arclight · Sectors: Power & Renewables, Energy Transition & Storage · Geo: United States · id: `2026-12-24-ares-fund-agrees-to-buy-xplr-infrastructure-s-pu-ef19b2`</sub>
 
 ---
 

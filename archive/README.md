@@ -1,13 +1,13 @@
 # Archive
 
-529 items, 2026-01-13 to 2026-12-23.
+533 items, 2026-01-13 to 2026-12-24.
 
 Plain-text mirror of the JSON the site reads. Every item appears in its
 monthly file; items are additionally cross-filed by situation and by firm.
 
 ## By month
 
-- [2026-12](2026-12.md) — 73 items
+- [2026-12](2026-12.md) — 77 items
 - [2026-11](2026-11.md) — 68 items
 - [2026-10](2026-10.md) — 76 items
 - [2026-09](2026-09.md) — 46 items
@@ -22,7 +22,7 @@ monthly file; items are additionally cross-filed by situation and by firm.
 
 ## Tracked situations
 
-- [Avangrid / ArcLight Renewables](situations/avangrid_arclight.md) — 9 items
+- [Avangrid / ArcLight Renewables](situations/avangrid_arclight.md) — 10 items
 - [Brightline Florida](situations/brightline.md) — 35 items
 - [FTAI Infrastructure](situations/ftai_infrastructure.md) — 17 items
 - [Hydrostor](situations/hydrostor.md) — 10 items
@@ -50,8 +50,8 @@ monthly file; items are additionally cross-filed by situation and by firm.
 - [Energy Capital Partners](firms/Energy-Capital-Partners.md) — 5 items
 - [Partners Group](firms/Partners-Group.md) — 5 items
 - [Apollo](firms/Apollo.md) — 5 items
+- [Ares](firms/Ares.md) — 5 items
 - [Copenhagen Infrastructure Partners](firms/Copenhagen-Infrastructure-Partners.md) — 4 items
-- [Ares](firms/Ares.md) — 4 items
 - [Carlyle](firms/Carlyle.md) — 4 items
 - [Grain Management](firms/Grain-Management.md) — 4 items
 - [ADIA](firms/ADIA.md) — 4 items
