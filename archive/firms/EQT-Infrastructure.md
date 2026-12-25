@@ -1,6 +1,20 @@
 # EQT Infrastructure
 
-17 items, 2026-05-07 to 2026-12-17.
+18 items, 2026-05-07 to 2026-12-23.
+
+---
+
+### **[watchlist]** EQT's evergreen infrastructure vehicle reports $52.7m of December sales, about $1.21bn since February
+
+`2026-12-23` · Sponsor moves · [SEC Form 8-K, EQT Infrastructure Company LLC](https://www.sec.gov/Archives/edgar/data/2032019/000119312526507523/ck0002032019-20261218.htm)
+
+**Deal / players.** EQT Infrastructure Company LLC said in an 8-K that it sold about $52.7m of shares to third-party investors as of December 1, at net asset value. Cash sales since its February 1, 2026 start total about $1.206bn in a continuous private offering.
+
+**Why it matters.** This is steady private-wealth money that can invest alongside EQT's institutional funds through joint ventures. It adds to the capital a direct competitor can bring to a deal, though the monthly amount is small next to large-cap transactions. Watch the monthly run rate and which assets the vehicle takes stakes in.
+
+**Why you care.** A rival is building a second pool of capital beyond its flagship fund, worth tracking when you size up who can bid against MSIP.
+
+<sub>Firms: EQT Infrastructure · Sectors: Funds & Fundraising · Geo: Global · id: `2026-12-23-eqt-s-evergreen-infrastructure-vehicle-reports-5-946ef5`</sub>
 
 ---
 

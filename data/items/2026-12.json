@@ -150,6 +150,74 @@
  },
  {
   "date": "2026-12-23",
+  "headline": "EQT's evergreen infrastructure vehicle reports $52.7m of December sales, about $1.21bn since February",
+  "section": "sponsor_moves",
+  "sources": [
+   {
+    "name": "SEC Form 8-K, EQT Infrastructure Company LLC",
+    "url": "https://www.sec.gov/Archives/edgar/data/2032019/000119312526507523/ck0002032019-20261218.htm"
+   }
+  ],
+  "players": "EQT Infrastructure Company LLC said in an 8-K that it sold about $52.7m of shares to third-party investors as of December 1, at net asset value. Cash sales since its February 1, 2026 start total about $1.206bn in a continuous private offering.",
+  "why_it_matters": "This is steady private-wealth money that can invest alongside EQT's institutional funds through joint ventures. It adds to the capital a direct competitor can bring to a deal, though the monthly amount is small next to large-cap transactions. Watch the monthly run rate and which assets the vehicle takes stakes in.",
+  "why_you_care": "A rival is building a second pool of capital beyond its flagship fund, worth tracking when you size up who can bid against MSIP.",
+  "firms": [
+   "EQT Infrastructure"
+  ],
+  "companies": [
+   "EQT Infrastructure Company LLC"
+  ],
+  "sectors": [
+   "Funds & Fundraising"
+  ],
+  "geo": [
+   "Global"
+  ],
+  "priority": "normal",
+  "situations": [],
+  "flags": [
+   "secondary_firm"
+  ],
+  "id": "2026-12-23-eqt-s-evergreen-infrastructure-vehicle-reports-5-946ef5",
+  "story_id": "story-eqt-s-evergreen-infrastructure-vehicle-r",
+  "story_size": 1
+ },
+ {
+  "date": "2026-12-23",
+  "headline": "McDermott's Amazon pipelay vessel reaches Asia ahead of PTTEP deepwater campaign off Sabah",
+  "section": "tracked_situations",
+  "sources": [
+   {
+    "name": "Upstream",
+    "url": "https://upstreamonline.com/rigs-and-vessels/mcdermott-s-giant-offshore-vessel-reaches-asia-to-kick-off-major-installation-campaign/2-1-2092924"
+   }
+  ],
+  "players": "Upstream reports that the McDermott vessel has arrived and is poised to begin a subsea installation campaign for PTTEP off East Malaysia. It can lay rigid pipe in water up to 3,500 metres deep. Contract value was not given in the portion I read.",
+  "why_it_matters": "The ship moves to new work soon after its Brazil campaign, its first in that country. Keeping a high-cost vessel busy is central to offshore construction margins, since idle time drains cash. One campaign says little about McDermott's overall backlog or pricing, so treat this as a utilisation data point.",
+  "why_you_care": "For your McDermott/NMDC view, this is supporting evidence that the deepwater fleet is being put to work, though it is background rather than a thesis change.",
+  "firms": [],
+  "companies": [
+   "McDermott",
+   "PTTEP"
+  ],
+  "sectors": [
+   "Midstream & Gas"
+  ],
+  "geo": [
+   "Malaysia",
+   "Asia"
+  ],
+  "priority": "normal",
+  "situations": [
+   "mcdermott_nmdc"
+  ],
+  "flags": [],
+  "id": "2026-12-23-mcdermott-s-amazon-pipelay-vessel-reaches-asia-a-bef8ba",
+  "story_id": "story-mcdermott-s-amazon-pipelay-vessel-reache",
+  "story_size": 1
+ },
+ {
+  "date": "2026-12-23",
   "headline": "Western Australia agrees to buy Arc Infrastructure freight rail network from Brookfield for $3.1bn",
   "section": "sponsor_moves",
   "sources": [
@@ -313,6 +381,52 @@
   "flags": [],
   "id": "2026-12-22-mcdermott-completes-multi-project-subsea-install-c4e3a1",
   "story_id": "story-mcdermott-completes-multi-project-subsea",
+  "story_size": 1
+ },
+ {
+  "date": "2026-12-22",
+  "headline": "PJM market monitor reported calling for a halt to new data centre hookups where supply is unavailable",
+  "section": "market_regulatory",
+  "sources": [
+   {
+    "name": "Shattered.io",
+    "url": "https://shattered.io/pjm-watchdog-halt-data-center-hookups-16-3-gw-shortfall-dec-23/"
+   },
+   {
+    "name": "The Cryptonomist",
+    "url": "https://en.cryptonomist.ch/2026/12/23/pjm-grid-capacity-shortfall/"
+   },
+   {
+    "name": "AI Data Center Insights: The Changelog",
+    "url": "https://aidatacenterinsights.substack.com/p/the-changelog-edition-23"
+   },
+   {
+    "name": "AI Data Center Insights: The Ledger",
+    "url": "https://aidatacenterinsights.substack.com/p/the-ledger-sortable-december-23"
+   }
+  ],
+  "players": "Monitoring Analytics, PJM's independent market monitor, made the call on December 22, according to trade reports citing Bloomberg. It followed an auction that left PJM 16,313 MW short of its reliability requirement for 2029/30. This is the monitor's position, not a FERC or PJM rule.",
+  "why_it_matters": "Data centre load that depends on the PJM grid carries more timing risk if this view gains support. FERC rejected an earlier monitor complaint seeking authority to delay connections in March 2026, so adoption is far from certain. Sites that bring their own supply look better placed. Watch PJM's proposed backstop auction, due to start in March if FERC approves.",
+  "why_you_care": "Any PJM data centre underwriting, including gas-to-power angles around Sisu/Miratech, should test a delayed grid connection as a real case.",
+  "firms": [],
+  "companies": [
+   "Monitoring Analytics",
+   "PJM"
+  ],
+  "sectors": [
+   "Regulatory & Policy",
+   "Power & Renewables",
+   "Digital Infrastructure"
+  ],
+  "geo": [
+   "United States",
+   "PJM"
+  ],
+  "priority": "high",
+  "situations": [],
+  "flags": [],
+  "id": "2026-12-22-pjm-market-monitor-reported-calling-for-a-halt-t-6d7709",
+  "story_id": "story-pjm-market-monitor-reported-calling-for",
   "story_size": 1
  },
  {

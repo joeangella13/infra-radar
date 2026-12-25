@@ -1,13 +1,13 @@
 # Archive
 
-533 items, 2026-01-13 to 2026-12-24.
+536 items, 2026-01-13 to 2026-12-24.
 
 Plain-text mirror of the JSON the site reads. Every item appears in its
 monthly file; items are additionally cross-filed by situation and by firm.
 
 ## By month
 
-- [2026-12](2026-12.md) — 77 items
+- [2026-12](2026-12.md) — 80 items
 - [2026-11](2026-11.md) — 68 items
 - [2026-10](2026-10.md) — 76 items
 - [2026-09](2026-09.md) — 46 items
@@ -28,7 +28,7 @@ monthly file; items are additionally cross-filed by situation and by firm.
 - [Hydrostor](situations/hydrostor.md) — 10 items
 - [Jennmar / Weber Mining](situations/jennmar_weber.md) — 2 items
 - [LOGISTEC / Termont](situations/logistec_termont.md) — 10 items
-- [McDermott / NMDC](situations/mcdermott_nmdc.md) — 10 items
+- [McDermott / NMDC](situations/mcdermott_nmdc.md) — 11 items
 - [Odfjell Terminals](situations/odfjell_terminals.md) — 6 items
 - [Sisu / Miratech](situations/sisu_miratech.md) — 6 items
 
@@ -40,7 +40,7 @@ monthly file; items are additionally cross-filed by situation and by firm.
 - [Fortress Investment Group](firms/Fortress-Investment-Group.md) — 22 items
 - [Blackstone](firms/Blackstone.md) — 19 items
 - [Brookfield](firms/Brookfield.md) — 18 items
-- [EQT Infrastructure](firms/EQT-Infrastructure.md) — 17 items
+- [EQT Infrastructure](firms/EQT-Infrastructure.md) — 18 items
 - [KKR](firms/KKR.md) — 14 items
 - [Global Infrastructure Partners](firms/Global-Infrastructure-Partners.md) — 14 items
 - [Macquarie Asset Management](firms/Macquarie-Asset-Management.md) — 8 items

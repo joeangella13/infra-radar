@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T17:23:39+00:00",
+ "generated_at": "2026-12-25T17:18:00+00:00",
  "site_title": "Infra Radar",
  "site_tagline": "Infrastructure PE deal flow, sector themes and tracked situations",
  "sections": [
@@ -20,7 +20,7 @@
    "label": "Tracked situations"
   }
  ],
- "total_items": 533,
+ "total_items": 536,
  "months": [
   "2026-12",
   "2026-11",
@@ -92,9 +92,9 @@
    "name": "EQT Infrastructure",
    "watchlist": true,
    "priority": false,
-   "count": 17,
+   "count": 18,
    "first_seen": "2026-05-07",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-23"
   },
   {
    "name": "Global Infrastructure Partners",
@@ -1371,6 +1371,14 @@
    "last_seen": "2026-12-11"
   },
   {
+   "key": "mcdermott_nmdc",
+   "label": "McDermott / NMDC",
+   "note": "Energy engineering and marine construction",
+   "count": 11,
+   "first_seen": "2026-05-18",
+   "last_seen": "2026-12-23"
+  },
+  {
    "key": "avangrid_arclight",
    "label": "Avangrid / ArcLight Renewables",
    "note": "North American wind and solar portfolio transactions",
@@ -1393,14 +1401,6 @@
    "count": 10,
    "first_seen": "2026-02-17",
    "last_seen": "2026-12-17"
-  },
-  {
-   "key": "mcdermott_nmdc",
-   "label": "McDermott / NMDC",
-   "note": "Energy engineering and marine construction",
-   "count": 10,
-   "first_seen": "2026-05-18",
-   "last_seen": "2026-12-22"
   },
   {
    "key": "odfjell_terminals",
@@ -1430,31 +1430,31 @@
  "sectors": [
   {
    "name": "Power & Renewables",
-   "count": 209,
+   "count": 210,
    "first_seen": "2026-01-13",
    "last_seen": "2026-12-24"
   },
   {
    "name": "Digital Infrastructure",
-   "count": 176,
+   "count": 177,
    "first_seen": "2026-01-15",
    "last_seen": "2026-12-24"
   },
   {
    "name": "Regulatory & Policy",
-   "count": 99,
+   "count": 100,
    "first_seen": "2026-05-04",
    "last_seen": "2026-12-24"
   },
   {
    "name": "Midstream & Gas",
-   "count": 87,
+   "count": 88,
    "first_seen": "2026-04-30",
    "last_seen": "2026-12-23"
   },
   {
    "name": "Funds & Fundraising",
-   "count": 80,
+   "count": 81,
    "first_seen": "2026-05-04",
    "last_seen": "2026-12-23"
   },
@@ -1579,6 +1579,40 @@
    "x": 0
   },
   {
+   "id": "2026-12-23-eqt-s-evergreen-infrastructure-vehicle-reports-5-946ef5",
+   "d": "2026-12-23",
+   "h": "EQT's evergreen infrastructure vehicle reports $52.7m of December sales, about $1.21bn since February",
+   "s": "sponsor_moves",
+   "f": [
+    "EQT Infrastructure"
+   ],
+   "u": [],
+   "c": [
+    "Funds & Fundraising"
+   ],
+   "p": "normal",
+   "m": "2026-12",
+   "t": "story-eqt-s-evergreen-infrastructure-vehicle-r",
+   "x": 1
+  },
+  {
+   "id": "2026-12-23-mcdermott-s-amazon-pipelay-vessel-reaches-asia-a-bef8ba",
+   "d": "2026-12-23",
+   "h": "McDermott's Amazon pipelay vessel reaches Asia ahead of PTTEP deepwater campaign off Sabah",
+   "s": "tracked_situations",
+   "f": [],
+   "u": [
+    "mcdermott_nmdc"
+   ],
+   "c": [
+    "Midstream & Gas"
+   ],
+   "p": "normal",
+   "m": "2026-12",
+   "t": "story-mcdermott-s-amazon-pipelay-vessel-reache",
+   "x": 0
+  },
+  {
    "id": "2026-12-23-western-australia-agrees-to-buy-arc-infrastructu-36b39d",
    "d": "2026-12-23",
    "h": "Western Australia agrees to buy Arc Infrastructure freight rail network from Brookfield for $3.1bn",
@@ -1594,6 +1628,23 @@
    "p": "high",
    "m": "2026-12",
    "t": "story-western-australia-agrees-to-buy-arc-infr",
+   "x": 0
+  },
+  {
+   "id": "2026-12-22-pjm-market-monitor-reported-calling-for-a-halt-t-6d7709",
+   "d": "2026-12-22",
+   "h": "PJM market monitor reported calling for a halt to new data centre hookups where supply is unavailable",
+   "s": "market_regulatory",
+   "f": [],
+   "u": [],
+   "c": [
+    "Regulatory & Policy",
+    "Power & Renewables",
+    "Digital Infrastructure"
+   ],
+   "p": "high",
+   "m": "2026-12",
+   "t": "story-pjm-market-monitor-reported-calling-for",
    "x": 0
   },
   {

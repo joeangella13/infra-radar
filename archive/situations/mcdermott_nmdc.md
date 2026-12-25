@@ -2,7 +2,21 @@
 
 Energy engineering and marine construction
 
-10 items, 2026-05-18 to 2026-12-22.
+11 items, 2026-05-18 to 2026-12-23.
+
+---
+
+### McDermott's Amazon pipelay vessel reaches Asia ahead of PTTEP deepwater campaign off Sabah
+
+`2026-12-23` · Tracked situations · [Upstream](https://upstreamonline.com/rigs-and-vessels/mcdermott-s-giant-offshore-vessel-reaches-asia-to-kick-off-major-installation-campaign/2-1-2092924)
+
+**Deal / players.** Upstream reports that the McDermott vessel has arrived and is poised to begin a subsea installation campaign for PTTEP off East Malaysia. It can lay rigid pipe in water up to 3,500 metres deep. Contract value was not given in the portion I read.
+
+**Why it matters.** The ship moves to new work soon after its Brazil campaign, its first in that country. Keeping a high-cost vessel busy is central to offshore construction margins, since idle time drains cash. One campaign says little about McDermott's overall backlog or pricing, so treat this as a utilisation data point.
+
+**Why you care.** For your McDermott/NMDC view, this is supporting evidence that the deepwater fleet is being put to work, though it is background rather than a thesis change.
+
+<sub>Situations: mcdermott_nmdc · Sectors: Midstream & Gas · Geo: Malaysia, Asia · id: `2026-12-23-mcdermott-s-amazon-pipelay-vessel-reaches-asia-a-bef8ba`</sub>
 
 ---
 
