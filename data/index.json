@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T17:18:00+00:00",
+ "generated_at": "2026-12-28T20:58:13+00:00",
  "site_title": "Infra Radar",
  "site_tagline": "Infrastructure PE deal flow, sector themes and tracked situations",
  "sections": [
@@ -20,7 +20,7 @@
    "label": "Tracked situations"
   }
  ],
- "total_items": 536,
+ "total_items": 538,
  "months": [
   "2026-12",
   "2026-11",
@@ -1430,19 +1430,19 @@
  "sectors": [
   {
    "name": "Power & Renewables",
-   "count": 210,
+   "count": 212,
    "first_seen": "2026-01-13",
    "last_seen": "2026-12-24"
   },
   {
    "name": "Digital Infrastructure",
-   "count": 177,
+   "count": 179,
    "first_seen": "2026-01-15",
    "last_seen": "2026-12-24"
   },
   {
    "name": "Regulatory & Policy",
-   "count": 100,
+   "count": 102,
    "first_seen": "2026-05-04",
    "last_seen": "2026-12-24"
   },
@@ -1665,6 +1665,23 @@
    "x": 0
   },
   {
+   "id": "2026-12-22-pjm-tells-ferc-only-new-power-plants-should-cut-c18c60",
+   "d": "2026-12-22",
+   "h": "PJM tells FERC only new power plants should cut data centres' share of its 6,831 MW backstop purchase",
+   "s": "market_regulatory",
+   "f": [],
+   "u": [],
+   "c": [
+    "Power & Renewables",
+    "Regulatory & Policy",
+    "Digital Infrastructure"
+   ],
+   "p": "high",
+   "m": "2026-12",
+   "t": "story-pjm-tells-ferc-only-new-power-plants-sho",
+   "x": 0
+  },
+  {
    "id": "2026-12-22-ares-core-infrastructure-fund-takes-in-514-9m-in-d5aa7f",
    "d": "2026-12-22",
    "h": "Ares Core Infrastructure Fund takes in $514.9m in December monthly close",
@@ -1835,6 +1852,23 @@
    "m": "2026-12",
    "t": "story-stonepeak-and-bernhard-complete-cleco-ac",
    "x": 1
+  },
+  {
+   "id": "2026-12-18-ercot-plans-to-push-batch-zero-large-load-study-4a57c3",
+   "d": "2026-12-18",
+   "h": "ERCOT plans to push Batch Zero large-load study results back six months, to October 2027",
+   "s": "market_regulatory",
+   "f": [],
+   "u": [],
+   "c": [
+    "Digital Infrastructure",
+    "Power & Renewables",
+    "Regulatory & Policy"
+   ],
+   "p": "normal",
+   "m": "2026-12",
+   "t": "story-ercot-plans-to-push-batch-zero-large-loa",
+   "x": 0
   },
   {
    "id": "2026-12-17-blackstone-s-data-centre-reit-shares-close-at-15-00c352",

@@ -471,6 +471,41 @@
   "story_size": 3
  },
  {
+  "date": "2026-12-22",
+  "headline": "PJM tells FERC only new power plants should cut data centres' share of its 6,831 MW backstop purchase",
+  "section": "market_regulatory",
+  "sources": [
+   {
+    "name": "mgrid.org",
+    "url": "https://mgrid.org/2026/12/27/pjm-tells-ferc-that-data-centers-cannot-use-existing-power-plants-to-avoid-its-6831-mw-backstop-bill/"
+   }
+  ],
+  "players": "In a 22 December answer to protests, reported 27 December, PJM rejected the case made by Talen, Amazon and Constellation for counting existing plants. The one-time purchase is up to 6,831 MW, with contracts of up to 15 years and a weighted average price cap of $555/MW-day. PJM wants a ruling by 29 January 2027.",
+  "why_it_matters": "If FERC agrees, contracting with an existing plant would not spare a data centre its share of the backstop cost. That could make deals with operating plants less attractive than ones that add supply. New build could earn up to 15 years of contracted capacity revenue. Watch for the FERC ruling.",
+  "why_you_care": "Any PJM gas or nuclear underwriting with a data-centre customer now needs a case where existing capacity earns no offset against backstop charges.",
+  "firms": [],
+  "companies": [
+   "PJM",
+   "Talen",
+   "Amazon",
+   "Constellation"
+  ],
+  "sectors": [
+   "Power & Renewables",
+   "Regulatory & Policy",
+   "Digital Infrastructure"
+  ],
+  "geo": [
+   "United States"
+  ],
+  "priority": "high",
+  "situations": [],
+  "flags": [],
+  "id": "2026-12-22-pjm-tells-ferc-only-new-power-plants-should-cut-c18c60",
+  "story_id": "story-pjm-tells-ferc-only-new-power-plants-sho",
+  "story_size": 1
+ },
+ {
   "date": "2026-12-21",
   "headline": "Stonepeak-backed Fenix Marine and CMA CGM propose $1bn expansion of Los Angeles Pier 300 terminal",
   "section": "sponsor_moves",
@@ -658,6 +693,39 @@
   "flags": [],
   "id": "2026-12-20-consumer-advocates-take-pjm-capacity-fight-to-a-23f531",
   "story_id": "story-consumer-advocates-take-pjm-capacity-fig",
+  "story_size": 1
+ },
+ {
+  "date": "2026-12-18",
+  "headline": "ERCOT plans to push Batch Zero large-load study results back six months, to October 2027",
+  "section": "market_regulatory",
+  "sources": [
+   {
+    "name": "Data Center Dynamics",
+    "url": "https://www.datacenterdynamics.com/en/news/ercot-pushes-texas-data-center-grid-connection-study-results-back-to-october-2027/"
+   }
+  ],
+  "players": "Reported 18 December, just before this window and not previously in the brief. The delay follows the governor-ordered review of data-centre projects, after which ERCOT counts 344 large loads totalling 180.1 GW as eligible for the study. The new timing is a plan, not a final date.",
+  "why_it_matters": "Texas projects waiting on the study face a later answer on grid connection, which can push back the start of rent and power revenue. Sites already energised, or with their own generation, look relatively more valuable. Watch whether regulators approve the new schedule and when energisation approvals resume.",
+  "why_you_care": "Texas data-centre and power cases that assume a 2027 grid connection deserve a slip scenario.",
+  "firms": [],
+  "companies": [
+   "ERCOT"
+  ],
+  "sectors": [
+   "Digital Infrastructure",
+   "Power & Renewables",
+   "Regulatory & Policy"
+  ],
+  "geo": [
+   "United States",
+   "Texas"
+  ],
+  "priority": "normal",
+  "situations": [],
+  "flags": [],
+  "id": "2026-12-18-ercot-plans-to-push-batch-zero-large-load-study-4a57c3",
+  "story_id": "story-ercot-plans-to-push-batch-zero-large-loa",
   "story_size": 1
  },
  {
