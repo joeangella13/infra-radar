@@ -1,5 +1,85 @@
 [
  {
+  "date": "2026-12-28",
+  "headline": "Utah officials approve up to $6.1bn of tax incentives over 73 years for Google data centre campus",
+  "section": "sector_themes",
+  "sources": [
+   {
+    "name": "Utah News Dispatch",
+    "url": "https://utahnewsdispatch.com/2026/12/28/utah-leaders-approve-6-1b-73-year-tax-incentive-deal-with-google-to-build-up-to-14-data-centers"
+   },
+   {
+    "name": "Salt Lake Tribune",
+    "url": "https://www.sltrib.com/news/environment/2026/12/29/utah-inland-port-authority/"
+   }
+  ],
+  "players": "Beaver County and the Utah Inland Port Authority agreed the package for a campus next to Fervo's Cape Station geothermal complex, where Google has a 396 MW agreement. Plans start with two buildings, with up to 12 more over time. Google expects about 80% of power from geothermal, supplied directly, and pays an annual fee equal to 4% of electricity costs.",
+  "why_it_matters": "The deal pairs a very long tax break with power that bypasses the shared grid, which answers the main complaint about data centres raising other customers' bills. It also gives geothermal a large anchor buyer beside the resource. The $6.1bn is a ceiling on incentives, not Google's investment, and later buildings are not committed.",
+  "why_you_care": "For underwriting powered land, this is a marker that direct supply from a neighbouring clean firm resource can win local approval despite data centre backlash.",
+  "firms": [],
+  "companies": [
+   "Google",
+   "Fervo Energy"
+  ],
+  "sectors": [
+   "Digital Infrastructure",
+   "Power & Renewables",
+   "Regulatory & Policy"
+  ],
+  "geo": [
+   "Utah",
+   "United States"
+  ],
+  "priority": "normal",
+  "situations": [],
+  "flags": [],
+  "id": "2026-12-28-utah-officials-approve-up-to-6-1bn-of-tax-incent-deb9aa",
+  "story_id": "story-utah-officials-approve-up-to-6-1bn-of-ta",
+  "story_size": 1
+ },
+ {
+  "date": "2026-12-28",
+  "headline": "I Squared sells another $28.9m of Kinetik stock between Dec 22 and 28",
+  "section": "sponsor_moves",
+  "sources": [
+   {
+    "name": "Benzinga",
+    "url": "https://www.benzinga.com/trading-ideas/insider-trades/26/12/64477238/kinetik-holdings-isq-global-fund-ii-gp-llc-sells-29-million-in-stock"
+   },
+   {
+    "name": "Investing.com",
+    "url": "https://ca.investing.com/news/stock-market-news/isq-global-fund-sells-263-million-in-kinetik-holdings-stock-93CH-5024845"
+   },
+   {
+    "name": "Rallies (SEC filing summary, Dec 3)",
+    "url": "https://rallies.ai/news/isq-global-fund-ii-gp-reports-sale-of-13025-million-in-kinetik-holdings-common-shares-563d62c9f6a09b16"
+   }
+  ],
+  "players": "An I Squared fund vehicle sold 489,547 Kinetik Class A shares at a weighted average $59.00, about $28.9m, leaving 2,696,562 Class A shares. This follows about $26.3m of sales from Dec 17 to 21. The Class A count may not be the whole position: a Dec 2 filing also showed about 10.3m units.",
+  "why_it_matters": "I Squared is taking money out of a gas midstream holding in steady blocks while the shares trade near their 52-week high. The filings show a sponsor using the public market as its exit route rather than waiting for a single buyer. Watch for further Form 4s and any conversion of units into Class A shares.",
+  "why_you_care": "A direct competitor is realising midstream value into a strong share price, a useful marker for exit timing on listed gas infrastructure.",
+  "firms": [
+   "I Squared Capital"
+  ],
+  "companies": [
+   "Kinetik Holdings"
+  ],
+  "sectors": [
+   "Midstream & Gas"
+  ],
+  "geo": [
+   "United States"
+  ],
+  "priority": "normal",
+  "situations": [],
+  "flags": [
+   "secondary_firm"
+  ],
+  "id": "2026-12-28-i-squared-sells-another-28-9m-of-kinetik-stock-b-c6d91f",
+  "story_id": "story-i-squared-sells-another-28-9m-of-kinetik",
+  "story_size": 1
+ },
+ {
   "date": "2026-12-24",
   "headline": "New York governor signs data centre law, with agreed changes still needing legislative votes",
   "section": "market_regulatory",

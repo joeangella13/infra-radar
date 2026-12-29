@@ -1,6 +1,20 @@
 # I Squared Capital
 
-26 items, 2026-05-25 to 2026-12-21.
+27 items, 2026-05-25 to 2026-12-28.
+
+---
+
+### **[watchlist]** I Squared sells another $28.9m of Kinetik stock between Dec 22 and 28
+
+`2026-12-28` · Sponsor moves · [Benzinga](https://www.benzinga.com/trading-ideas/insider-trades/26/12/64477238/kinetik-holdings-isq-global-fund-ii-gp-llc-sells-29-million-in-stock), [Investing.com](https://ca.investing.com/news/stock-market-news/isq-global-fund-sells-263-million-in-kinetik-holdings-stock-93CH-5024845), [Rallies (SEC filing summary, Dec 3)](https://rallies.ai/news/isq-global-fund-ii-gp-reports-sale-of-13025-million-in-kinetik-holdings-common-shares-563d62c9f6a09b16)
+
+**Deal / players.** An I Squared fund vehicle sold 489,547 Kinetik Class A shares at a weighted average $59.00, about $28.9m, leaving 2,696,562 Class A shares. This follows about $26.3m of sales from Dec 17 to 21. The Class A count may not be the whole position: a Dec 2 filing also showed about 10.3m units.
+
+**Why it matters.** I Squared is taking money out of a gas midstream holding in steady blocks while the shares trade near their 52-week high. The filings show a sponsor using the public market as its exit route rather than waiting for a single buyer. Watch for further Form 4s and any conversion of units into Class A shares.
+
+**Why you care.** A direct competitor is realising midstream value into a strong share price, a useful marker for exit timing on listed gas infrastructure.
+
+<sub>Firms: I Squared Capital · Sectors: Midstream & Gas · Geo: United States · id: `2026-12-28-i-squared-sells-another-28-9m-of-kinetik-stock-b-c6d91f`</sub>
 
 ---
 

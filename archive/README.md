@@ -1,13 +1,13 @@
 # Archive
 
-538 items, 2026-01-13 to 2026-12-24.
+540 items, 2026-01-13 to 2026-12-28.
 
 Plain-text mirror of the JSON the site reads. Every item appears in its
 monthly file; items are additionally cross-filed by situation and by firm.
 
 ## By month
 
-- [2026-12](2026-12.md) — 82 items
+- [2026-12](2026-12.md) — 84 items
 - [2026-11](2026-11.md) — 68 items
 - [2026-10](2026-10.md) — 76 items
 - [2026-09](2026-09.md) — 46 items
@@ -36,7 +36,7 @@ monthly file; items are additionally cross-filed by situation and by firm.
 
 - [MSIP](firms/MSIP.md) ◆ — 28 items
 - [Stonepeak](firms/Stonepeak.md) — 28 items
-- [I Squared Capital](firms/I-Squared-Capital.md) — 26 items
+- [I Squared Capital](firms/I-Squared-Capital.md) — 27 items
 - [Fortress Investment Group](firms/Fortress-Investment-Group.md) — 22 items
 - [Blackstone](firms/Blackstone.md) — 19 items
 - [Brookfield](firms/Brookfield.md) — 18 items

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T20:58:13+00:00",
+ "generated_at": "2026-12-29T18:10:50+00:00",
  "site_title": "Infra Radar",
  "site_tagline": "Infrastructure PE deal flow, sector themes and tracked situations",
  "sections": [
@@ -20,7 +20,7 @@
    "label": "Tracked situations"
   }
  ],
- "total_items": 538,
+ "total_items": 540,
  "months": [
   "2026-12",
   "2026-11",
@@ -37,7 +37,7 @@
  ],
  "date_range": [
   "2026-01-13",
-  "2026-12-24"
+  "2026-12-28"
  ],
  "firms": [
   {
@@ -60,9 +60,9 @@
    "name": "I Squared Capital",
    "watchlist": true,
    "priority": false,
-   "count": 26,
+   "count": 27,
    "first_seen": "2026-05-25",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-28"
   },
   {
    "name": "Fortress Investment Group",
@@ -1430,27 +1430,27 @@
  "sectors": [
   {
    "name": "Power & Renewables",
-   "count": 212,
+   "count": 213,
    "first_seen": "2026-01-13",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-28"
   },
   {
    "name": "Digital Infrastructure",
-   "count": 179,
+   "count": 180,
    "first_seen": "2026-01-15",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-28"
   },
   {
    "name": "Regulatory & Policy",
-   "count": 102,
+   "count": 103,
    "first_seen": "2026-05-04",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-28"
   },
   {
    "name": "Midstream & Gas",
-   "count": 88,
+   "count": 89,
    "first_seen": "2026-04-30",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "name": "Funds & Fundraising",
@@ -1508,6 +1508,40 @@
   }
  ],
  "items": [
+  {
+   "id": "2026-12-28-utah-officials-approve-up-to-6-1bn-of-tax-incent-deb9aa",
+   "d": "2026-12-28",
+   "h": "Utah officials approve up to $6.1bn of tax incentives over 73 years for Google data centre campus",
+   "s": "sector_themes",
+   "f": [],
+   "u": [],
+   "c": [
+    "Digital Infrastructure",
+    "Power & Renewables",
+    "Regulatory & Policy"
+   ],
+   "p": "normal",
+   "m": "2026-12",
+   "t": "story-utah-officials-approve-up-to-6-1bn-of-ta",
+   "x": 0
+  },
+  {
+   "id": "2026-12-28-i-squared-sells-another-28-9m-of-kinetik-stock-b-c6d91f",
+   "d": "2026-12-28",
+   "h": "I Squared sells another $28.9m of Kinetik stock between Dec 22 and 28",
+   "s": "sponsor_moves",
+   "f": [
+    "I Squared Capital"
+   ],
+   "u": [],
+   "c": [
+    "Midstream & Gas"
+   ],
+   "p": "normal",
+   "m": "2026-12",
+   "t": "story-i-squared-sells-another-28-9m-of-kinetik",
+   "x": 1
+  },
   {
    "id": "2026-12-24-ares-fund-agrees-to-buy-xplr-infrastructure-s-pu-ef19b2",
    "d": "2026-12-24",
