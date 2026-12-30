@@ -1,6 +1,20 @@
 # Brookfield
 
-18 items, 2026-06-30 to 2026-12-23.
+19 items, 2026-06-30 to 2026-12-23.
+
+---
+
+### Earlier item not yet in the archive: ArcLight and North Carolina to buy 65% of $3.4bn of Brookfield hydro assets
+
+`2026-12-23` · Tracked situations · [IPE Real Assets](https://realassets.ipe.com/infrastructure-news/7150.more?navcode=50535)
+
+**Deal / players.** IPE reported on Dec 23 that ArcLight and North Carolina are to buy 65% of Brookfield hydro assets put at $3.4bn. The North Carolina Investment Authority is committing nearly $1bn. I saw only IPE's headline listing, so the value basis, capacity and closing timing are unconfirmed.
+
+**Why it matters.** A majority sale of hydro at this size could be a useful price marker for long-life, dispatchable power. It cannot be used as a comp yet: whether $3.4bn is enterprise or equity value, and what EBITDA sits behind it, still needs checking in the full release.
+
+**Why you care.** ArcLight, a sponsor you know from the Avangrid renewables work, is putting money into hydro, so pull the full terms before adding it to any power comp set.
+
+<sub>Firms: ArcLight, Brookfield · Situations: avangrid_arclight · Sectors: Power & Renewables · id: `2026-12-23-earlier-item-not-yet-in-the-archive-arclight-and-1f6f25`</sub>
 
 ---
 

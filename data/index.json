@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T18:10:50+00:00",
+ "generated_at": "2026-12-30T23:01:12+00:00",
  "site_title": "Infra Radar",
  "site_tagline": "Infrastructure PE deal flow, sector themes and tracked situations",
  "sections": [
@@ -20,7 +20,7 @@
    "label": "Tracked situations"
   }
  ],
- "total_items": 540,
+ "total_items": 544,
  "months": [
   "2026-12",
   "2026-11",
@@ -37,9 +37,17 @@
  ],
  "date_range": [
   "2026-01-13",
-  "2026-12-28"
+  "2026-12-30"
  ],
  "firms": [
+  {
+   "name": "I Squared Capital",
+   "watchlist": true,
+   "priority": false,
+   "count": 28,
+   "first_seen": "2026-05-25",
+   "last_seen": "2026-12-29"
+  },
   {
    "name": "MSIP",
    "watchlist": true,
@@ -55,14 +63,6 @@
    "count": 28,
    "first_seen": "2026-05-11",
    "last_seen": "2026-12-22"
-  },
-  {
-   "name": "I Squared Capital",
-   "watchlist": true,
-   "priority": false,
-   "count": 27,
-   "first_seen": "2026-05-25",
-   "last_seen": "2026-12-28"
   },
   {
    "name": "Fortress Investment Group",
@@ -84,7 +84,7 @@
    "name": "Brookfield",
    "watchlist": true,
    "priority": false,
-   "count": 18,
+   "count": 19,
    "first_seen": "2026-06-30",
    "last_seen": "2026-12-23"
   },
@@ -185,6 +185,14 @@
    "last_seen": "2026-11-02"
   },
   {
+   "name": "ArcLight",
+   "watchlist": true,
+   "priority": false,
+   "count": 4,
+   "first_seen": "2026-05-27",
+   "last_seen": "2026-12-23"
+  },
+  {
    "name": "Blue Wolf Capital Partners",
    "watchlist": false,
    "priority": false,
@@ -215,14 +223,6 @@
    "count": 4,
    "first_seen": "2026-05-12",
    "last_seen": "2026-06-16"
-  },
-  {
-   "name": "ArcLight",
-   "watchlist": true,
-   "priority": false,
-   "count": 3,
-   "first_seen": "2026-05-27",
-   "last_seen": "2026-09-30"
   },
   {
    "name": "Assured Guaranty",
@@ -1371,20 +1371,20 @@
    "last_seen": "2026-12-11"
   },
   {
+   "key": "avangrid_arclight",
+   "label": "Avangrid / ArcLight Renewables",
+   "note": "North American wind and solar portfolio transactions",
+   "count": 11,
+   "first_seen": "2026-05-27",
+   "last_seen": "2026-12-24"
+  },
+  {
    "key": "mcdermott_nmdc",
    "label": "McDermott / NMDC",
    "note": "Energy engineering and marine construction",
    "count": 11,
    "first_seen": "2026-05-18",
    "last_seen": "2026-12-23"
-  },
-  {
-   "key": "avangrid_arclight",
-   "label": "Avangrid / ArcLight Renewables",
-   "note": "North American wind and solar portfolio transactions",
-   "count": 10,
-   "first_seen": "2026-05-27",
-   "last_seen": "2026-12-24"
   },
   {
    "key": "hydrostor",
@@ -1430,15 +1430,15 @@
  "sectors": [
   {
    "name": "Power & Renewables",
-   "count": 213,
+   "count": 216,
    "first_seen": "2026-01-13",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-30"
   },
   {
    "name": "Digital Infrastructure",
-   "count": 180,
+   "count": 181,
    "first_seen": "2026-01-15",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-30"
   },
   {
    "name": "Regulatory & Policy",
@@ -1448,9 +1448,9 @@
   },
   {
    "name": "Midstream & Gas",
-   "count": 89,
+   "count": 91,
    "first_seen": "2026-04-30",
-   "last_seen": "2026-12-28"
+   "last_seen": "2026-12-30"
   },
   {
    "name": "Funds & Fundraising",
@@ -1466,9 +1466,9 @@
   },
   {
    "name": "Energy Transition & Storage",
-   "count": 61,
+   "count": 62,
    "first_seen": "2026-01-13",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-30"
   },
   {
    "name": "Rail",
@@ -1508,6 +1508,56 @@
   }
  ],
  "items": [
+  {
+   "id": "2026-12-30-zelestra-and-axpo-sign-three-spanish-solar-plus-968e9e",
+   "d": "2026-12-30",
+   "h": "Zelestra and Axpo sign three Spanish solar-plus-storage deals covering 291 MW and about 1 GWh",
+   "s": "sector_themes",
+   "f": [],
+   "u": [],
+   "c": [
+    "Energy Transition & Storage",
+    "Power & Renewables"
+   ],
+   "p": "normal",
+   "m": "2026-12",
+   "t": "story-zelestra-and-axpo-sign-three-spanish-sol",
+   "x": 0
+  },
+  {
+   "id": "2026-12-30-nrg-signs-15-year-hyperscaler-contract-for-a-3-2-746c8a",
+   "d": "2026-12-30",
+   "h": "NRG signs 15-year hyperscaler contract for a $3.2bn, 1.2 GW gas plant in Texas",
+   "s": "sector_themes",
+   "f": [],
+   "u": [],
+   "c": [
+    "Power & Renewables",
+    "Digital Infrastructure",
+    "Midstream & Gas"
+   ],
+   "p": "high",
+   "m": "2026-12",
+   "t": "story-nrg-signs-15-year-hyperscaler-contract-f",
+   "x": 0
+  },
+  {
+   "id": "2026-12-29-update-i-squared-s-kinetik-sales-reach-78-0m-for-85883c",
+   "d": "2026-12-29",
+   "h": "Update: I Squared's Kinetik sales reach $78.0m for Dec 8-29, up from the $28.9m tranche last reported",
+   "s": "sponsor_moves",
+   "f": [
+    "I Squared Capital"
+   ],
+   "u": [],
+   "c": [
+    "Midstream & Gas"
+   ],
+   "p": "normal",
+   "m": "2026-12",
+   "t": "story-update-i-squared-s-kinetik-sales-reach-7",
+   "x": 1
+  },
   {
    "id": "2026-12-28-utah-officials-approve-up-to-6-1bn-of-tax-incent-deb9aa",
    "d": "2026-12-28",
@@ -1662,6 +1712,26 @@
    "p": "high",
    "m": "2026-12",
    "t": "story-western-australia-agrees-to-buy-arc-infr",
+   "x": 0
+  },
+  {
+   "id": "2026-12-23-earlier-item-not-yet-in-the-archive-arclight-and-1f6f25",
+   "d": "2026-12-23",
+   "h": "Earlier item not yet in the archive: ArcLight and North Carolina to buy 65% of $3.4bn of Brookfield hydro assets",
+   "s": "tracked_situations",
+   "f": [
+    "ArcLight",
+    "Brookfield"
+   ],
+   "u": [
+    "avangrid_arclight"
+   ],
+   "c": [
+    "Power & Renewables"
+   ],
+   "p": "normal",
+   "m": "2026-12",
+   "t": "story-earlier-item-not-yet-in-the-archive-arcl",
    "x": 0
   },
   {

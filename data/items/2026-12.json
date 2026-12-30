@@ -1,5 +1,121 @@
 [
  {
+  "date": "2026-12-30",
+  "headline": "Zelestra and Axpo sign three Spanish solar-plus-storage deals covering 291 MW and about 1 GWh",
+  "section": "sector_themes",
+  "sources": [
+   {
+    "name": "ESS News",
+    "url": "https://www.ess-news.com/2026/12/30/zelestra-and-axpo-sign-three-spanish-hybrid-deals-with-1-gwh-of-storage/"
+   }
+  ],
+  "players": "Developer Zelestra will supply Swiss energy company Axpo with solar power and peak-demand energy from three hybrid projects, all due online by Q1 2029. Price was not disclosed.",
+  "why_it_matters": "Buyers are contracting batteries together with solar to get power at peak hours, which gives developers revenue to finance against. One project still has about 700 MWh of storage uncontracted, leaving upside and market risk with the owner. Zelestra says its contracted storage across Europe now exceeds 7,200 MWh.",
+  "why_you_care": "Mostly background, though it helps when judging how much of a European storage project's revenue can realistically be locked in before construction.",
+  "firms": [],
+  "companies": [
+   "Zelestra",
+   "Axpo"
+  ],
+  "sectors": [
+   "Energy Transition & Storage",
+   "Power & Renewables"
+  ],
+  "geo": [
+   "Spain",
+   "Europe"
+  ],
+  "priority": "normal",
+  "situations": [],
+  "flags": [],
+  "id": "2026-12-30-zelestra-and-axpo-sign-three-spanish-solar-plus-968e9e",
+  "story_id": "story-zelestra-and-axpo-sign-three-spanish-sol",
+  "story_size": 1
+ },
+ {
+  "date": "2026-12-30",
+  "headline": "NRG signs 15-year hyperscaler contract for a $3.2bn, 1.2 GW gas plant in Texas",
+  "section": "sector_themes",
+  "sources": [
+   {
+    "name": "NRG Energy release",
+    "url": "https://www.nrg.com/en/about/newsroom/2026/46251"
+   },
+   {
+    "name": "NRG 8-K summary (StockTitan)",
+    "url": "https://www.stocktitan.net/sec-filings/NRG/8-k-nrg-energy-inc-reports-material-event-f6f43eb5f247.html"
+   },
+   {
+    "name": "SJV Sun",
+    "url": "https://sjvsun.com/u-s/nrg-strikes-15-year-ai-power-deal-in-texas"
+   }
+  ],
+  "players": "NRG signed on Dec 29 with an unnamed investment-grade hyperscaler; it will build, own and operate a combined-cycle plant near Donie, with about 1 GW for the data centre and 200 MW for ERCOT. First power is due late 2029 and full contracted capacity in early 2030. The power price was not disclosed.",
+  "why_it_matters": "NRG expects about $500m of annual adjusted EBITDA and $375m of free cash flow before growth spending, roughly 6.4x build cost to EBITDA on my arithmetic. It is also discussing another 2.4 GW with the same customer. Texas politics is the risk: the governor-elect has pledged to halt new data centre approvals.",
+  "why_you_care": "Use it as a return marker for contracted new-build gas: any MSIP power-for-data-centres underwriting can be tested against about 6.4x, a 15-year term and late-2029 delivery.",
+  "firms": [],
+  "companies": [
+   "NRG Energy"
+  ],
+  "sectors": [
+   "Power & Renewables",
+   "Digital Infrastructure",
+   "Midstream & Gas"
+  ],
+  "geo": [
+   "United States",
+   "Texas",
+   "ERCOT"
+  ],
+  "priority": "high",
+  "situations": [],
+  "flags": [],
+  "id": "2026-12-30-nrg-signs-15-year-hyperscaler-contract-for-a-3-2-746c8a",
+  "story_id": "story-nrg-signs-15-year-hyperscaler-contract-f",
+  "story_size": 1
+ },
+ {
+  "date": "2026-12-29",
+  "headline": "Update: I Squared's Kinetik sales reach $78.0m for Dec 8-29, up from the $28.9m tranche last reported",
+  "section": "sponsor_moves",
+  "sources": [
+   {
+    "name": "MLQ (summary of 13D/A No. 19)",
+    "url": "https://mlq.ai/news/i-squared-capital-sells-78m-in-kinetik-shares-ahead-of-133b-targa-deal/"
+   },
+   {
+    "name": "Kalkine",
+    "url": "https://kalkine.com/news/announcements/isq-global-fund-ii-cuts-kinetik-stake-to-119-in-dec-2026"
+   }
+  ],
+  "players": "A Dec 29 filing shows I Squared affiliate Buzzard Midstream sold 1,328,812 Kinetik Class A shares for $78.01m gross, averaging $58.71. A separate filing put the I Squared group's holding at 11,442,050 shares, or 11.9%, as of Dec 23, before the latest sales.",
+  "why_it_matters": "The selling ran across 12 open-market tranches, at daily averages of $57.43 to $59.54, ahead of the reported $13.3bn Targa deal. It returns cash to the fund without waiting for that transaction, while most of the position remains. Watch for further 13D amendments and the Targa closing timetable.",
+  "why_you_care": "A direct competitor is taking Permian midstream liquidity in small market sales, useful context on how and when I Squared exits.",
+  "firms": [
+   "I Squared Capital"
+  ],
+  "companies": [
+   "Kinetik Holdings",
+   "Buzzard Midstream",
+   "Targa"
+  ],
+  "sectors": [
+   "Midstream & Gas"
+  ],
+  "geo": [
+   "United States",
+   "Permian"
+  ],
+  "priority": "normal",
+  "situations": [],
+  "flags": [
+   "secondary_firm"
+  ],
+  "id": "2026-12-29-update-i-squared-s-kinetik-sales-reach-78-0m-for-85883c",
+  "story_id": "story-update-i-squared-s-kinetik-sales-reach-7",
+  "story_size": 1
+ },
+ {
   "date": "2026-12-28",
   "headline": "Utah officials approve up to $6.1bn of tax incentives over 73 years for Google data centre campus",
   "section": "sector_themes",
@@ -294,6 +410,39 @@
   "flags": [],
   "id": "2026-12-23-mcdermott-s-amazon-pipelay-vessel-reaches-asia-a-bef8ba",
   "story_id": "story-mcdermott-s-amazon-pipelay-vessel-reache",
+  "story_size": 1
+ },
+ {
+  "date": "2026-12-23",
+  "headline": "Earlier item not yet in the archive: ArcLight and North Carolina to buy 65% of $3.4bn of Brookfield hydro assets",
+  "section": "tracked_situations",
+  "sources": [
+   {
+    "name": "IPE Real Assets",
+    "url": "https://realassets.ipe.com/infrastructure-news/7150.more?navcode=50535"
+   }
+  ],
+  "players": "IPE reported on Dec 23 that ArcLight and North Carolina are to buy 65% of Brookfield hydro assets put at $3.4bn. The North Carolina Investment Authority is committing nearly $1bn. I saw only IPE's headline listing, so the value basis, capacity and closing timing are unconfirmed.",
+  "why_it_matters": "A majority sale of hydro at this size could be a useful price marker for long-life, dispatchable power. It cannot be used as a comp yet: whether $3.4bn is enterprise or equity value, and what EBITDA sits behind it, still needs checking in the full release.",
+  "why_you_care": "ArcLight, a sponsor you know from the Avangrid renewables work, is putting money into hydro, so pull the full terms before adding it to any power comp set.",
+  "firms": [
+   "ArcLight",
+   "Brookfield"
+  ],
+  "companies": [
+   "Brookfield"
+  ],
+  "sectors": [
+   "Power & Renewables"
+  ],
+  "geo": [],
+  "priority": "normal",
+  "situations": [
+   "avangrid_arclight"
+  ],
+  "flags": [],
+  "id": "2026-12-23-earlier-item-not-yet-in-the-archive-arclight-and-1f6f25",
+  "story_id": "story-earlier-item-not-yet-in-the-archive-arcl",
   "story_size": 1
  },
  {

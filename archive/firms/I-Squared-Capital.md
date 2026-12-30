@@ -1,6 +1,20 @@
 # I Squared Capital
 
-27 items, 2026-05-25 to 2026-12-28.
+28 items, 2026-05-25 to 2026-12-29.
+
+---
+
+### **[watchlist]** Update: I Squared's Kinetik sales reach $78.0m for Dec 8-29, up from the $28.9m tranche last reported
+
+`2026-12-29` · Sponsor moves · [MLQ (summary of 13D/A No. 19)](https://mlq.ai/news/i-squared-capital-sells-78m-in-kinetik-shares-ahead-of-133b-targa-deal/), [Kalkine](https://kalkine.com/news/announcements/isq-global-fund-ii-cuts-kinetik-stake-to-119-in-dec-2026)
+
+**Deal / players.** A Dec 29 filing shows I Squared affiliate Buzzard Midstream sold 1,328,812 Kinetik Class A shares for $78.01m gross, averaging $58.71. A separate filing put the I Squared group's holding at 11,442,050 shares, or 11.9%, as of Dec 23, before the latest sales.
+
+**Why it matters.** The selling ran across 12 open-market tranches, at daily averages of $57.43 to $59.54, ahead of the reported $13.3bn Targa deal. It returns cash to the fund without waiting for that transaction, while most of the position remains. Watch for further 13D amendments and the Targa closing timetable.
+
+**Why you care.** A direct competitor is taking Permian midstream liquidity in small market sales, useful context on how and when I Squared exits.
+
+<sub>Firms: I Squared Capital · Sectors: Midstream & Gas · Geo: United States, Permian · id: `2026-12-29-update-i-squared-s-kinetik-sales-reach-78-0m-for-85883c`</sub>
 
 ---
 

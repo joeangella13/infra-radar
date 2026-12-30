@@ -1,13 +1,13 @@
 # Archive
 
-540 items, 2026-01-13 to 2026-12-28.
+544 items, 2026-01-13 to 2026-12-30.
 
 Plain-text mirror of the JSON the site reads. Every item appears in its
 monthly file; items are additionally cross-filed by situation and by firm.
 
 ## By month
 
-- [2026-12](2026-12.md) — 84 items
+- [2026-12](2026-12.md) — 88 items
 - [2026-11](2026-11.md) — 68 items
 - [2026-10](2026-10.md) — 76 items
 - [2026-09](2026-09.md) — 46 items
@@ -22,7 +22,7 @@ monthly file; items are additionally cross-filed by situation and by firm.
 
 ## Tracked situations
 
-- [Avangrid / ArcLight Renewables](situations/avangrid_arclight.md) — 10 items
+- [Avangrid / ArcLight Renewables](situations/avangrid_arclight.md) — 11 items
 - [Brightline Florida](situations/brightline.md) — 35 items
 - [FTAI Infrastructure](situations/ftai_infrastructure.md) — 17 items
 - [Hydrostor](situations/hydrostor.md) — 10 items
@@ -36,10 +36,10 @@ monthly file; items are additionally cross-filed by situation and by firm.
 
 - [MSIP](firms/MSIP.md) ◆ — 28 items
 - [Stonepeak](firms/Stonepeak.md) — 28 items
-- [I Squared Capital](firms/I-Squared-Capital.md) — 27 items
+- [I Squared Capital](firms/I-Squared-Capital.md) — 28 items
 - [Fortress Investment Group](firms/Fortress-Investment-Group.md) — 22 items
+- [Brookfield](firms/Brookfield.md) — 19 items
 - [Blackstone](firms/Blackstone.md) — 19 items
-- [Brookfield](firms/Brookfield.md) — 18 items
 - [EQT Infrastructure](firms/EQT-Infrastructure.md) — 18 items
 - [KKR](firms/KKR.md) — 14 items
 - [Global Infrastructure Partners](firms/Global-Infrastructure-Partners.md) — 14 items
@@ -52,10 +52,10 @@ monthly file; items are additionally cross-filed by situation and by firm.
 - [Apollo](firms/Apollo.md) — 5 items
 - [Ares](firms/Ares.md) — 5 items
 - [Copenhagen Infrastructure Partners](firms/Copenhagen-Infrastructure-Partners.md) — 4 items
+- [ArcLight](firms/ArcLight.md) — 4 items
 - [Carlyle](firms/Carlyle.md) — 4 items
 - [Grain Management](firms/Grain-Management.md) — 4 items
 - [ADIA](firms/ADIA.md) — 4 items
-- [ArcLight](firms/ArcLight.md) — 3 items
 - [InfraVia](firms/InfraVia.md) — 3 items
 - [MGX](firms/MGX.md) — 3 items
 - [Antin](firms/Antin.md) — 2 items
