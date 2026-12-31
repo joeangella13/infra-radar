@@ -1,5 +1,45 @@
 [
  {
+  "date": "2026-12-31",
+  "headline": "Xcel signs 20-year hyperscaler power contract requiring 4,400 MW of new supply and about $8bn of extra capital",
+  "section": "sector_themes",
+  "sources": [
+   {
+    "name": "Yahoo Finance (Reuters)",
+    "url": "https://finance.yahoo.com/energy/articles/xcel-energy-signs-ai-data-113739150.html"
+   },
+   {
+    "name": "TipRanks",
+    "url": "https://www.tipranks.com/news/company-announcements/xcel-energy-signs-20-year-agreement-to-support-data-center-growth"
+   },
+   {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-31/xcel-strikes-20-year-deal-to-power-data-center-for-hyperscaler"
+   }
+  ],
+  "players": "Xcel's 20-year agreement with an unnamed hyperscaler calls for 3,000 MW of company-owned generation and 1,400 MW of bought-in power, with about $8bn of incremental capital. The customer pays the added costs of serving its load and provides credit protections. Xcel expects to seek regulatory approval in 2027.",
+  "why_it_matters": "This is the regulated version of the data-centre power trade: if approved, Xcel gets more assets to earn on, while the customer carries the added cost. It runs longer than NRG's 15-year Texas contract announced a day earlier. Watch the 2027 filings for returns, exit protections and how stranded-cost risk is split.",
+  "why_you_care": "Use it as a marker when underwriting contracted power for data centres: a 20-year term, customer-paid costs and credit support set a high bar for private developers' contracts.",
+  "firms": [],
+  "companies": [
+   "Xcel Energy"
+  ],
+  "sectors": [
+   "Power & Renewables",
+   "Digital Infrastructure",
+   "Regulatory & Policy"
+  ],
+  "geo": [
+   "United States"
+  ],
+  "priority": "high",
+  "situations": [],
+  "flags": [],
+  "id": "2026-12-31-xcel-signs-20-year-hyperscaler-power-contract-re-da016f",
+  "story_id": "story-xcel-signs-20-year-hyperscaler-power-con",
+  "story_size": 1
+ },
+ {
   "date": "2026-12-30",
   "headline": "Zelestra and Axpo sign three Spanish solar-plus-storage deals covering 291 MW and about 1 GWh",
   "section": "sector_themes",
@@ -193,6 +233,40 @@
   ],
   "id": "2026-12-28-i-squared-sells-another-28-9m-of-kinetik-stock-b-c6d91f",
   "story_id": "story-i-squared-sells-another-28-9m-of-kinetik",
+  "story_size": 1
+ },
+ {
+  "date": "2026-12-28",
+  "headline": "PPC agrees to take full ownership of about 1 GW of Metlen battery projects in Romania, Bulgaria and Italy",
+  "section": "sector_themes",
+  "sources": [
+   {
+    "name": "Serbia Energy",
+    "url": "https://serbia-energy.eu/ppc-to-take-full-ownership-of-1-gw-battery-portfolio-in-revised-metlen-deal/"
+   }
+  ],
+  "players": "Greek utility PPC expects to acquire about 1,000 MW / 2,000 MWh of storage projects in the first half of 2027. These were due to sit in a joint venture half-owned by PPC, under a March 2026 plan covering up to 1,500 MW / 3,000 MWh. The report gives no price.",
+  "why_it_matters": "A utility is choosing to own two-hour batteries outright instead of sharing them. That keeps all the trading and grid-service upside, and all the price risk, on its own balance sheet. Without a price it is no valuation comp. Watch for disclosed cost per MWh and any revenue contracts.",
+  "why_you_care": "Background for European storage: utilities with their own balance sheets may want full control, which could limit openings for infrastructure funds to partner on similar portfolios.",
+  "firms": [],
+  "companies": [
+   "PPC",
+   "Metlen"
+  ],
+  "sectors": [
+   "Energy Transition & Storage"
+  ],
+  "geo": [
+   "Romania",
+   "Bulgaria",
+   "Italy",
+   "Greece"
+  ],
+  "priority": "normal",
+  "situations": [],
+  "flags": [],
+  "id": "2026-12-28-ppc-agrees-to-take-full-ownership-of-about-1-gw-047187",
+  "story_id": "story-ppc-agrees-to-take-full-ownership-of-abo",
   "story_size": 1
  },
  {
