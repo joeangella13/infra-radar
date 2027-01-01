@@ -1,6 +1,20 @@
 # Macquarie Asset Management
 
-8 items, 2026-05-14 to 2026-12-18.
+9 items, 2026-05-14 to 2026-12-30.
+
+---
+
+### Macquarie's private infrastructure fund programs report $110.3m and $17.3m of new money around Dec 1
+
+`2026-12-30` · Market / regulatory · [SEC 8-K, Macquarie Infrastructure Fund](https://www.sec.gov/Archives/edgar/data/2079966/000119312526515040/ck0002079966-20261230.htm), [SEC 8-K, Macquarie Energy Transition Infrastructure Fund](https://www.sec.gov/Archives/edgar/data/2062936/000119312526515011/ck0002062936-20261230.htm)
+
+**Deal / players.** The Macquarie Infrastructure Fund program issued about $110.3m of interests on Dec 1. The Energy Transition Infrastructure Fund program issued about $17.3m on Nov 30 and Dec 1. Both figures cover the wider programs, including the US-filing funds, not those funds alone.
+
+**Why it matters.** Open-ended vehicles keep collecting money monthly, giving managers a standing pool of capital to co-invest alongside their other funds. In this month's snapshot, the core strategy drew about six times as much as the energy transition one. One month is not a trend; compare with EQT's and Ares' December intake already in the archive.
+
+**Why you care.** Private wealth money is a growing source of competing capital for infrastructure assets, and this split hints at where that demand currently leans.
+
+<sub>Firms: Macquarie Asset Management · Sectors: Funds & Fundraising, Energy Transition & Storage · Geo: United States · id: `2026-12-30-macquarie-s-private-infrastructure-fund-programs-e9ea0e`</sub>
 
 ---
 

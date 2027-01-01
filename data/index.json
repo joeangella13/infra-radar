@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T18:00:04+00:00",
+ "generated_at": "2027-01-01T18:22:51+00:00",
  "site_title": "Infra Radar",
  "site_tagline": "Infrastructure PE deal flow, sector themes and tracked situations",
  "sections": [
@@ -20,7 +20,7 @@
    "label": "Tracked situations"
   }
  ],
- "total_items": 546,
+ "total_items": 549,
  "months": [
   "2026-12",
   "2026-11",
@@ -44,9 +44,9 @@
    "name": "I Squared Capital",
    "watchlist": true,
    "priority": false,
-   "count": 28,
+   "count": 29,
    "first_seen": "2026-05-25",
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-31"
   },
   {
    "name": "MSIP",
@@ -116,9 +116,9 @@
    "name": "Macquarie Asset Management",
    "watchlist": true,
    "priority": false,
-   "count": 8,
+   "count": 9,
    "first_seen": "2026-05-14",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-30"
   },
   {
    "name": "CPP Investments",
@@ -1430,7 +1430,7 @@
  "sectors": [
   {
    "name": "Power & Renewables",
-   "count": 217,
+   "count": 218,
    "first_seen": "2026-01-13",
    "last_seen": "2026-12-31"
   },
@@ -1448,15 +1448,15 @@
   },
   {
    "name": "Midstream & Gas",
-   "count": 91,
+   "count": 92,
    "first_seen": "2026-04-30",
-   "last_seen": "2026-12-30"
+   "last_seen": "2026-12-31"
   },
   {
    "name": "Funds & Fundraising",
-   "count": 81,
+   "count": 82,
    "first_seen": "2026-05-04",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-30"
   },
   {
    "name": "Transport & Logistics",
@@ -1466,9 +1466,9 @@
   },
   {
    "name": "Energy Transition & Storage",
-   "count": 63,
+   "count": 65,
    "first_seen": "2026-01-13",
-   "last_seen": "2026-12-30"
+   "last_seen": "2026-12-31"
   },
   {
    "name": "Rail",
@@ -1509,6 +1509,39 @@
  ],
  "items": [
   {
+   "id": "2026-12-31-enlight-takes-over-ox2-s-300-mw-romanian-wind-pr-1d2f99",
+   "d": "2026-12-31",
+   "h": "Enlight takes over OX2's 300 MW Romanian wind project with up to 380 MWh of storage; investment up to €625m",
+   "s": "sector_themes",
+   "f": [],
+   "u": [],
+   "c": [
+    "Power & Renewables",
+    "Energy Transition & Storage"
+   ],
+   "p": "normal",
+   "m": "2026-12",
+   "t": "story-enlight-takes-over-ox2-s-300-mw-romanian",
+   "x": 0
+  },
+  {
+   "id": "2026-12-31-i-squared-filing-shows-406-699-kinetik-shares-so-fa0fde",
+   "d": "2026-12-31",
+   "h": "I Squared filing shows 406,699 Kinetik shares sold Dec 29–31, leaving 2.29m Class A shares in that holding",
+   "s": "sponsor_moves",
+   "f": [
+    "I Squared Capital"
+   ],
+   "u": [],
+   "c": [
+    "Midstream & Gas"
+   ],
+   "p": "normal",
+   "m": "2026-12",
+   "t": "story-i-squared-filing-shows-406-699-kinetik-s",
+   "x": 1
+  },
+  {
    "id": "2026-12-31-xcel-signs-20-year-hyperscaler-power-contract-re-da016f",
    "d": "2026-12-31",
    "h": "Xcel signs 20-year hyperscaler power contract requiring 4,400 MW of new supply and about $8bn of extra capital",
@@ -1523,6 +1556,24 @@
    "p": "high",
    "m": "2026-12",
    "t": "story-xcel-signs-20-year-hyperscaler-power-con",
+   "x": 0
+  },
+  {
+   "id": "2026-12-30-macquarie-s-private-infrastructure-fund-programs-e9ea0e",
+   "d": "2026-12-30",
+   "h": "Macquarie's private infrastructure fund programs report $110.3m and $17.3m of new money around Dec 1",
+   "s": "market_regulatory",
+   "f": [
+    "Macquarie Asset Management"
+   ],
+   "u": [],
+   "c": [
+    "Funds & Fundraising",
+    "Energy Transition & Storage"
+   ],
+   "p": "normal",
+   "m": "2026-12",
+   "t": "story-macquarie-s-private-infrastructure-fund",
    "x": 0
   },
   {

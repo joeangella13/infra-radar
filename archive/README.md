@@ -1,13 +1,13 @@
 # Archive
 
-546 items, 2026-01-13 to 2026-12-31.
+549 items, 2026-01-13 to 2026-12-31.
 
 Plain-text mirror of the JSON the site reads. Every item appears in its
 monthly file; items are additionally cross-filed by situation and by firm.
 
 ## By month
 
-- [2026-12](2026-12.md) — 90 items
+- [2026-12](2026-12.md) — 93 items
 - [2026-11](2026-11.md) — 68 items
 - [2026-10](2026-10.md) — 76 items
 - [2026-09](2026-09.md) — 46 items
@@ -34,16 +34,16 @@ monthly file; items are additionally cross-filed by situation and by firm.
 
 ## Firms
 
+- [I Squared Capital](firms/I-Squared-Capital.md) — 29 items
 - [MSIP](firms/MSIP.md) ◆ — 28 items
 - [Stonepeak](firms/Stonepeak.md) — 28 items
-- [I Squared Capital](firms/I-Squared-Capital.md) — 28 items
 - [Fortress Investment Group](firms/Fortress-Investment-Group.md) — 22 items
 - [Brookfield](firms/Brookfield.md) — 19 items
 - [Blackstone](firms/Blackstone.md) — 19 items
 - [EQT Infrastructure](firms/EQT-Infrastructure.md) — 18 items
 - [KKR](firms/KKR.md) — 14 items
 - [Global Infrastructure Partners](firms/Global-Infrastructure-Partners.md) — 14 items
-- [Macquarie Asset Management](firms/Macquarie-Asset-Management.md) — 8 items
+- [Macquarie Asset Management](firms/Macquarie-Asset-Management.md) — 9 items
 - [IFM Investors](firms/IFM-Investors.md) — 7 items
 - [Meridiam](firms/Meridiam.md) — 7 items
 - [CPP Investments](firms/CPP-Investments.md) — 7 items

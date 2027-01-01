@@ -1,6 +1,20 @@
 # I Squared Capital
 
-28 items, 2026-05-25 to 2026-12-29.
+29 items, 2026-05-25 to 2026-12-31.
+
+---
+
+### **[watchlist]** I Squared filing shows 406,699 Kinetik shares sold Dec 29–31, leaving 2.29m Class A shares in that holding
+
+`2026-12-31` · Sponsor moves · [Kalkine (Form 4 summary)](https://kalkine.com/news/announcements/isq-global-fund-ii-sells-406699-kntk-shares-over-three-days), [SEC EDGAR filing index](https://www.sec.gov/Archives/edgar/data/1904413/000090514826005465/0000905148-26-005465-index.htm)
+
+**Deal / players.** I Squared's Fund II entities reported four open-market sales at weighted average prices of $58.80 to $59.56, about $24m by my arithmetic. They still indirectly hold 2,289,863 Class A shares through Buzzard Midstream. The earlier archived total ran through Dec 29, so the two may overlap and should not simply be added.
+
+**Why it matters.** The sponsor is steadily turning a Permian gas gathering and processing position into cash while the stock trades near its high. Kinetik has guided to the top of its $1.04bn–$1.1bn 2026 adjusted EBITDA range, so the selling looks like fund exit timing more than a business signal, in my view. Watch for further Form 4s on the remaining shares.
+
+**Why you care.** A direct competitor is harvesting midstream into a strong public market, a useful marker on exit appetite and on how much stock could still come.
+
+<sub>Firms: I Squared Capital · Sectors: Midstream & Gas · Geo: United States · id: `2026-12-31-i-squared-filing-shows-406-699-kinetik-shares-so-fa0fde`</sub>
 
 ---
 
